@@ -4,8 +4,9 @@
 2. [Data Foundation](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Foundation)
 3. [User research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)
 4. [Concept](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)
-5. 
-6. [Technology-stack](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Technology-Stack)
+5. [Technology-stack](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Technology-Stack)
+6. [Design](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Design)
+
 # Project management
 ## Scrum
 _For this project, the scrum framework will be used. Therefore, the team's goal is to work self-organized, reflect together on wins and losses, and to continuously improve._
@@ -28,8 +29,8 @@ _These are the five milestones by which this project will be carried out:_
 5. completion: rollout, tests, presentation
 
 # Distribution of roles
-- Tim
-- Jakob
-- Lucie 
-- Larisa 
-- Johannes
+- Tim:
+- Jakob: 
+- Lucie:
+- Larisa: 
+- Johannes: project management
