@@ -15,6 +15,6 @@
 ## Drivers
 **Efficiency**
 - economical driving (l/100 km, braking and accelerating forces as indicators for inefficient driving style)
-- material efficient driving style ([https://bit.ly/35CjtOQ](https://))
+- material efficient driving style ([Download Paper](https://bit.ly/35CjtOQ))
 
 # 3. Persona
