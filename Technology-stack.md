@@ -21,7 +21,7 @@ The flexdashboard is an easy interactive dashboard for R that uses R Markdown to
 
 The Shinydasboard is a more complex dashboard that uses Shiny UI code and offers a lot more functionality to your dashboard. It can implement any layout and contains more specific widgets designed to work in a dashboard layout.
 
-**Characteristics **
+**Characteristics**
 * Uses Shiny UI code
 * Dynamic
 * Bootstrap grid layout 
