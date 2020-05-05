@@ -10,7 +10,7 @@ You have two package options for building Shiny dashboards: flexdashboard and sh
 
 The flexdashboard is an easy interactive dashboard for R that uses R Markdown to publish a group of related data visualizations as a dashboard. Is supports a wide variety of components, including htmlwidgets, base, lattice, grid graphics, tabular data, gauges, value boxes and text annotations. It can only run interactive code clientside (in embedded JavaScript). 
 
-**Characteristics **
+**Characteristics**
 * Flexible: includes easy to specify row and column-based layouts with intelligent re-sizing to fill the browser
 * Adapted for display on mobile devices
 * Offer storyboard layouts for presenting sequences of visualizations 
@@ -31,7 +31,7 @@ The Shinydasboard is a more complex dashboard that uses Shiny UI code and offers
 
 Dash is a productive Python framework for building web applications. Written on top of Flask, Plotly.js, and React.js, Dash is ideal for building data visualization apps with highly custom user interfaces in pure Python. It's particularly suited for anyone who works with data in Python.
 
-**Characteristics **
+**Characteristics**
 * Dash apps are rendered in the web browser. You can deploy your apps to servers and then share them through URLs. 
 * Since Dash apps are viewed in the web browser, Dash is inherently cross-platform and mobile ready. 
 * Every aesthetic element of the app is customizable: The sizing, the positioning, the colors, the fonts. Dash apps are built and published in the Web, so the full power of CSS is available. 
