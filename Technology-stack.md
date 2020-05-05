@@ -35,6 +35,6 @@ Dash is a productive Python framework for building web applications. Written on 
 * Dash apps are rendered in the web browser. You can deploy your apps to servers and then share them through URLs. 
 * Since Dash apps are viewed in the web browser, Dash is inherently cross-platform and mobile ready. 
 * Every aesthetic element of the app is customizable: The sizing, the positioning, the colors, the fonts. Dash apps are built and published in the Web, so the full power of CSS is available. 
-* * CSS and default styles are kept out of the core library for modularity, independent versioning, and to encourage Dash App developers to customize the look-and-feel of their apps. The Dash core team maintains a core style guide [here](https://codepen.io/chriddyp/pen/bWLwgP).
+* CSS and default styles are kept out of the core library for modularity, independent versioning, and to encourage Dash App developers to customize the look-and-feel of their apps. The Dash core team maintains a core style guide [here](https://codepen.io/chriddyp/pen/bWLwgP).
 * While Dash apps are viewed in the web browser, you don’t have to write any Javascript or HTML. Dash provides a Python interface to a rich set of interactive web-based components.
 * Dash ships with a Graph component that renders charts with plotly.js. Plotly.js is a great fit for Dash: it’s declarative, open source, fast, and supports a complete range of scientific, financial, and business charts.
