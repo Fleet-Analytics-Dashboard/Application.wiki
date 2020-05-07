@@ -8,14 +8,19 @@
 ## Decision Makers:
 **Efficiency**
 - Cost per delivery
-- time per delivery
+- time per delivery 
+- truck downtimes
 - average utilization (maybe as percentage of full potential)
 - Vehicle life span and/or frequency of repairs
+- theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly)
+
 
 ## Drivers
 **Efficiency**
 - economical driving (l/100 km, braking and accelerating forces as indicators for inefficient driving style)
 - material efficient driving style ([Download Paper](https://bit.ly/35CjtOQ))
+- control of working hours and statutory breaks 
+
 
 # 3. Persona
 
