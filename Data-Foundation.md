@@ -47,18 +47,19 @@ I was unable to find any sample Data so far.
 ## 2.2. CARLA Simulator
 CARLA has been developed from the ground up to support development, training, and validation of autonomous driving systems. In addition to open-source code and protocols, CARLA provides open digital assets (urban layouts, buildings, vehicles) that were created for this purpose and can be used freely. The simulation platform supports flexible specification of sensor suites, environmental conditions, full control of all static and dynamic actors, maps generation and much more.
 
-CARLA is designed as a client-server system. The server runs and renders the CARLA world. Theclient provides an interface for users to interact with the simulator by controlling the agent vehicleand certain properties of the simulation.
+CARLA is designed as a client-server system. The server runs and renders the CARLA world. The client provides an interface for users to interact with the simulator by controlling the agent vehicle and certain properties of the simulation.
 **Measurements and sensor readings** 
-The client receives from the server the following informationabout the world and the player’s state:
+The client receives from the server the following information about the world and the player’s state:
 - **Player Position:** The 3D position of the player with respect to the world coordinate system.
-- **Player Speed:** The player’s linear speed in kilometers per hour.
+- **Player Speed:** The player’s linear speed in kilometres per hour.
 - **Collision:** Cumulative impact from collisions with three different types of objects: cars, pedestrians, or static objects.
-- **Opposite Lane Intersection:** The current fraction of the player car footprint that overlapsthe opposite lane.
-- **Sidewalk Intersection:** The current fraction of the player car footprint that overlaps thesidewalk.
+- **Opposite Lane Intersection:** The current fraction of the player car footprint that overlaps the opposite lane.
+- **Sidewalk Intersection:** The current fraction of the player car footprint that overlaps the sidewalk.
 - **Time:** The current in-game time.
-- **Player Acceleration:** A 3D vector with the agent’s acceleration with respect to the worldcoordinate system.
+- **Player Acceleration:** A 3D vector with the agent’s acceleration with respect to the world coordinate system.
 - **Player Orientation:** A unit-length vector corresponding to the agent car orientation.
 - **Sensor readings:** The current readings from the set of camera sensors.
 - **Non-Client-Controlled agents information:** The positions, orientations and bounding boxes for all pedestrians and cars present in the environment.
 - **Traffic Lights information:** The position and state of all traffic lights.
 - **Speed Limit Signs information:** Position and readings from all speed limit signs.
+[Reference](http://proceedings.mlr.press/v78/dosovitskiy17a/dosovitskiy17a.pdf) Page 11
