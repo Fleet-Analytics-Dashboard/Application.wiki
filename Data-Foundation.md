@@ -38,11 +38,23 @@ or
 
 The TAPAS Cologne scenario is assumed to be one of the largest - if not THE largest - freely available traffic simulation data set. Regarding the scenario size, both the road network and the traffic demand are given in a good quality. Nonetheless, much important information is missing or wrong and much further effort is needed to make the scenario realistic and complete.
 
+### 2.1.2. Simulation/Output
+[reference](https://sumo.dlr.de/docs/Simulation/Output.html)
+All output files written by SUMO are in XML-format by default. However, with the python tool xml2csv.py you can convert any of them to a flat-file (CSV) format which can be opened with most spread-sheet software. If you need a more compressed but still "standardized" binary version, you can use xml2protobuf.py. Furthermore all files can use a custom binary format which is triggered by the file extension .sbx.
+**Available Outputs:**
+- **raw vehicle positions dump:** all vehicle positions over time contains: positions and speeds for all vehicles for all simulated time steps used for: obtaining movements of nodes (V2V, for ns-2)
+- **fcd output:** Floating Car Data includes name, position, angle and type for every vehicle
+- **trajectories output:** Trajectory Data following includes name, position, speed and acceleration for every vehicle following the Amitran standard
+- **surrogate safety measures (SSM):** Output of safety related measures, headway, brake rates, etc
+- **vehivle-based information:**
+  - **trip information:** aggregated information about each vehicle's journey (optionally with emission data)
+  - **vehicle routes information:** information about each vehicle's routes over simulation run
+  - **stop output:** information about vehicle stops and loading/unloading of persons and containers
+  - **battery usage:** information about battery state for electric vehicles
+
+
 **Summary**
-I was unable to find any sample data of a SUMO simulation. Sumo might be a bit of an overkill for our project since can do way more than we need. We would need some time just for the setup of the simulation even if we decide to use the Cologne scenario.
-I was unable to find any sample Data so far.
-## Low key solution
-* Import data via cron job
+Sumo might be a bit of an overkill for our project since can do way more than we need. We would need some time just for the setup of the simulation even if we decide to use the Cologne scenario. As described above the Data-Output of the Simulation is quite informative and could be very useful for our project. Setting up the Simulation with the Colone Scenario could produce realistic and rich Data-Outputs, if we can master the setup in time.
 
 ## 2.2. CARLA Simulator
 CARLA has been developed from the ground up to support development, training, and validation of autonomous driving systems. In addition to open-source code and protocols, CARLA provides open digital assets (urban layouts, buildings, vehicles) that were created for this purpose and can be used freely. The simulation platform supports flexible specification of sensor suites, environmental conditions, full control of all static and dynamic actors, maps generation and much more.
@@ -63,3 +75,6 @@ The client receives from the server the following information about the world an
 - **Traffic Lights information:** The position and state of all traffic lights.
 - **Speed Limit Signs information:** Position and readings from all speed limit signs.
 [Reference](http://proceedings.mlr.press/v78/dosovitskiy17a/dosovitskiy17a.pdf) Page 11
+
+## Low key solution
+* Import data via cron job
