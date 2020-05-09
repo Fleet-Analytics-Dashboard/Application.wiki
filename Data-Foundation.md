@@ -8,7 +8,8 @@ Reference: https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stre
 ## Possible Data Sources
 ### Data Set from the Master Thesis
 
-### NREL Fleet DNA project Truck Platooning Data [Link](https://data.world/smartcolumbusos/636302d3-1197-4d38-9abf-9ffef44d4570)
+### NREL Fleet DNA project Truck Platooning Data
+[Link](https://data.world/smartcolumbusos/636302d3-1197-4d38-9abf-9ffef44d4570)
 This data represents fleet DNA data collected between 07/2008 to 07/2014 by NREL. Commercial fleet vehicle operating data including vehicle speed distribution, starts, stops, braking, idling time, kinetic intensity, etc., are collected from 486 vehicles over a span of 4705 days.
 
 Huge Data Set with 4,705 rows, 372 columns. Columns also Contain information like percentiles, mean values, ...
@@ -30,7 +31,7 @@ Since 2001, the SUMO package has been used in the context of several national an
 - simulation of vehicular communications
 - traffic forecast
 
-### 2.1.1 "TAPAS Cologne" Scenario
+### 2.1.1. "TAPAS Cologne" Scenario
 [SourceForge repository](https://sourceforge.net/projects/sumo/)
 or
 [TAPAS Cologne Information in SUMO documentation](https://sumo.dlr.de/docs/Data/Scenarios/TAPASCologne.html)
@@ -42,3 +43,22 @@ I was unable to find any sample data of a SUMO simulation. Sumo might be a bit o
 I was unable to find any sample Data so far.
 ## Low key solution
 * Import data via cron job
+
+## 2.2. CARLA Simulator
+CARLA has been developed from the ground up to support development, training, and validation of autonomous driving systems. In addition to open-source code and protocols, CARLA provides open digital assets (urban layouts, buildings, vehicles) that were created for this purpose and can be used freely. The simulation platform supports flexible specification of sensor suites, environmental conditions, full control of all static and dynamic actors, maps generation and much more.
+
+CARLA is designed as a client-server system. The server runs and renders the CARLA world. Theclient provides an interface for users to interact with the simulator by controlling the agent vehicleand certain properties of the simulation.
+**Measurements and sensor readings** 
+The client receives from the server the following informationabout the world and the player’s state:
+- **Player Position:** The 3D position of the player with respect to the world coordinate system.
+- **Player Speed:** The player’s linear speed in kilometers per hour.
+- **Collision:** Cumulative impact from collisions with three different types of objects: cars, pedestrians, or static objects.
+- **Opposite Lane Intersection:** The current fraction of the player car footprint that overlapsthe opposite lane.
+- **Sidewalk Intersection:** The current fraction of the player car footprint that overlaps thesidewalk.
+- **Time:** The current in-game time.
+- **Player Acceleration:** A 3D vector with the agent’s acceleration with respect to the worldcoordinate system.
+- **Player Orientation:** A unit-length vector corresponding to the agent car orientation.
+- **Sensor readings:** The current readings from the set of camera sensors.
+- **Non-Client-Controlled agents information:** The positions, orientations and bounding boxes for all pedestrians and cars present in the environment.
+- **Traffic Lights information:** The position and state of all traffic lights.
+- **Speed Limit Signs information:** Position and readings from all speed limit signs.
