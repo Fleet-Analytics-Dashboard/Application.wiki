@@ -5,6 +5,15 @@ _Processing and analysing blocks of data that have already been stored over a pe
 
 Reference: https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103
 
+## Possible Data Sources
+### Data Set from the Master Thesis
+
+### NREL Fleet DNA project Truck Platooning Data [Link](https://data.world/smartcolumbusos/636302d3-1197-4d38-9abf-9ffef44d4570)
+This data represents fleet DNA data collected between 07/2008 to 07/2014 by NREL. Commercial fleet vehicle operating data including vehicle speed distribution, starts, stops, braking, idling time, kinetic intensity, etc., are collected from 486 vehicles over a span of 4705 days.
+
+Huge Data Set with 4,705 rows, 372 columns. Columns also Contain information like percentiles, mean values, ...
+
+
 # 2. Real-time analysis
 _Stream processing is a golden key if you want analytics results in real time.  Stream processing allows you to feed data into analytics tools as soon as they get generated and get instant analytics results. There are multiple open source stream processing platforms such as Apache Kafka, Apache Flink, Apache Storm, WSO2 Stream Processor. These are possible solutions for doing real-time data analytics are:_
 
