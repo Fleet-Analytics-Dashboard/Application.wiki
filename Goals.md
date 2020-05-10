@@ -27,7 +27,7 @@ _A version of a product with just enough features to satisfy early customers and
    * later transfer frontend to Angular possible and reasonable
    * integration in app via iframe
  
-** Angular solution**
+**Angular solution**
 * Python for backend
 * data foundation from batch data (optional streaming data)
 * Dashboard with Angular and ngxchart 
