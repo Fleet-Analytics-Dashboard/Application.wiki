@@ -25,29 +25,15 @@ _A version of a product with just enough features to satisfy early customers and
 * Python for backend
 * data foundation from batch data (later streaming data)
 * Dashboard with Dash
-   * later transfer frontend to Angular possible and reasonable
-   * integration in app via iframe
+   * is a later transfer to Angular frontend possible and reasonable?
+   * integration of Dash data visualizations in Angular app per iframe?
  
 **Angular solution**
 * Python for backend
 * data foundation from batch data (optional streaming data)
 * Dashboard with Angular and ngxchart 
-   * can complex data visualized? (in comparison with Dash -> research)
-   * how difficult is it to connect backend and frontend? (research)
- 
-
-* keep is as open as possible (room for more complex solution)
-
-**Jakob**
-* 
-* Batch for data foundation
-* Python for backend
-* Dash for frontend / data visualizations
-
-**Larisa**
-* Batch for data foundation
-* Python for backend
-* Dash for frontend / data visualizations
+   * can complex data be visualized? (in comparison with Dash?
+   * how difficult is it to connect backend and frontend?
 
 ## 1.3. Project goals
 _The concrete goals of this project_
