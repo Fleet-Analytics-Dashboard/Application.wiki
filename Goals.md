@@ -13,7 +13,7 @@ _What each group member wants to learn during this project, starting with an MVP
 
 ### 1.2.1. Technologies
 * Backend: data science, data engineering, batch vs streaming processing, data analysis (Tim, Larisa, Lucie)
-Frontend: implementing data visualizations, pages, interactions, navigation (Johannes, Jakob, Larisa)
+* Frontend: implementing data visualizations, pages, interactions, navigation (Johannes, Jakob, Larisa)
 * Infrastructure: VM, server, deployment, connecting backend and frontend (Jakob)
 * Concept: interviews, research, concepting data visulization, look deep into data, user needs, target groups (Larisa, Johannes)
 * Project management: (Johannes)
