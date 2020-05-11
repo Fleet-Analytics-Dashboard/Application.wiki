@@ -1,13 +1,13 @@
 _This section is about identifying the right technology for the project's goals_
 
 **Table of Contents**
-  * [1. Shiny](#1-shiny)
-    + [Flexdashboard](#flexdashboard)
-    + [Shinydashboard](#shinydashboard)
-  * [2. Dash](#2-dash)
-  * [Streaming Data](#streaming-data)
-    + [Apache Kafka](#apache-kafka)
-    + [Apache Spark](#apache-spark)
+[1. Visualization Technology Stacks](#1-visualization-technology-stacks)
+  * [1.1. Shiny](#11-shiny)
+  * [1.2. Dash](#12-dash)
+  * [1.3. Angular Web App](#13-angular-web-app)
+- [2. Pipelines](#2-pipelines)
+  * [2.1. Batch](#21-batch)
+  * [2.2. Streaming](#22-streaming)
 
 # 1. Visualization Technology Stacks
 ## 1.1. Shiny
