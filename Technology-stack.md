@@ -1,13 +1,21 @@
 _This section is about identifying the right technology for the project's goals_
 
-# Visualization Technologies 
-## 1. Shiny
+**Table of Contents**
+  * [1. Shiny](#1-shiny)
+    + [Flexdashboard](#flexdashboard)
+    + [Shinydashboard](#shinydashboard)
+  * [2. Dash](#2-dash)
+  * [Streaming Data](#streaming-data)
+    + [Apache Kafka](#apache-kafka)
+    + [Apache Spark](#apache-spark)
+
+# 1. Visualization Technologies 
+## 1.1. Shiny
 Shiny is an open source R package that provides an elegant web framework for building web applications and dashboards straight from R. It helps you turn your analyses into interactive web applications without requiring HTML, CSS or JavaScript knowledge. 
 
 You have two package options for building Shiny dashboards: flexdashboard and shinydashboard. 
 
 ### Flexdashboard
-
 The flexdashboard is an easy interactive dashboard for R that uses R Markdown to publish a group of related data visualizations as a dashboard. Is supports a wide variety of components, including htmlwidgets, base, lattice, grid graphics, tabular data, gauges, value boxes and text annotations. It can only run interactive code clientside (in embedded JavaScript). 
 
 **Characteristics**
@@ -27,7 +35,7 @@ The Shinydasboard is a more complex dashboard that uses Shiny UI code and offers
 * Bootstrap grid layout 
 * Not quite as easy 
 
-## 2. Dash 
+## 1.2. Dash 
 
 Dash is a productive Python framework for building web applications. Written on top of Flask, Plotly.js, and React.js, Dash is ideal for building data visualization apps with highly custom user interfaces in pure Python. It's particularly suited for anyone who works with data in Python.
 
@@ -39,7 +47,21 @@ Dash is a productive Python framework for building web applications. Written on 
 * While Dash apps are viewed in the web browser, you don’t have to write any Javascript or HTML. Dash provides a Python interface to a rich set of interactive web-based components.
 * Dash ships with a Graph component that renders charts with plotly.js. Plotly.js is a great fit for Dash: it’s declarative, open source, fast, and supports a complete range of scientific, financial, and business charts.
 
-## Streaming Data
+## 1.3. Angular Web App 
+* Frontend: Angular, Angular Material, ngxcharts, SCSS, HTML5
+* Backend: Python app functionalities, Flask/Django Python Framework, PostgreSQL/MongoDB database, Nginx server, 
+
+**Tutorials**
+
+* For streaming data: https://www.udemy.com/course/django-python/
+* 
+
+## 2. Pipelines
+## 2.1. Batch
+
+## 2.2. Streaming
+### Cron Job
+
 ### Apache Kafka
 
 ### Apache Spark
