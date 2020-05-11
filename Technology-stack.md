@@ -9,7 +9,7 @@ _This section is about identifying the right technology for the project's goals_
     + [Apache Kafka](#apache-kafka)
     + [Apache Spark](#apache-spark)
 
-# 1. Visualization Technologies 
+# 1. Visualization Technology Stacks
 ## 1.1. Shiny
 Shiny is an open source R package that provides an elegant web framework for building web applications and dashboards straight from R. It helps you turn your analyses into interactive web applications without requiring HTML, CSS or JavaScript knowledge. 
 
@@ -48,7 +48,7 @@ Dash is a productive Python framework for building web applications. Written on 
 * Dash ships with a Graph component that renders charts with plotly.js. Plotly.js is a great fit for Dash: it’s declarative, open source, fast, and supports a complete range of scientific, financial, and business charts.
 
 ## 1.3. Angular Web App 
-* Frontend: Angular, Angular Material, ngxcharts, SCSS, HTML5
+* Frontend: Angular, Angular Material, Angular data visualization tools (see below), SCSS, HTML5
 * Backend: Python app functionalities, Flask/Django Python Framework, PostgreSQL/MongoDB database, Nginx server, 
 
 **Tutorials**
@@ -56,7 +56,25 @@ Dash is a productive Python framework for building web applications. Written on 
 * For streaming data: https://www.udemy.com/course/django-python/
 * 
 
-## 2. Pipelines
+**Angular data visualization tools**
+1. [ngx-charts](https://swimlane.github.io/ngx-charts/#/ngx-charts/bar-vertical)
+2. [Angular Bootstrap Charts](https://mdbootstrap.com/docs/angular/advanced/charts/)
+3. [DlChart](https://chtau.github.io/dlChartDoc/)
+4. [ng2-charts](https://valor-software.com/ng2-charts/)
+5. [ngx-echarts](https://xieziyu.github.io/ngx-echarts/)
+6. [canvasJS](https://canvasjs.com/angular-charts/)
+7. [d3.js](https://medium.com/ag-grid/data-visualisation-for-enterprise-with-angular-and-d3-54165a2778a6)
+***
+**Reason for choosing ngx-charts**
+* uses d3 for the excellent math functions, scales, axis and shape generators, etc
+* uses Angular to render and animate the SVG elements with all of its binding and speed goodness
+* allows to customize the styling using CSS
+***
+References
+* [8 Best Angular Chart Libraries](https://www.ngdevelop.tech/best-angular-chart-libraries/)
+* [10 best Angular chart libraries](https://www.dunebook.com/angular-chart-library)
+
+# 2. Pipelines
 ## 2.1. Batch
 
 ## 2.2. Streaming
