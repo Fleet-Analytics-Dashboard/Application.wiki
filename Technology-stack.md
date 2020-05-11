@@ -1,7 +1,7 @@
 _This section is about identifying the right technology for the project's goals_
 
 **Table of Contents**
-[1. Visualization Technology Stacks](#1-visualization-technology-stacks)
+- [1. Visualization Technology Stacks](#1-visualization-technology-stacks)
   * [1.1. Shiny](#11-shiny)
   * [1.2. Dash](#12-dash)
   * [1.3. Angular Web App](#13-angular-web-app)
