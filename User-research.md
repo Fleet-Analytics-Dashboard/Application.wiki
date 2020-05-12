@@ -25,6 +25,55 @@
 
 # 3. Persona
 
+**Background:**
+
+-	Klaus is a trained merchant for forwarding and logistics services
+-	30 years of work experience
+-	Employee of a large Europe-wide forwarding agency
+-	Head of fleet management
+-	Responsibilities: planning and reporting
+
+
+**Demography:**
+
+-	50 years old
+-	Male
+-	Married
+-	3 children
+
+
+**Identifiers:**
+
+-	Part of the business for many years, he´s more like an “old school” guy
+-	Klaus developed his own way of handling the fleet management
+-	Fleet management is his “baby”, he uses Excel for everything
+-	When it gets stressful, it’s sometimes hard for him to keep an overview
+
+
+**Challenges:**
+-	The boss of Klaus wants him to be more efficient, but right now he really doesn’t know how. He has access to a lot of data, but he doesn’t know how to handle it and get the most out of it.
+Expectations, goals & emotions:
+-	Klaus hopes for a system that let him keep control of the situation even if it gets very stressful.
+-	Klaus wants to live up to the expectations of his bosses
+-	Klaus hopes to save time in evaluating his daily key figures
+
+
+**Ideal solution:**
+
+-	An evaluation and clear presentation of the given data that represent meaningful information for Klaus and can be used to increase efficiency
+-	Thanks to automated evaluation and clear presentation of the most important key figures, the tours can be made more efficient and the saved time can be used differently and therefore has a positive effect on the productivity of the fleet management.
+-	Increase in efficiency by monitoring the telematics data and deriving strategies and measures
+
+
+**Frequent objections:**
+
+-	Klaus has a smartphone and also spends a lot of time on the computer, but new programs are a big challenge for him
+-	Klaus has always managed things the way he does and that went well
+-	For Klaus, visualizations are "schnickschnack" and superfluous
+-	Klaus doubts that  visualizations of his key figures can add value, or even replace his own system
+-	Klaus is afraid that additional tools mean additional effort
+
+
 # 4. Similar solutions 
 
 ## The Uber for logistics
