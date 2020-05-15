@@ -1,6 +1,7 @@
 _This page consists all of the research done to decide on the right data foundation for this project_
 
 # 1. Batch analysis
+## 1.1. External Data 
 _Processing and analysing blocks of data that have already been stored over a period of time. For example, every 20 minutes all the transaction that have been performed by a major financial firm in a week is processed and analysed. This data contains millions of records for a day that can be stored as a file. Tools for processing data in batches are for example Hadoop MapReduce._
 
 Reference: https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103
@@ -14,6 +15,55 @@ This data represents fleet DNA data collected between 07/2008 to 07/2014 by NREL
 
 Huge Data Set with 4,705 rows, 372 columns. Columns also Contain information like percentiles, mean values, ...
 
+## 1.2. Batch Data - Masterthesis
+![2020-05-15_11h10_59](https://user-images.githubusercontent.com/49101645/82033836-97db8780-969d-11ea-9fc7-69a2acf0fff0.png)
+* The orange marked columns in the truckdata data frame are only used to calculate the respective conditions. These are then removed
+* The description of the table and its values is under 1.2.2.
+
+### 1.2.1. Data frame "livedata" 
+* contains all the time slices of the individual trucks in adjusted and prepared form (here we are talking about the datasets "livedata_cleaned" and "livedata_categorized")
+* represents the basis for the data frame "truckdata", which aggregates various information at the level of the individual trucks 
+
+**Attributes** 
+* _id
+* boxId: identifies the truck (and in our case also the driver, 1:1 relationship)
+* Position - divided in three attributes: longitude, latitude, type (always with the value "point", not much relevant) 
+* altitude: always with the value 0, not relevant
+* acceleration
+* brakePedal: boolean value (1 for using the break pedal and 0 for not using it)
+* consumption
+* currentSpeed and lastSpeed (not sure if useful) 
+* timeStamp, currentTimeStamp and lastTimeStamp
+* horizontalAccuracy: values from 1 to 7 
+* verticalAccuracy: single value of 20 
+* humidity
+* visibility: single value of 0, not useful 
+* id (second id, still no idea why) 
+* pressure
+* temperature (not sure in which format, but most likely not useful) 
+* speed: speed in two form, was converted to km/h; we will use **speed_kmH**
+
+### 1.2.2. Data frame "truckdata"
+* derived from the data frame "livedata"
+* the aggregation of the data set creates, based on the boxId, a data view that looks at the individual trucks 
+* the following data are decisive for the grouping of the control strategies: speed_km, consumption, acceleration, brakePedal 
+
+**Attributes**
+* brakePedal: no average values can be determined here; also no min or max values, since we have boolean values 
+  * this column is used for the extraction of further information 
+  * for each boxId it is determined how many times the breakPedal was used
+  * the results are saved in the brakePedal_0 and breakPedal_1
+  * the brake_ration is the frequency, how often it was the break pedal was used
+  * The result is saved in the truckdata data frame. The two columns fast_count_ratio and slow_count_ratio are formed by setting the two columns fast_count and slow_count in relation to the column id_count (see image1) 
+* speed_km: min, max values and arithmetic mean 
+  * using the speed column we can determine how many times the upper or the lower speed limit was exceeded
+  * Increased fuel consumption values ​​are recorded when certain speed values ​​are exceeded or not reached
+  * in the master thesis 20 km / h and 80 km / h were set as exemplary threshold values
+  * the exceeding of one of the limits is checked using the boxId 
+
+* Id: the number of lines written per truck is determined for the column Id; This can later be used to set values ​​in relation to the number of time slices written
+
+To sum up, the "truckdata" dataset is the most relevant for controlling decisions. It contains cleaned and converted values that could be helpful in the decision-making process. 
 
 # 2. Real-time analysis
 _Stream processing is a golden key if you want analytics results in real time.  Stream processing allows you to feed data into analytics tools as soon as they get generated and get instant analytics results. There are multiple open source stream processing platforms such as Apache Kafka, Apache Flink, Apache Storm, WSO2 Stream Processor. These are possible solutions for doing real-time data analytics are:_
