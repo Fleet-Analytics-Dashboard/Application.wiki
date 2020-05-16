@@ -7,15 +7,52 @@ _Processing and analysing blocks of data that have already been stored over a pe
 Reference: https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103
 
 ## Possible Data Sources
-### Data Set from the Master Thesis
 
-### NREL Fleet DNA project Truck Platooning Data
+
+### 1.1. NREL Fleet DNA project Truck Platooning Data
 [Link](https://data.world/smartcolumbusos/636302d3-1197-4d38-9abf-9ffef44d4570)
 This data represents fleet DNA data collected between 07/2008 to 07/2014 by NREL. Commercial fleet vehicle operating data including vehicle speed distribution, starts, stops, braking, idling time, kinetic intensity, etc., are collected from 486 vehicles over a span of 4705 days.
 
-Huge Data Set with 4,705 rows, 372 columns. Columns also Contain information like percentiles, mean values, ...
+### 1.1.2. Summary
 
-## 1.2. Batch Data - Masterthesis
+List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharepoint.com/:x:/g/personal/ts170_hdm-stuttgart_de/EQ8tYxWNVxlGuELcVNVNVLcBjXW0F0mFaVj2zhUwEodKwQ?e=z76tbz)
+
+- Every column represents one day for one vehicle + driver
+- Everything in American units
+- No explanation for the calculation of some values
+
+- Speed analysis
+  - Time and distance spend in different speed ranges
+  - Analysis for the fastest and most efficient route
+  - Reduce downtimes
+  - Speed in miles per hour
+- Acceleration and deceleration events
+  - Feet per second squared
+  - Acceleration/deceleration events per mile
+  - Reduce for less fuel consumption
+- Number of stops
+  - Filtered by duration of stops
+  - Stops per mile
+- Vehicle elevation
+  - Elevation gained/lost
+  - Height change on the track
+  - Could be used to optimise the route and fuel consumption
+- Power density
+  - Kinetic power density
+  - Aerodynamic power density
+  - Rolling power density
+  - Potential energy
+- Comparison with road data
+  - Different category of roads
+    - C1 (80 mph + speed limit)
+    - C2 (70 - 80 mph speed limit)
+    - C3 (60 - 70 mph speed limit)
+    - C4 (50 - 60 mph speed limit)
+    - C5 (40 - 50 mph speed limit)
+  - Acceleration, Speed and Distance covered on different categories
+
+
+### 1.2. Batch Data - Masterthesis
 ![2020-05-15_11h10_59](https://user-images.githubusercontent.com/49101645/82033836-97db8780-969d-11ea-9fc7-69a2acf0fff0.png)
 * The orange marked columns in the truckdata data frame are only used to calculate the respective conditions. These are then removed
 * The description of the table and its values is under 1.2.2.
