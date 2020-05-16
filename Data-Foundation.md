@@ -11,6 +11,7 @@ Reference: https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stre
 
 ### 1.1. NREL Fleet DNA project Truck Platooning Data
 [Link](https://data.world/smartcolumbusos/636302d3-1197-4d38-9abf-9ffef44d4570)
+
 This data represents fleet DNA data collected between 07/2008 to 07/2014 by NREL. Commercial fleet vehicle operating data including vehicle speed distribution, starts, stops, braking, idling time, kinetic intensity, etc., are collected from 486 vehicles over a span of 4705 days.
 
 ### 1.1.2. Summary
