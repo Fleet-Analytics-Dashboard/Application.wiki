@@ -1,43 +1,38 @@
 _This section is about identifying the right technology for the project's goals_
 
 **Table of Contents**
-- [1. Visualization Technology Stacks](#1-visualization-technology-stacks)
-  * [1.1. Shiny](#11-shiny)
-  * [1.2. Dash](#12-dash)
-  * [1.3. Angular Web App](#13-angular-web-app)
-- [2. Pipelines](#2-pipelines)
-  * [2.1. Batch](#21-batch)
-  * [2.2. Streaming](#22-streaming)
+- [1. Solution approach](#1-solution-approach)
+  * [1.1. Minimum viable product](#11-minimum-viable-product)
+  * [1.2. Optimal product](#12-optimal-product)
+- [2. Web applications stacks](#2-web-applications-stacks)
+  * [2.1. Python Dash](#21-python-dash)
+  * [2.2. Angular dashboard with Python analytics tools](#22-angular-dashboard-with-python-analytics-tools)
+  * [2.3. Shiny](#23-shiny)
+- [3. Data pipelines](#3-data-pipelines)
+  * [3.1. Batch](#31-batch)
+  * [3.2. Streaming](#32-streaming)
 
-# 1. Visualization Technology Stacks
-## 1.1. Shiny
-Shiny is an open source R package that provides an elegant web framework for building web applications and dashboards straight from R. It helps you turn your analyses into interactive web applications without requiring HTML, CSS or JavaScript knowledge. 
+# 1. Solution approach
+_First, a minimum viable product will be build. If there is enough time left, more and more features will be implemented:_
 
-You have two package options for building Shiny dashboards: flexdashboard and shinydashboard. 
+## 1.1. Minimum viable product
+_A minimum viable product will be build with just enough features to satisfy early customers and provide feedback for future product. It should preferably be technically scalable and will consists of:_
 
-### Flexdashboard
-The flexdashboard is an easy interactive dashboard for R that uses R Markdown to publish a group of related data visualizations as a dashboard. Is supports a wide variety of components, including htmlwidgets, base, lattice, grid graphics, tabular data, gauges, value boxes and text annotations. It can only run interactive code clientside (in embedded JavaScript). 
+* python framework Dash for building web dashboards (facilitates Flask, Plotly.js, and React.js)
+* batch processing of the telematic data (leaving the option open to implement streaming processing later)
 
-**Characteristics**
-* Flexible: includes easy to specify row and column-based layouts with intelligent re-sizing to fill the browser
-* Adapted for display on mobile devices
-* Offer storyboard layouts for presenting sequences of visualizations 
-* Static or dynamic 
-* CSS flexbox layout
+## 1.2. Optimal product
+_The optimal dashboard should have the following technology (the more difficult technology will be implemented step by step):_
 
-### Shinydashboard
+_PLEASE SPECIFY LATER HERE_
 
-The Shinydasboard is a more complex dashboard that uses Shiny UI code and offers a lot more functionality to your dashboard. It can implement any layout and contains more specific widgets designed to work in a dashboard layout.
+# 2. Web applications stacks
+_The Dash web applications stack was chosen for this project. The stacks were:_
+## 2.1. Python Dash
+_Dash is a productive Python framework for building web applications. Written on top of Flask, Plotly.js, and React.js, Dash is ideal for building data visualization apps with highly custom user interfaces in pure Python. It's particularly suited for anyone who works with data in Python_
 
-**Characteristics**
-* Uses Shiny UI code
-* Dynamic
-* Bootstrap grid layout 
-* Not quite as easy 
-
-## 1.2. Dash 
-
-Dash is a productive Python framework for building web applications. Written on top of Flask, Plotly.js, and React.js, Dash is ideal for building data visualization apps with highly custom user interfaces in pure Python. It's particularly suited for anyone who works with data in Python.
+* python framework Dash for building web dashboards (facilitates Flask, Plotly.js, and React.js)
+* batch processing of the telematic data (leaving the option open to implement streaming processing later)
 
 **Characteristics**
 * Dash apps are rendered in the web browser. You can deploy your apps to servers and then share them through URLs. 
@@ -47,14 +42,21 @@ Dash is a productive Python framework for building web applications. Written on 
 * While Dash apps are viewed in the web browser, you don’t have to write any Javascript or HTML. Dash provides a Python interface to a rich set of interactive web-based components.
 * Dash ships with a Graph component that renders charts with plotly.js. Plotly.js is a great fit for Dash: it’s declarative, open source, fast, and supports a complete range of scientific, financial, and business charts.
 
-## 1.3. Angular Web App 
-* Frontend: Angular, Angular Material, Angular data visualization tools (see below), SCSS, HTML5
-* Backend: Python app functionalities, Flask/Django Python Framework, PostgreSQL/MongoDB database, Nginx server, 
+## 2.2. Angular dashboard with Python analytics tools
+_
+_
 
-**Tutorials**
+Reference: (Top 10 Python Libraries for Data Science)[https://towardsdatascience.com/top-10-python-libraries-for-data-science-cd82294ec266]
+* Python web framework with Flask or Django
+* Python data analytics tool (e.g. Pandas)
+* dashboard with Angular, Angular Material UI components, and a respective data visualization tool (e.g. ngxchart)
 
-* For streaming data: https://www.udemy.com/course/django-python/
-* 
+** Python Libraries for Data Science**
+1. Pandas
+2. NumPy
+3. SciPy
+4. Matplotlib 
+5. TensorFlow
 
 **Angular data visualization tools**
 1. [ngx-charts](https://swimlane.github.io/ngx-charts/#/ngx-charts/bar-vertical)
@@ -74,13 +76,48 @@ References
 * [8 Best Angular Chart Libraries](https://www.ngdevelop.tech/best-angular-chart-libraries/)
 * [10 best Angular chart libraries](https://www.dunebook.com/angular-chart-library)
 
-# 2. Pipelines
-## 2.1. Batch
+## 2.3. Shiny
+_Shiny is an open source R package that provides an elegant web framework for building web applications and dashboards straight from R. It helps you turn your analyses into interactive web applications without requiring HTML, CSS or JavaScript knowledge. You have two package options for building Shiny dashboards: **flexdashboard** and **shinydashboard**:_
 
-## 2.2. Streaming
-### Cron Job
+### 2.3.1. Flexdashboard
+The flexdashboard is an easy interactive dashboard for R that uses R Markdown to publish a group of related data visualizations as a dashboard. Is supports a wide variety of components, including htmlwidgets, base, lattice, grid graphics, tabular data, gauges, value boxes and text annotations. It can only run interactive code clientside (in embedded JavaScript). 
 
-### Apache Kafka
+**Characteristics**
 
-### Apache Spark
-**for both: Further research might be necessary later in the project**
+* Flexible: includes easy to specify row and column-based layouts with intelligent re-sizing to fill the browser
+* Adapted for display on mobile devices
+* Offer storyboard layouts for presenting sequences of visualizations 
+* Static or dynamic 
+* CSS flexbox layout
+
+### 2.3.2. Shinydashboard
+The Shinydasboard is a more complex dashboard that uses Shiny UI code and offers a lot more functionality to your dashboard. It can implement any layout and contains more specific widgets designed to work in a dashboard layout.
+
+**Characteristics**
+
+* Uses Shiny UI code
+* Dynamic
+* Bootstrap grid layout 
+* Not quite as easy 
+
+# 3. Data pipelines
+_For this project, the data needs to be gathered from multiple sources and made available for analysis and visualization. Data can be processed (retrieved, transformed, and classified) using either
+This project will use first batch processing. If there is enough time left, stream processing will be implemented. The reference of this article and further information can be found here: (Big Data Battle: Batch Processing vs Stream Processing)[https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103]
+ 
+## 3.1. Batch
+Batch processing is where the processing happens of blocks of data that have already been stored over a period of time. For example, processing all the transaction that have been performed by a major financial firm in a week. This data contains millions of records for a day that can be stored as a file or record etc.
+
+**Possible solutions**
+
+* direct solution: uploading a csv file with the data into the source code of the application
+* Hadoop MapReduce ![image](https://user-images.githubusercontent.com/33202527/82120315-6342fb00-9785-11ea-9a7f-a3c6666e334c.png)
+
+## 3.2. Streaming
+Stream processing allows to get analytics results in real time. It enables to process data in real time as they arrive. Thereby, data cam be fed into an analytics tools as soon as they get generated. The following figure gives you a detailed explanation how Spark process data in real time: ![image](https://user-images.githubusercontent.com/33202527/82120372-ca60af80-9785-11ea-8972-cabd3d0d49d4.png)
+
+**Possible solution**
+
+* Cron Job (manually fetching the data every x seconds
+* Apache Kafka
+* Apache Flink
+* Apache Storm
