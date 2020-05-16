@@ -33,7 +33,9 @@ _The optimal dashboard should have the following technology (the more difficult 
 _PLEASE SPECIFY LATER HERE_
 
 # 2. Web applications stacks
-_The Dash web applications stack was chosen for this project. The stacks were:_
+_The **Python Dash web application stack** was chosen for this project. It is easier to scale and provides more complex and dynamic data visualizations than the stack with the **Angular dashboard with Python analytics tools**. Most team members want to work with Python, therefore the Shiny was discarded._
+
+The stacks were:_
 ## 2.1. Python Dash
 _Dash is a productive Python framework for building web applications. Written on top of Flask, Plotly.js, and React.js, Dash is ideal for building data visualization apps with highly custom user interfaces in pure Python. It's particularly suited for anyone who works with data in Python_
 
@@ -49,10 +51,6 @@ _Dash is a productive Python framework for building web applications. Written on
 * Dash ships with a Graph component that renders charts with plotly.js. Plotly.js is a great fit for Dash: it’s declarative, open source, fast, and supports a complete range of scientific, financial, and business charts.
 
 ## 2.2. Angular dashboard with Python analytics tools
-_
-_
-
-Reference: (Top 10 Python Libraries for Data Science)[https://towardsdatascience.com/top-10-python-libraries-for-data-science-cd82294ec266]
 * Python web framework with Flask or Django
 * Python data analytics tool (e.g. Pandas)
 * dashboard with Angular, Angular Material UI components, and a respective data visualization tool (e.g. ngxchart)
@@ -63,6 +61,7 @@ Reference: (Top 10 Python Libraries for Data Science)[https://towardsdatascience
 3. SciPy
 4. Matplotlib 
 5. TensorFlow
+Reference: (Top 10 Python Libraries for Data Science)[https://towardsdatascience.com/top-10-python-libraries-for-data-science-cd82294ec266]
 
 **Angular data visualization tools**
 1. [ngx-charts](https://swimlane.github.io/ngx-charts/#/ngx-charts/bar-vertical)
@@ -72,11 +71,6 @@ Reference: (Top 10 Python Libraries for Data Science)[https://towardsdatascience
 5. [ngx-echarts](https://xieziyu.github.io/ngx-echarts/)
 6. [canvasJS](https://canvasjs.com/angular-charts/)
 7. [d3.js](https://medium.com/ag-grid/data-visualisation-for-enterprise-with-angular-and-d3-54165a2778a6)
-***
-**Reason for choosing ngx-charts**
-* uses d3 for the excellent math functions, scales, axis and shape generators, etc
-* uses Angular to render and animate the SVG elements with all of its binding and speed goodness
-* allows to customize the styling using CSS
 ***
 References
 * [8 Best Angular Chart Libraries](https://www.ngdevelop.tech/best-angular-chart-libraries/)
