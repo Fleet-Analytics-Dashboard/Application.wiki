@@ -1,7 +1,40 @@
 **Table of Contents**
+- [1. General](#1-general)
+  * [1.1. Surveys](#11-surveys)
+  * [1.2. Internet articles](#12-internet-articles)
+- [2. Competitors](#2-competitors)
+  * [2.1. Intelligent fleet management from Bosch](#21-intelligent-fleet-management-from-bosch)
+  * [2.2. The Uber for logistics](#22-the-uber-for-logistics)
+- [3. Target groups](#3-target-groups)
+- [4. User needs](#4-user-needs)
+- [5. Persona](#5-persona)
 
 # 1. General
-_This section is about the result of researching articles, scientific papers, and surveys about optimizing automotive fleets_
+_This section is about the result of researching internet articles, scientific papers, and surveys about optimizing automotive fleets_
+## 1.1. Surveys
+* (2015 Fleet and Vehicle Management Survey Findings)[https://www.verizonconnect.com/resources/article/2015-fleet-and-vehicle-management-survey-findings/] 
+* (Fleet Management & Asset Tracking Survey)[http://www.ceswireless.com/downloads/PB1530%20Fleet%20Management%20Survey.pdf]
+* (Fleet Managers and Their Environment: A Survey)[https://www.automotive-fleet.com/147786/fleet-managers-and-their-environment-a-survey]
+## 1.2. Internet articles
+**Sustainability**
+_The dashboard could improve the sustainability of companies (Corporate social responsibility
+)[https://en.wikipedia.org/wiki/Corporate_social_responsibility]
+![image](https://user-images.githubusercontent.com/33202527/82127024-f7768780-97b0-11ea-9822-e55519be06c2.png)
+* Reward system
+* Social responsibility 
+* we care for our employees > show best truck drivers
+* break times needs to be monitored
+* promote communication
+* carbon footprint/ ecological footprint 
+* long term
+* green IT
+* resource efficient driving
+* travel management
+ 
+**Motto**
+* Sustainable performance optimization of vehicle fleet
+* building solution for a better future
+
 
 # 2. Competitors
 ## 2.1. Intelligent fleet management from Bosch
@@ -22,33 +55,50 @@ _This section is about the result of researching articles, scientific papers, an
 * Keeping a record of all the trips (with details)
 * Enabling cost efficency with routes and fuel optimization: design most efficient trips
 
-# 1. Target groups
-* Decision makers within the fleet management
-* Drivers (for real time analysis and optimization of driving habits)
-* 
-# 2. User needs
-_decision science, decision psychology, technology acceptance (https://towardsdatascience.com/, (articles of Google's Chief Data Science Cassie Kozyrkov)_
+# 3. Target groups
+_There are the identified target groups that needs should be satisfied and chose fleet managers as our main one:_
+1. Fleet manager or decision makers
+2. Drivers (for real time analysis and optimization of driving habits)
 
-## 2.1 Possible Measurements
-## Decision Makers:
-**Efficiency**
-- Cost per delivery
-- time per delivery 
-- truck downtimes
-- average utilization (maybe as percentage of full potential)
-- Vehicle life span and/or frequency of repairs
-- theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly)
-- deviated from the calculated route 
-- truck standing still outside of break times
- 
-## Drivers
-**Efficiency**
-- economical driving (l/100 km, braking and accelerating forces as indicators for inefficient driving style)
-- material efficient driving style ([Download Paper](https://bit.ly/35CjtOQ))
-- control of working hours and statutory breaks 
+# 4. User needs
+_The results gathered were categorized using various models from decision science and information technology acceptance. Only the needs the fleet managers were considered:_
 
+1. Usefulness (effectiveness)
+* company value
+* economical driving (l/100 km, braking and accelerating forces as indicators for inefficient driving style)
+* material efficient driving style ([Download Paper](https://bit.ly/35CjtOQ))
+* control of working hours and statutory breaks 
 
-# 4. Persona
+2. Efficiency
+* Cost per delivery
+* time per delivery 
+* truck downtimes
+* average utilization (maybe as percentage of full potential)
+* Vehicle life span and/or frequency of repairs
+* theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly)
+* deviated from the calculated route 
+* truck standing still outside of break times
+
+3. Social:
+* relatedness
+* popularity
+* sharing
+* loyalty (show best truck drivers)
+* collaborative
+
+4. Sustainability
+* social responsibility for the environment
+* driving with foresight -> lower fuel consumption and minimize maintenance (breaks, …)
+
+5. Learnability easy to learn, tooltips, 
+6. Customization personalization of content
+7. Hedonic motivation fun to do
+8. Self-actualization have a deeper sense of purpose
+9. Security 
+10. Autonomy
+11. Facilitating Conditions
+
+# 5. Persona
 **Background:**
 
 -	Klaus is a trained merchant for forwarding and logistics services
