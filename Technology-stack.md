@@ -24,6 +24,12 @@ _A minimum viable product will be build with just enough features to satisfy ear
 ## 1.2. Optimal product
 _The optimal dashboard should have the following technology (the more difficult technology will be implemented step by step):_
 
+* Python framework Dash for building web dashboards (facilitates Flask, Plotly.js, and React.js)
+* Apache Spark for the distribution of data analysis
+* (Google Cloud)[https://console.cloud.google.com/getting-started?pli=1]: for the virtual machine
+* Apache Kafka, Flink, or Storm for data streaming
+
+
 _PLEASE SPECIFY LATER HERE_
 
 # 2. Web applications stacks
@@ -110,17 +116,19 @@ Batch processing is where the processing happens of blocks of data that have alr
 
 **Possible solutions**
 
-* Spark
+* Spark (Apache Spark - quick start guide)[https://spark.apache.org/docs/latest/quick-start.html]
 * Ignite
 * direct solution: uploading a csv file with the data into the source code of the application
 * Hadoop MapReduce ![image](https://user-images.githubusercontent.com/33202527/82120315-6342fb00-9785-11ea-9a7f-a3c6666e334c.png)
 
 ### 3.2. Streaming
-Stream processing allows to get analytics results in real time. It enables to process data in real time as they arrive. Thereby, data cam be fed into an analytics tools as soon as they get generated. The following figure gives you a detailed explanation how Spark process data in real time: ![image](https://user-images.githubusercontent.com/33202527/82120372-ca60af80-9785-11ea-8972-cabd3d0d49d4.png)
+Stream processing allows to get analytics results in real time. It enables to process data in real time as they arrive. Thereby, data cam be fed into an analytics tools as soon as they get generated. Apache Spark enables the distribution of data analysis (also in the cloud) The following figure gives you a detailed explanation how Spark process data in real time: ![image](https://user-images.githubusercontent.com/33202527/82120372-ca60af80-9785-11ea-8972-cabd3d0d49d4.png)
 
 **Possible solution**
 
 * Cron Job (manually fetching the data every x seconds
-* Apache Kafka
-* Apache Flink
-* Apache Storm
+* Delta lake (Databricks): costs too much (Apache HBase alternatively)
+* A virtual machine like (Google Cloud)[https://console.cloud.google.com/getting-started?pli=1] for the data simulation and streaming of the data to the application. Possible streaming solutions are:  
+   * Apache Kafka
+   * Apache Flink
+   * Apache Storm
