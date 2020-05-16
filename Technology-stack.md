@@ -9,8 +9,8 @@ _This section is about identifying the right technology for the project's goals_
   * [2.2. Angular dashboard with Python analytics tools](#22-angular-dashboard-with-python-analytics-tools)
   * [2.3. Shiny](#23-shiny)
 - [3. Data pipelines](#3-data-pipelines)
-  * [3.1. Batch](#31-batch)
-  * [3.2. Streaming](#32-streaming)
+  * [3.1. Batch vs stream processing](#31-batch-vs-stream-processing)
+  * [3.2. Hadoop](#32-hadoop)
 
 # 1. Solution approach
 _First, a minimum viable product will be build. If there is enough time left, more and more features will be implemented:_
@@ -101,18 +101,21 @@ The Shinydasboard is a more complex dashboard that uses Shiny UI code and offers
 * Not quite as easy 
 
 # 3. Data pipelines
-_For this project, the data needs to be gathered from multiple sources and made available for analysis and visualization. Data can be processed (retrieved, transformed, and classified) using either
-This project will use first batch processing. If there is enough time left, stream processing will be implemented. The reference of this article and further information can be found here: (Big Data Battle: Batch Processing vs Stream Processing)[https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103]
- 
-## 3.1. Batch
+_For this project, data needs to be gathered from various sources and made available for analysis and visualization. Data can either processed (retrieved, transformed, and classified) only once in a batch or as continuously in a stream. This project will use first batch processing. If there is enough time left, stream processing will be implemented. The reference of this article and further information can be found here: (Big Data Battle: Batch Processing vs Stream Processing)[https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103]
+
+A all-in-one solution to build data pipelines is (Apache Hadoop)[https://subscription.packtpub.com/book/application_development/9781788995092/1/ch01lvl1sec14/overview-of-the-hadoop-ecosystem]. It is a collection of open-source software utilities that facilitate using a network of many computers to solve problems involving massive amounts of data and computation. This diagram shows a brief overview of the Hadoop ecosystem in the Apache technology stack: ![image](https://user-images.githubusercontent.com/33202527/82122957-07816d80-9797-11ea-90cd-ba170ce9d384.png)
+
+### 3.1. Batch
 Batch processing is where the processing happens of blocks of data that have already been stored over a period of time. For example, processing all the transaction that have been performed by a major financial firm in a week. This data contains millions of records for a day that can be stored as a file or record etc.
 
 **Possible solutions**
 
+* Spark
+* Ignite
 * direct solution: uploading a csv file with the data into the source code of the application
 * Hadoop MapReduce ![image](https://user-images.githubusercontent.com/33202527/82120315-6342fb00-9785-11ea-9a7f-a3c6666e334c.png)
 
-## 3.2. Streaming
+### 3.2. Streaming
 Stream processing allows to get analytics results in real time. It enables to process data in real time as they arrive. Thereby, data cam be fed into an analytics tools as soon as they get generated. The following figure gives you a detailed explanation how Spark process data in real time: ![image](https://user-images.githubusercontent.com/33202527/82120372-ca60af80-9785-11ea-8972-cabd3d0d49d4.png)
 
 **Possible solution**
