@@ -1,8 +1,33 @@
+**Table of Contents**
+
+# 1. General
+_This section is about the result of researching articles, scientific papers, and surveys about optimizing automotive fleets_
+
+# 2. Competitors
+## 2.1. Intelligent fleet management from Bosch
+
+**Features**
+* Fuel consumption analyses
+* Electronic logbook with theft warning capability
+* Vehicle localization via gps
+* On Board Diagnosis (OBD)
+* Meaningful controlling instruments for fleet management
+* Maximum data security through modern encryption techniques
+
+## 2.2. The Uber for logistics
+
+**Features**
+* On-demand availability of carriers: locate the driver that suits you best acording to his location 
+* Trip Management: Organizing and aligning new carriers acording to their current location 
+* Keeping a record of all the trips (with details)
+* Enabling cost efficency with routes and fuel optimization: design most efficient trips
+
 # 1. Target groups
 * Decision makers within the fleet management
 * Drivers (for real time analysis and optimization of driving habits)
 * 
 # 2. User needs
+_decision science, decision psychology, technology acceptance (https://towardsdatascience.com/, (articles of Google's Chief Data Science Cassie Kozyrkov)_
 
 ## 2.1 Possible Measurements
 ## Decision Makers:
@@ -23,8 +48,7 @@
 - control of working hours and statutory breaks 
 
 
-# 3. Persona
-
+# 4. Persona
 **Background:**
 
 -	Klaus is a trained merchant for forwarding and logistics services
@@ -72,26 +96,3 @@ Expectations, goals & emotions:
 -	For Klaus, visualizations are "schnickschnack" and superfluous
 -	Klaus doubts that  visualizations of his key figures can add value, or even replace his own system
 -	Klaus is afraid that additional tools mean additional effort
-
-
-# 4. Similar solutions 
-
-## The Uber for logistics
-
-**Features**
-* On-demand availability of carriers: locate the driver that suits you best acording to his location 
-* Trip Management: Organizing and aligning new carriers acording to their current location 
-* Keeping a record of all the trips (with details)
-* Enabling cost efficency with routes and fuel optimization: design most efficient trips
-
-## Intelligent fleet management from Bosch
-
-**Features**
-* Fuel consumption analyses
-* Electronic logbook with theft warning capability
-* Vehicle localization via gps
-* On Board Diagnosis (OBD)
-* Meaningful controlling instruments for fleet management
-* Maximum data security through modern encryption techniques
-
-
