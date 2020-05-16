@@ -50,6 +50,7 @@ _What each group member wants to learn during this project, starting with an MVP
 * Data visualizations
 * User research
 * Architecture (VM, server, database)
+* Project management and documentation
 * Not interested: -
 
 **Jakob**
@@ -63,4 +64,4 @@ _What each group member wants to learn during this project, starting with an MVP
 * User research & dashboard concept (user needs, competitors, target groups...): Johannes, Lucie, Larisa, Tim, Jakob
 * Architecture (virtual machine, batch or streaming data processing, server, ...): Tim, Johannes, Jakob
 * Data analytics (data preparation, descriptive analysis, data viszualizations with Dash, ...): Lucie, Larisa, Jakob, Tim
-* Project management (GitHub tickets, sprints, tasks):  Johannes
+* Project management (GitHub tickets, sprints, tasks, documentation):  Johannes
