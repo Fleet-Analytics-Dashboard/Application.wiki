@@ -12,13 +12,13 @@
 # 1. General
 _This section is about the result of researching internet articles, scientific papers, and surveys about optimizing automotive fleets_
 ## 1.1. Surveys
-* (2015 Fleet and Vehicle Management Survey Findings)[https://www.verizonconnect.com/resources/article/2015-fleet-and-vehicle-management-survey-findings/] 
-* (Fleet Management & Asset Tracking Survey)[http://www.ceswireless.com/downloads/PB1530%20Fleet%20Management%20Survey.pdf]
-* (Fleet Managers and Their Environment: A Survey)[https://www.automotive-fleet.com/147786/fleet-managers-and-their-environment-a-survey]
+* [2015 Fleet and Vehicle Management Survey Findings](https://www.verizonconnect.com/resources/article/2015-fleet-and-vehicle-management-survey-findings/)
+* [Fleet Management & Asset Tracking Survey](http://www.ceswireless.com/downloads/PB1530%20Fleet%20Management%20Survey.pdf)
+* [Fleet Managers and Their Environment: A Survey](https://www.automotive-fleet.com/147786/fleet-managers-and-their-environment-a-survey)
 ## 1.2. Internet articles
 **Sustainability**
-_The dashboard could improve the sustainability of companies (Corporate social responsibility
-)[https://en.wikipedia.org/wiki/Corporate_social_responsibility]
+
+_The dashboard could improve the sustainability of companies [Corporate social responsibility](https://en.wikipedia.org/wiki/Corporate_social_responsibility)_
 ![image](https://user-images.githubusercontent.com/33202527/82127024-f7768780-97b0-11ea-9822-e55519be06c2.png)
 * Reward system
 * Social responsibility 
