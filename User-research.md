@@ -55,6 +55,21 @@ _The dashboard could improve the sustainability of companies [Corporate social r
 * Keeping a record of all the trips (with details)
 * Enabling cost efficency with routes and fuel optimization: design most efficient trips
 
+## 2.3. Akveo Fleet Management
+
+**Features**
+* Vehicle Meta Data (typ/year/licence plate)
+* Key indicators (Battery / Engine / Oil / Gas)
+* Vehicle position (current position/checkpoints/ in time?)
+* Event notifications (success errors /warnings)
+* Real Time Telemetrics (Fuel consumption / Average Speed)
+* Vehicle details (driver/type)
+* Active and finished trips (status/duration/distance covered/date)
+* Maintenance Handling (Planning/History)
+* Analytics (Revenue/Profit)
+
+Demo: [Akveo Demo](https://templates.akveo.com/fleet-management-demo/overview/vehicles-overview)
+
 # 3. Target groups
 _There are the identified target groups that needs should be satisfied and chose fleet managers as our main one:_
 1. Fleet manager or decision makers
