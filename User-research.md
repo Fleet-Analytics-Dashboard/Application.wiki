@@ -95,43 +95,32 @@ _There are the identified target groups that needs should be satisfied and chose
 # 4. User needs
 _The results gathered were categorized using various models from decision science and information technology acceptance. Only the needs the fleet managers were considered:_
 
-1. Usefulness
-* company value
+1. Usefulness & Ease of use
+* Decrease fuel consumption (e.g. efficient routes, reduce unnecessary braking, effective driving, avoid hard braking, avoid steep acceleration, avoid exceeding speed limit, avoid, carbon emissions)
+* Reduce truck downtime (e.g. efficient maintenance = repair frequency, vehicle life span, efficient breaks, reduce unnecessary braking, truck checks after hard braking, comply with break times, maintenance planning and history, material efficient driving style ([Download Paper](https://bit.ly/35CjtOQ)))
+* Optimize route costs and delivery time (detect deviations from the optimal route, traffic jam prediction)
+* Improving fleet organization (e.g. displaying truck routes, average consumption, average speed, distance covered, date)
+
+3. Sustainability
 * economical driving (l/100 km, braking and accelerating forces as indicators for inefficient driving style)
-* material efficient driving style ([Download Paper](https://bit.ly/35CjtOQ))
-* control of working hours and statutory breaks 
-
-2. Ease of use
-* Decrease fuel consumption (e.g. efficient routes, reduce unnecessary braking, effective driving, avoid hard braking, avoid steep acceleration, avoid exceeding speed limit, avoid )
-* Reduce truck downtime (e.g. efficient maintenance = repair frequency, vehicle life span, efficient breaks, reduce unnecessary braking, truck checks after hard braking, comply with break times)
-* Optimize route (detect deviations from the optimal route)
-* Improving fleet organization (e.g. displaying truck routes, average consumption)
-* Cost / time per delivery
-* theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly)
-* deviated from the calculated route 
-* truck standing still
-
-3. Social:
-* relatedness
-* popularity
-* sharing
-* loyalty (show best truck drivers)
-* collaborative
-
-4. Sustainability
+* social? relatedness, popularity, sharing, loyalty (show best truck drivers), collaborative
 * social responsibility for the environment
 * driving with foresight -> lower fuel consumption and minimize maintenance (breaks, …)
 
-5. Learnability easy to learn, tooltips, 
-6. Customization personalization of content
+4. Customization personalization of content
 * Different views for roles (2 layouts -> strategical view vs realtime view) 
 * Responsive 
 * Adaptable -> delete or add diagrams from menu 
-7. Hedonic motivation fun to do
-8. Self-actualization have a deeper sense of purpose
-9. Security 
-10. Autonomy
-11. Facilitating Conditions
+
+5. Security 
+* theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly)
+* Check points reached (if you dont reach it for a long time, an alarm will be given)
+
+6. Hedonic motivation (fun to do)
+7. Self-actualization (have a deeper sense of purpose)
+8. Learnability easy to learn, tooltips, 
+9. Autonomy
+10. Facilitating Conditions
 
 # 5. Persona
 **Background:**
