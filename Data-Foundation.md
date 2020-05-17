@@ -91,12 +91,15 @@ List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharep
 **Attributes**
 |Attributes|Description|
 | --- | --- |
+| boxId | identifies the truck (and in our case also the driver, 1:1 relationship) |
 | brakePedal | no average values can be determined here; also no min or max values, since we have boolean values |
 |  | this column is used for the extraction of further information |  
 |  | for each boxId it is determined how many times the breakPedal was used |
-|  | the results are saved in the brakePedal_0 and breakPedal_1 |
-|  | the brake_ration is the frequency, how often it was the break pedal was used |
-|  | The result is saved in the truckdata data frame. The two columns fast_count_ratio and slow_count_ratio are formed by setting the two columns fast_count and slow_count in relation to the column id_count (see image1) |
+|  | the results are saved in the **brakePedal_0** and **breakPedal_1** |
+|  | the **brake_ration** is the frequency, how often it was the break pedal was used |
+|  | The result is saved in the truckdata data frame. The two columns **fast_count_ratio** and **slow_count_ratio** are formed by setting the two columns fast_count and slow_count in relation to the column id_count (see image1) |
+| acceleration | min, max values and arithmetic mean |
+| consumption | min, max values and arithmetic mean | 
 | speed_km | min, max values and arithmetic mean |
 |  | using the speed column we can determine how many times the upper or the lower speed limit was exceeded |
 |  | Increased fuel consumption values ​​are recorded when certain speed values ​​are exceeded or not reached |
