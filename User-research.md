@@ -124,6 +124,9 @@ _The results gathered were categorized using various models from decision scienc
 
 5. Learnability easy to learn, tooltips, 
 6. Customization personalization of content
+* Different views for roles (2 layouts -> strategical view vs realtime view) 
+* Responsive 
+* Adaptable -> delete or add diagrams from menu 
 7. Hedonic motivation fun to do
 8. Self-actualization have a deeper sense of purpose
 9. Security 
@@ -139,14 +142,12 @@ _The results gathered were categorized using various models from decision scienc
 -	Head of fleet management
 -	Responsibilities: planning and reporting
 
-
 **Demography:**
 
 -	50 years old
 -	Male
 -	Married
 -	3 children
-
 
 **Identifiers:**
 
@@ -155,14 +156,12 @@ _The results gathered were categorized using various models from decision scienc
 -	Fleet management is his “baby”, he uses Excel for everything
 -	When it gets stressful, it’s sometimes hard for him to keep an overview
 
-
 **Challenges:**
 -	The boss of Klaus wants him to be more efficient, but right now he really doesn’t know how. He has access to a lot of data, but he doesn’t know how to handle it and get the most out of it.
 Expectations, goals & emotions:
 -	Klaus hopes for a system that let him keep control of the situation even if it gets very stressful.
 -	Klaus wants to live up to the expectations of his bosses
 -	Klaus hopes to save time in evaluating his daily key figures
-
 
 **Ideal solution:**
 
@@ -177,4 +176,4 @@ Expectations, goals & emotions:
 -	Klaus has always managed things the way he does and that went well
 -	For Klaus, visualizations are "schnickschnack" and superfluous
 -	Klaus doubts that  visualizations of his key figures can add value, or even replace his own system
--	Klaus is afraid that additional tools mean additional effort
+-	Klaus is afraid that additional tools mean additional effor
