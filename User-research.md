@@ -16,6 +16,22 @@ _This section is about the result of researching internet articles, scientific p
 * [2015 Fleet and Vehicle Management Survey Findings](https://www.verizonconnect.com/resources/article/2015-fleet-and-vehicle-management-survey-findings/)
 * [Fleet Management & Asset Tracking Survey](http://www.ceswireless.com/downloads/PB1530%20Fleet%20Management%20Survey.pdf)
 * [Fleet Managers and Their Environment: A Survey](https://www.automotive-fleet.com/147786/fleet-managers-and-their-environment-a-survey)
+
+**Key Findings**
+
+advantages of fleet management systems:
+* Lower costs, 
+* improved productivity, 
+* enhanced customer service
+* decrease in fuel consumption
+* improved vehicle maintenance,
+* decrease in accident costs
+* Product tracking 
+
+Challenges Facing Fleet Managers: 
+* vehicle maintenance ranked first on the list, with tires, fuel and oil, and brakes being the costliest services (—> alerting managers when routine work needs to be completed, providing more control over fleet performance)
+*reduce fuel usage and lower greenhouse emissions by monitoring speed and increasing awareness of idle time
+
 ## 1.2. Internet articles
 **Sustainability**
 
