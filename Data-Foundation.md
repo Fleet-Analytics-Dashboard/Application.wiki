@@ -71,16 +71,16 @@ List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharep
 | altitude | always with the value 0, not relevant |
 | acceleration |    |
 | brakePedal | boolean value (1 for using the break pedal and 0 for not using it) |
-| consumption |   |
-| currentSpeed and lastSpeed | not sure if useful |
+| consumption | km driven/amount of fuel used  |
+| currentSpeed and lastSpeed | not converted |
 | timeStamp, currentTimeStamp and lastTimeStamp |   |
 | horizontalAccuracy | values from 1 to 7 |
 | verticalAccuracy | single value of 20 |
-| humidity |   |
+| humidity | values from 31 to 93 (%) |
 | visibility | single value of 0, not useful |
 | id | second id, still no idea why |
-| pressure |   |
-| temperature |not sure in which format, but most likely not useful | 
+| pressure | values from 969 to 1033 |
+| temperature | values from 5.9 to 11.9 (Celsius degrees)  | 
 | speed | speed in two form, was converted to km/h; we will use **speed_kmH** |
 
 ### 1.2.2. Data frame "truckdata"
