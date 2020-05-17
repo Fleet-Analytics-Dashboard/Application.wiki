@@ -95,21 +95,21 @@ _There are the identified target groups that needs should be satisfied and chose
 # 4. User needs
 _The results gathered were categorized using various models from decision science and information technology acceptance. Only the needs the fleet managers were considered:_
 
-1. Usefulness (effectiveness)
+1. Usefulness
 * company value
 * economical driving (l/100 km, braking and accelerating forces as indicators for inefficient driving style)
 * material efficient driving style ([Download Paper](https://bit.ly/35CjtOQ))
 * control of working hours and statutory breaks 
 
-2. Efficiency
-* Cost per delivery
-* time per delivery 
-* truck downtimes
-* average utilization (maybe as percentage of full potential)
-* Vehicle life span and/or frequency of repairs
+2. Ease of use
+* Decrease fuel consumption (e.g. efficient routes, reduce unnecessary braking, effective driving, avoid hard braking, avoid steep acceleration, avoid exceeding speed limit, avoid )
+* Reduce truck downtime (e.g. efficient maintenance = repair frequency, vehicle life span, efficient breaks, reduce unnecessary braking, truck checks after hard braking, comply with break times)
+* Optimize route (detect deviations from the optimal route)
+* Improving fleet organization (e.g. displaying truck routes, average consumption)
+* Cost / time per delivery
 * theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly)
 * deviated from the calculated route 
-* truck standing still outside of break times
+* truck standing still
 
 3. Social:
 * relatedness
