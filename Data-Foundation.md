@@ -1,20 +1,16 @@
 _This page consists all of the research done to decide on the right data foundation for this project_
 
-# 1. Batch analysis
-## 1.1. External Data 
+# 1. Batch data
 _Processing and analysing blocks of data that have already been stored over a period of time. For example, every 20 minutes all the transaction that have been performed by a major financial firm in a week is processed and analysed. This data contains millions of records for a day that can be stored as a file. Tools for processing data in batches are for example Hadoop MapReduce._
 
 Reference: https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103
 
-## Possible Data Sources
-
-
-### 1.1. NREL Fleet DNA project Truck Platooning Data
+## 1.1. NREL Fleet DNA project Truck Platooning Data
 [Link](https://data.world/smartcolumbusos/636302d3-1197-4d38-9abf-9ffef44d4570)
 
 This data represents fleet DNA data collected between 07/2008 to 07/2014 by NREL. Commercial fleet vehicle operating data including vehicle speed distribution, starts, stops, braking, idling time, kinetic intensity, etc., are collected from 486 vehicles over a span of 4705 days.
 
-### 1.1.2. Summary
+**Summary**
 
 List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharepoint.com/:x:/g/personal/ts170_hdm-stuttgart_de/EQ8tYxWNVxlGuELcVNVNVLcBjXW0F0mFaVj2zhUwEodKwQ?e=z76tbz)
 
@@ -52,8 +48,7 @@ List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharep
     - C5 (40 - 50 mph speed limit)
   - Acceleration, Speed and Distance covered on different categories
 
-
-### 1.2. Batch Data - Masterthesis
+## 1.2. Master thesis data
 ![2020-05-15_11h10_59](https://user-images.githubusercontent.com/49101645/82033836-97db8780-969d-11ea-9fc7-69a2acf0fff0.png)
 * The orange marked columns in the truckdata data frame are only used to calculate the respective conditions. These are then removed
 * The description of the table and its values is under 1.2.2.
@@ -109,7 +104,7 @@ List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharep
 
 To sum up, the "truckdata" dataset is the most relevant for controlling decisions. It contains cleaned and converted values that could be helpful in the decision-making process. 
 
-# 2. Real-time analysis
+# 2. Real-time data
 _Stream processing is a golden key if you want analytics results in real time.  Stream processing allows you to feed data into analytics tools as soon as they get generated and get instant analytics results. There are multiple open source stream processing platforms such as Apache Kafka, Apache Flink, Apache Storm, WSO2 Stream Processor. These are possible solutions for doing real-time data analytics are:_
 
 Reference: https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103
@@ -145,7 +140,6 @@ All output files written by SUMO are in XML-format by default. However, with the
   - **vehicle routes information:** information about each vehicle's routes over simulation run
   - **stop output:** information about vehicle stops and loading/unloading of persons and containers
   - **battery usage:** information about battery state for electric vehicles
-
 
 **Summary**
 Sumo might be a bit of an overkill for our project since can do way more than we need. We would need some time just for the setup of the simulation even if we decide to use the Cologne scenario. As described above the Data-Output of the Simulation is quite informative and could be very useful for our project. Setting up the Simulation with the Colone Scenario could produce realistic and rich Data-Outputs, if we can master the setup in time.
