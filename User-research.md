@@ -5,7 +5,7 @@
 - [2. Competitors](#2-competitors)
   * [2.1. Intelligent fleet management from Bosch](#21-intelligent-fleet-management-from-bosch)
   * [2.2. The Uber for logistics](#22-the-uber-for-logistics)
-  * [2.3. Akveo Fleet Management](#23 Akveo-Fleet-Management)
+  * [2.3. Akveo Fleet Management](#23-Akveo-Fleet-Management)
 - [3. Target groups](#3-target-groups)
 - [4. User needs](#4-user-needs)
 - [5. Persona](#5-persona)
