@@ -30,7 +30,7 @@ advantages of fleet management systems:
 
 Challenges Facing Fleet Managers: 
 * vehicle maintenance ranked first on the list, with tires, fuel and oil, and brakes being the costliest services (—> alerting managers when routine work needs to be completed, providing more control over fleet performance)
-*reduce fuel usage and lower greenhouse emissions by monitoring speed and increasing awareness of idle time
+* reduce fuel usage and lower greenhouse emissions by monitoring speed and increasing awareness of idle time
 
 ## 1.2. Internet articles
 **Sustainability**
