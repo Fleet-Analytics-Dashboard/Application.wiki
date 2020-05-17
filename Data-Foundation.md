@@ -63,23 +63,25 @@ List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharep
 * represents the basis for the data frame "truckdata", which aggregates various information at the level of the individual trucks 
 
 **Attributes** 
-* _id
-* boxId: identifies the truck (and in our case also the driver, 1:1 relationship)
-* Position - divided in three attributes: longitude, latitude, type (always with the value "point", not much relevant) 
-* altitude: always with the value 0, not relevant
-* acceleration
-* brakePedal: boolean value (1 for using the break pedal and 0 for not using it)
-* consumption
-* currentSpeed and lastSpeed (not sure if useful) 
-* timeStamp, currentTimeStamp and lastTimeStamp
-* horizontalAccuracy: values from 1 to 7 
-* verticalAccuracy: single value of 20 
-* humidity
-* visibility: single value of 0, not useful 
-* id (second id, still no idea why) 
-* pressure
-* temperature (not sure in which format, but most likely not useful) 
-* speed: speed in two form, was converted to km/h; we will use **speed_kmH**
+|Attributes|Description|
+| --- | --- |
+| _id|    |
+| boxId | identifies the truck (and in our case also the driver, 1:1 relationship) |
+| Position | divided in three attributes: longitude, latitude, type (always with the value "point", not much relevant) |
+| altitude | always with the value 0, not relevant |
+| acceleration |    |
+| brakePedal | boolean value (1 for using the break pedal and 0 for not using it) |
+| consumption |   |
+| currentSpeed and lastSpeed | not sure if useful |
+| timeStamp, currentTimeStamp and lastTimeStamp |   |
+| horizontalAccuracy | values from 1 to 7 |
+| verticalAccuracy | single value of 20 |
+| humidity |   |
+| visibility | single value of 0, not useful |
+| id | second id, still no idea why |
+| pressure |   |
+| temperature |not sure in which format, but most likely not useful | 
+| speed | speed in two form, was converted to km/h; we will use **speed_kmH** |
 
 ### 1.2.2. Data frame "truckdata"
 * derived from the data frame "livedata"
@@ -87,19 +89,20 @@ List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharep
 * the following data are decisive for the grouping of the control strategies: speed_km, consumption, acceleration, brakePedal 
 
 **Attributes**
-* brakePedal: no average values can be determined here; also no min or max values, since we have boolean values 
-  * this column is used for the extraction of further information 
-  * for each boxId it is determined how many times the breakPedal was used
-  * the results are saved in the brakePedal_0 and breakPedal_1
-  * the brake_ration is the frequency, how often it was the break pedal was used
-  * The result is saved in the truckdata data frame. The two columns fast_count_ratio and slow_count_ratio are formed by setting the two columns fast_count and slow_count in relation to the column id_count (see image1) 
-* speed_km: min, max values and arithmetic mean 
-  * using the speed column we can determine how many times the upper or the lower speed limit was exceeded
-  * Increased fuel consumption values ​​are recorded when certain speed values ​​are exceeded or not reached
-  * in the master thesis 20 km / h and 80 km / h were set as exemplary threshold values
-  * the exceeding of one of the limits is checked using the boxId 
-
-* Id: the number of lines written per truck is determined for the column Id; This can later be used to set values ​​in relation to the number of time slices written
+|Attributes|Description|
+| --- | --- |
+| brakePedal | no average values can be determined here; also no min or max values, since we have boolean values |
+|  | this column is used for the extraction of further information |  
+|  | for each boxId it is determined how many times the breakPedal was used |
+|  | the results are saved in the brakePedal_0 and breakPedal_1 |
+|  | the brake_ration is the frequency, how often it was the break pedal was used |
+|  | The result is saved in the truckdata data frame. The two columns fast_count_ratio and slow_count_ratio are formed by setting the two columns fast_count and slow_count in relation to the column id_count (see image1) |
+| speed_km | min, max values and arithmetic mean |
+|  | using the speed column we can determine how many times the upper or the lower speed limit was exceeded |
+|  | Increased fuel consumption values ​​are recorded when certain speed values ​​are exceeded or not reached |
+|  | in the master thesis 20 km / h and 80 km / h were set as exemplary threshold values |
+|  | the exceeding of one of the limits is checked using the boxId |
+| Id | the number of lines written per truck is determined for the column Id; This can later be used to set values ​​in relation to the number of time slices written |
 
 To sum up, the "truckdata" dataset is the most relevant for controlling decisions. It contains cleaned and converted values that could be helpful in the decision-making process. 
 
