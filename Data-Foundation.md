@@ -17,8 +17,8 @@ Truck platooning is the linking of two or more trucks in convoy, using connectiv
 The truck at the head of the platoon acts as the leader, with the vehicles behind reacting and adapting to changes in its movement – requiring little to no action from drivers.
 
 ### 1.1.3. Summary
-
-List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharepoint.com/:x:/g/personal/ts170_hdm-stuttgart_de/EQ8tYxWNVxlGuELcVNVNVLcBjXW0F0mFaVj2zhUwEodKwQ?e=z76tbz)
+[Link to Paper](https://www.nrel.gov/docs/fy14osti/62572.pdf) with Information regarding the generation of the Dataset
+Excel List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharepoint.com/:x:/g/personal/ts170_hdm-stuttgart_de/EQ8tYxWNVxlGuELcVNVNVLcBjXW0F0mFaVj2zhUwEodKwQ?e=z76tbz)
 
 - Every column represents one day for one vehicle + driver
 - Everything in American units
