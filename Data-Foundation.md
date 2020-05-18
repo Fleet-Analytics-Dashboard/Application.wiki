@@ -18,6 +18,7 @@ The truck at the head of the platoon acts as the leader, with the vehicles behin
 
 ### 1.1.3. Summary
 [Link to Paper](https://www.nrel.gov/docs/fy14osti/62572.pdf) with Information regarding the generation of the Dataset
+
 Excel List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharepoint.com/:x:/g/personal/ts170_hdm-stuttgart_de/EQ8tYxWNVxlGuELcVNVNVLcBjXW0F0mFaVj2zhUwEodKwQ?e=z76tbz)
 
 - Every column represents one day for one vehicle + driver
