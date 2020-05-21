@@ -168,15 +168,13 @@ _The results gathered were categorized using various models from decision scienc
 * Adopt an anticipatory driving style avoiding unnecessary accelerations and  braking. These situations are the ones, into a driving cycle, consuming more fuel (note that in this paper the expression “driving cycle” always refers to a wider concept than usual, containing all possible factors influencing vehicle emissions16). [Driving style influence on car CO2 emissions](https://www.researchgate.net/publication/257622980_Driving_style_influence_on_car_CO2_emissions)
 * Use the engine as efficiently as possible. As the engine efficiency increases with the engine load and the internal friction loss decreases with decreasing the engine speed, the combina-tion of high loads and low engine speeds allows to spend less fuel for the same power sup-plied by the engine. [Driving style influence on car CO2 emissions](https://www.researchgate.net/publication/257622980_Driving_style_influence_on_car_CO2_emissions)
 
-**3. Customization personalization of content**
+**3. Customization**
 * fleet managers have different roles, which need different functionalities (purchasing agents, sales personnel, and supply chain managers)
 * Dropdown with different views (for each role / strategical vs realtime) 
-* modulare modular personalization (views are adaptable by giving the option to delete, search, or add visualizations) 
+* Modular personalization (views are adaptable by giving the option to delete, search, or add visualizations) 
 
-**4. Security**
-* theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly)
-* Check points reached (if you dont reach it for a long time, an alarm will be given)
-
+**Other unconsidered factors:**
+4. Security: theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly); Check points reached (if you dont reach it for a long time, an alarm will be given)
 5. Hedonic motivation (fun to do)
 6. Self-actualization (have a deeper sense of purpose)
 7. Learnability easy to learn, tooltips, 
