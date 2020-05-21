@@ -1,26 +1,30 @@
 _This page consists all of the research done to decide on the right data foundation for this project_
 
 # 1. Batch data
-_Processing and analysing blocks of data that have already been stored over a period of time. For example, every 20 minutes all the transaction that have been performed by a major financial firm in a week is processed and analysed. This data contains millions of records for a day that can be stored as a file. Tools for processing data in batches are for example Hadoop MapReduce._
+_Processing and analysing blocks of data that have already been stored over a period of time. For example, all the transaction that have been performed by a major financial firm in a week. This data contains millions of records for a day that can be stored as a file. Tools for processing data in batches are for example Hadoop or MapReduce._
 
-Reference: https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103
+Reference: [Batch Processing vs Stream Processing
+ ](https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103)
 
 ## 1.1. NREL Fleet DNA project Truck Platooning Data
-[Link](https://data.world/smartcolumbusos/636302d3-1197-4d38-9abf-9ffef44d4570)
+_This data represents fleet DNA data collected between 07/2008 to 07/2014 by NREL. Commercial fleet vehicle operating data including vehicle speed distribution, starts, stops, braking, idling time, kinetic intensity, etc., are collected from 486 vehicles over a span of 4705 days._
 
-This data represents fleet DNA data collected between 07/2008 to 07/2014 by NREL. Commercial fleet vehicle operating data including vehicle speed distribution, starts, stops, braking, idling time, kinetic intensity, etc., are collected from 486 vehicles over a span of 4705 days.
+The raw data can be found here: [NREL Fleet DNA project Truck Platooning Data](https://data.world/smartcolumbusos/636302d3-1197-4d38-9abf-9ffef44d4570)
 
-### 1.1.2. What is Truck Platooning?
-[Link to Paper](https://www.acea.be/uploads/publications/Platooning_roadmap.pdf)
+**Truck Platooning Explanation**
 
 Truck platooning is the linking of two or more trucks in convoy, using connectivity technology and automated driving support systems. These vehicles automatically maintain a set, close distance between each other when they are connected for certain parts of a journey, for instance on motorways.
 The truck at the head of the platoon acts as the leader, with the vehicles behind reacting and adapting to changes in its movement – requiring little to no action from drivers.
 
-### 1.1.3. Summary
-[Link to Paper](https://www.nrel.gov/docs/fy14osti/62572.pdf) with Information regarding the generation of the Dataset
+Resource: [Truck platooning explanation](https://www.acea.be/uploads/publications/Platooning_roadmap.pdf)
 
-Excel List of all Attributes and rough summary [here](https://hdmstuttgartde-my.sharepoint.com/:x:/g/personal/ts170_hdm-stuttgart_de/EQ8tYxWNVxlGuELcVNVNVLcBjXW0F0mFaVj2zhUwEodKwQ?e=z76tbz)
+**Data Set Explanation**
 
+Information regarding the generation of the Dataset can be found here: [Fleet DNA Project – Data Dictionary for Public Download Files](https://www.nrel.gov/docs/fy14osti/62572.pdf)
+
+Overview of all attributes and rough summary can be viewed in this excel file: [NREL data overview](https://hdmstuttgartde-my.sharepoint.com/:x:/g/personal/ts170_hdm-stuttgart_de/EQ8tYxWNVxlGuELcVNVNVLcBjXW0F0mFaVj2zhUwEodKwQ?e=z76tbz)
+
+**Findings**
 - Every column represents one day for one vehicle + driver
 - Everything in American units
 - No explanation for the calculation of some values
