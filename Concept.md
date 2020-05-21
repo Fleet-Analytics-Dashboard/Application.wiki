@@ -4,7 +4,7 @@ _This page shows the concept of our page inclusively the mockup_
 _The mockup can be found here:_
 [Balsamiq Fleet Board Mockup](https://balsamiq.cloud/snuv5e3/pt023u/r790E)
 
-**Possible views**
+# 2. Possible Dashboard Views
 _These are the possible views of the dashboard:_
 * Overview: collection of most important visualizations
 * Controlling / Finance: revenue, profit, vehicles capacity, fuel costs, maintenance costs, insurance costs, carbon footprint, vehicles on down, vehicles with late deliveries 
