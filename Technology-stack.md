@@ -55,7 +55,7 @@ _Dash is a productive Python framework for building web applications. Written on
 * Python data analytics tool (e.g. Pandas)
 * dashboard with Angular, Angular Material UI components, and a respective data visualization tool (e.g. ngxchart)
 
-** Python Libraries for Data Science**
+**Python Libraries for Data Science**
 1. Pandas
 2. NumPy
 3. SciPy
