@@ -22,20 +22,16 @@ _A minimum viable product will be build with just enough features to satisfy ear
 * batch processing of the telematic data (leaving the option open to implement streaming processing later)
 
 ## 1.2. Optimal product
-_The optimal dashboard should have the following technology (the more difficult technology will be implemented step by step):_
+_PLEASE CORRECT LATER HERE. The optimal dashboard should have the following technology (the more difficult technology will be implemented step by step):_
 
 * Python framework Dash for building web dashboards (facilitates Flask, Plotly.js, and React.js)
 * Apache Spark for the distribution of data analysis
 * (Google Cloud)[https://console.cloud.google.com/getting-started?pli=1]: for the virtual machine
 * Apache Kafka, Flink, or Storm for data streaming
 
-
-_PLEASE SPECIFY LATER HERE_
-
 # 2. Web applications stacks
 _The **Python Dash web application stack** was chosen for this project. It is easier to scale and provides more complex and dynamic data visualizations than the stack with the **Angular dashboard with Python analytics tools**. Most team members want to work with Python, therefore the Shiny was discarded._
 
-The stacks were:_
 ## 2.1. Python Dash
 _Dash is a productive Python framework for building web applications. Written on top of Flask, Plotly.js, and React.js, Dash is ideal for building data visualization apps with highly custom user interfaces in pure Python. It's particularly suited for anyone who works with data in Python_
 
@@ -61,7 +57,8 @@ _Dash is a productive Python framework for building web applications. Written on
 3. SciPy
 4. Matplotlib 
 5. TensorFlow
-Reference: (Top 10 Python Libraries for Data Science)[https://towardsdatascience.com/top-10-python-libraries-for-data-science-cd82294ec266]
+
+Reference: [Top 10 Python Libraries for Data Science](https://towardsdatascience.com/top-10-python-libraries-for-data-science-cd82294ec266)
 
 **Angular data visualization tools**
 1. [ngx-charts](https://swimlane.github.io/ngx-charts/#/ngx-charts/bar-vertical)
