@@ -1,1 +1,0 @@
-_This page is about designing a dashboard that fits the user needs_
