@@ -12,28 +12,25 @@
 
 # 1. General
 _This section is about the result of researching internet articles, scientific papers, and surveys about optimizing automotive fleets_
-## 1.1. Surveys
+## 1.1. Online research
+**Key findings**
+
+* reduce costs (decrease in fuel consumption, reduce idle time of automotives, improved routing)
+* vehicle maintenance (tires, fuel and oil, and brakes; alerts)
+* keeping drivers safe (reduce accidents)
+* reduction in labor costs (reduce idle time)
+* lower greenhouse emissions (monitoring speed, acceleration, breaking, and idle time)
+* enhanced customer service (product tracking, delivery alerts)
+* fleet managers have different roles (purchasing agents, sales personnel, and supply chain managers)
+
+**Resources**
+
+* 
 * [2015 Fleet and Vehicle Management Survey Findings](https://www.verizonconnect.com/resources/article/2015-fleet-and-vehicle-management-survey-findings/)
 * [Fleet Management & Asset Tracking Survey](http://www.ceswireless.com/downloads/PB1530%20Fleet%20Management%20Survey.pdf)
 * [Fleet Managers and Their Environment: A Survey](https://www.automotive-fleet.com/147786/fleet-managers-and-their-environment-a-survey)
 
-**Key Findings**
-
-advantages of fleet management systems:
-* Lower costs, 
-* improved productivity, 
-* enhanced customer service
-* decrease in fuel consumption
-* improved vehicle maintenance,
-* decrease in accident costs
-* Product tracking 
-
-Challenges Facing Fleet Managers: 
-* vehicle maintenance ranked first on the list, with tires, fuel and oil, and brakes being the costliest services (—> alerting managers when routine work needs to be completed, providing more control over fleet performance)
-* reduce fuel usage and lower greenhouse emissions by monitoring speed and increasing awareness of idle time
-
-## 1.2. Internet articles
-**Sustainability**
+**Closer examination of sustainability**
 
 _The dashboard could improve the sustainability of companies [Corporate social responsibility](https://en.wikipedia.org/wiki/Corporate_social_responsibility)_
 ![image](https://user-images.githubusercontent.com/33202527/82127024-f7768780-97b0-11ea-9822-e55519be06c2.png)
@@ -47,11 +44,6 @@ _The dashboard could improve the sustainability of companies [Corporate social r
 * green IT
 * resource efficient driving
 * travel management
- 
-**Motto**
-* Sustainable performance optimization of vehicle fleet
-* building solution for a better future
-
 
 # 2. Competitors
 ## 2.1. Intelligent fleet management from Bosch
