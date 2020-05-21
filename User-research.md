@@ -103,9 +103,8 @@ _The results gathered were categorized using various models from decision scienc
 
 **2. Sustainability**
 * economical driving (l/100 km, braking and accelerating forces as indicators for inefficient driving style)
-* social? relatedness, popularity, sharing, loyalty (show best truck drivers), collaborative
-* social responsibility for the environment
-* driving with foresight -> lower fuel consumption and minimize maintenance (breaks, …)
+* Adopt an anticipatory driving style avoiding unnecessary accelerations and  braking. These situations are the ones, into a driving cycle, consuming more fuel (note that in this paper the expression “driving cycle” always refers to a wider concept than usual, containing all possible factors influencing vehicle emissions16). [Driving style influence on car CO2 emissions](https://www.researchgate.net/publication/257622980_Driving_style_influence_on_car_CO2_emissions)
+* Use the engine as efficiently as possible. As the engine efficiency increases with the engine load and the internal friction loss decreases with decreasing the engine speed, the combina-tion of high loads and low engine speeds allows to spend less fuel for the same power sup-plied by the engine. [Driving style influence on car CO2 emissions](https://www.researchgate.net/publication/257622980_Driving_style_influence_on_car_CO2_emissions)
 
 **3. Customization personalization of content**
 * Different views for roles (2 layouts -> strategical view vs realtime view) 
