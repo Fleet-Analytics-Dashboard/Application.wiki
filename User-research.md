@@ -21,11 +21,10 @@ _This section is about the result of researching internet articles, scientific p
 * reduction in labor costs (reduce idle time)
 * lower greenhouse emissions (monitoring speed, acceleration, breaking, and idle time)
 * enhanced customer service (product tracking, delivery alerts)
-* fleet managers have different roles (purchasing agents, sales personnel, and supply chain managers)
+* fleet managers have different roles, which need different funtionalities (purchasing agents, sales personnel, and supply chain managers)
 
 **Resources**
 
-* 
 * [2015 Fleet and Vehicle Management Survey Findings](https://www.verizonconnect.com/resources/article/2015-fleet-and-vehicle-management-survey-findings/)
 * [Fleet Management & Asset Tracking Survey](http://www.ceswireless.com/downloads/PB1530%20Fleet%20Management%20Survey.pdf)
 * [Fleet Managers and Their Environment: A Survey](https://www.automotive-fleet.com/147786/fleet-managers-and-their-environment-a-survey)
@@ -65,24 +64,42 @@ _The dashboard could improve the sustainability of companies [Corporate social r
 * Enabling cost efficency with routes and fuel optimization: design most efficient trips
 
 ## 2.3. Akveo Fleet Management
-
+![image](https://user-images.githubusercontent.com/33202527/82584715-287e0000-9b95-11ea-83d4-cdd1922712d1.png)
 **Features**
-* Vehicle Meta Data (typ/year/licence plate)
+
+* Vehicle Meta Data (type / year / licence / plate)
 * Key indicators (Battery / Engine / Oil / Gas)
 * Vehicle position (current position/checkpoints/ in time?)
-* Event notifications (success errors /warnings)
+* Event notifications (success / errors /warnings / side route / being late / driving / parked)
+* Trips overviews ( vehicle / driver / delivery time / products shipped / scheduled / history)
 * Real Time Telemetrics (Fuel consumption / Average Speed)
 * Vehicle details (driver/type)
 * Active and finished trips (status/duration/distance covered/date)
 * Maintenance Handling (Planning/History)
-* Analytics (Revenue/Profit)
+* Analytics ( Revenue / Profit / expenses / labor hours / trips performance / co2 emissions / idle time costs / driving distance )
 
-Demo: [Akveo Demo](https://templates.akveo.com/fleet-management-demo/overview/vehicles-overview)
+Resource: [Akveo Demo](https://templates.akveo.com/fleet-management-demo/overview/vehicles-overview)
+
+## 2.4. Transportation & Logistics – Fleet Management Dashboard
+![image](https://user-images.githubusercontent.com/33202527/82584571-f9678e80-9b94-11ea-96ba-7cbdfbe15c59.png)
+**Features**
+
+* overall (on the way / available / out for maintenance) 
+* costs (maintenance / fuel / breakdown)
+* insurance costs
+* oldest vehicles
+* type of vehicles (trucks / cars -> filter drill down)
+
+Resource: [Transportation & Logistics – Fleet Management Dashboard](https://www.idashboards.com/dashboard-examples/transportation-logistics-dashboard-fleet-management/)
 
 # 3. Target groups
 _There are the identified target groups that needs should be satisfied and chose fleet managers as our main one:_
 1. Fleet manager or decision makers
 2. Drivers (for real time analysis and optimization of driving habits)
+
+**Motto**
+* Sustainable performance optimization of vehicle fleet
+* building solution for a better future
 
 # 4. User needs
 _The results gathered were categorized using various models from decision science and information technology acceptance. Only the needs the fleet managers were considered:_
@@ -156,4 +173,4 @@ Expectations, goals & emotions:
 -	Klaus has always managed things the way he does and that went well
 -	For Klaus, visualizations are "schnickschnack" and superfluous
 -	Klaus doubts that  visualizations of his key figures can add value, or even replace his own system
--	Klaus is afraid that additional tools mean additional effor
+-	Klaus is afraid that additional tools mean additional effort
