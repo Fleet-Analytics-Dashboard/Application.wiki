@@ -1,14 +1,9 @@
 **Table of Contents**
 - [1. General](#1-general)
-  * [1.1. Surveys](#11-surveys)
-  * [1.2. Internet articles](#12-internet-articles)
 - [2. Competitors](#2-competitors)
-  * [2.1. Intelligent fleet management from Bosch](#21-intelligent-fleet-management-from-bosch)
-  * [2.2. The Uber for logistics](#22-the-uber-for-logistics)
-  * [2.3. Akveo Fleet Management](#23-Akveo-Fleet-Management)
 - [3. Target groups](#3-target-groups)
-- [4. User needs](#4-user-needs)
-- [5. Persona](#5-persona)
+- [4. Persona](#4-persona)
+- [5. Features that User Need](#5-features-that-user-need)
 
 # 1. General
 _This section is about the result of researching internet articles, scientific papers, and surveys about optimizing automotive fleets_
@@ -21,7 +16,7 @@ _This section is about the result of researching internet articles, scientific p
 * reduction in labor costs (reduce idle time)
 * lower greenhouse emissions (monitoring speed, acceleration, breaking, and idle time)
 * enhanced customer service (product tracking, delivery alerts)
-* fleet managers have different roles, which need different funtionalities (purchasing agents, sales personnel, and supply chain managers)
+* fleet managers have different roles, which need different functionalities (purchasing agents, sales personnel, and supply chain managers)
 
 **Resources**
 
@@ -101,36 +96,7 @@ _There are the identified target groups that needs should be satisfied and chose
 * Sustainable performance optimization of vehicle fleet
 * building solution for a better future
 
-# 4. User needs
-_The results gathered were categorized using various models from decision science and information technology acceptance. Only the needs the fleet managers were considered:_
-
-**1. Usefulness & Ease of use**
-* Decrease fuel consumption (e.g. efficient routes, reduce unnecessary braking, effective driving, avoid hard braking, avoid steep acceleration, avoid exceeding speed limit, avoid, carbon emissions)
-* Reduce truck downtime (e.g. efficient maintenance = repair frequency, vehicle life span, efficient breaks, reduce unnecessary braking, truck checks after hard braking, comply with break times, maintenance planning and history, material efficient driving style ([Download Paper](https://bit.ly/35CjtOQ)))
-* Optimize route costs and delivery time (detect deviations from the optimal route, traffic jam prediction)
-* Improving fleet organization (e.g. displaying truck routes, average consumption, average speed, distance covered, date)
-
-**2. Sustainability**
-* economical driving (l/100 km, braking and accelerating forces as indicators for inefficient driving style)
-* Adopt an anticipatory driving style avoiding unnecessary accelerations and  braking. These situations are the ones, into a driving cycle, consuming more fuel (note that in this paper the expression “driving cycle” always refers to a wider concept than usual, containing all possible factors influencing vehicle emissions16). [Driving style influence on car CO2 emissions](https://www.researchgate.net/publication/257622980_Driving_style_influence_on_car_CO2_emissions)
-* Use the engine as efficiently as possible. As the engine efficiency increases with the engine load and the internal friction loss decreases with decreasing the engine speed, the combina-tion of high loads and low engine speeds allows to spend less fuel for the same power sup-plied by the engine. [Driving style influence on car CO2 emissions](https://www.researchgate.net/publication/257622980_Driving_style_influence_on_car_CO2_emissions)
-
-**3. Customization personalization of content**
-* Different views for roles (2 layouts -> strategical view vs realtime view) 
-* Responsive 
-* Adaptable -> delete or add diagrams from menu 
-
-**4. Security**
-* theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly)
-* Check points reached (if you dont reach it for a long time, an alarm will be given)
-
-5. Hedonic motivation (fun to do)
-6. Self-actualization (have a deeper sense of purpose)
-7. Learnability easy to learn, tooltips, 
-8. Autonomy
-9. Facilitating Conditions
-
-# 5. Persona
+# 4. Persona
 **Background:**
 
 -	Klaus is a trained merchant for forwarding and logistics services
@@ -174,3 +140,45 @@ Expectations, goals & emotions:
 -	For Klaus, visualizations are "schnickschnack" and superfluous
 -	Klaus doubts that  visualizations of his key figures can add value, or even replace his own system
 -	Klaus is afraid that additional tools mean additional effort
+
+# 5. Features that User Need
+_The results gathered were categorized using various models from decision science and information technology acceptance. Only the needs the fleet managers were considered:_
+
+**1. Usefulness & Ease of use**
+* decrease fuel consumption (efficient routes, reduce unnecessary braking, effective driving, avoid hard braking, avoid steep acceleration, avoid exceeding speed limit, avoid, carbon emissions)
+* reduce truck down time (reduce idle time, optimize maintenance = repair frequency, vehicle life span, efficient breaks, reduce unnecessary braking, truck checks after hard braking, comply with break times, maintenance planning and history, material efficient driving style ([Download Paper](https://bit.ly/35CjtOQ)))
+* choose most efficient routes (traffic jam prediction, reduce delivery time, reduce fuel consumption)
+* optimize maintenance (tires, fuel and oil, and brakes)
+* keeping drivers safe (reduce accidents, alerts for possible issues concerning tires, breaks, ...)
+* reducing labor costs (reduce idle time, optimize routes)
+* lower greenhouse emissions (monitoring speed, acceleration, breaking, and idle time)
+* enhanced customer service (product tracking, delivery alerts)
+* monitor fleet performance (revenue / profit / cost / labor hours / trips performance / co2 emissions / idle time costs / driving distance, truck routes, average consumption, average speed, distance covered, date)
+   * show vehicle status (on the way / available / out for maintenance)
+   * costs (maintenance / fuel / breakdown / insurance)
+   * oldest vehicles
+   * type of vehicles (trucks / cars -> filter drill down)
+   * Event notifications (success / errors /warnings / side route / being late / driving / parked)
+* show vehicle data (type / year / licence / plate)
+* show position (current, goal, checkpoints)
+* trips overview  ( vehicle / driver / delivery time / products shipped / scheduled)
+
+**2. Sustainability**
+* economical driving (l/100 km, braking and accelerating forces as indicators for inefficient driving style)
+* Adopt an anticipatory driving style avoiding unnecessary accelerations and  braking. These situations are the ones, into a driving cycle, consuming more fuel (note that in this paper the expression “driving cycle” always refers to a wider concept than usual, containing all possible factors influencing vehicle emissions16). [Driving style influence on car CO2 emissions](https://www.researchgate.net/publication/257622980_Driving_style_influence_on_car_CO2_emissions)
+* Use the engine as efficiently as possible. As the engine efficiency increases with the engine load and the internal friction loss decreases with decreasing the engine speed, the combina-tion of high loads and low engine speeds allows to spend less fuel for the same power sup-plied by the engine. [Driving style influence on car CO2 emissions](https://www.researchgate.net/publication/257622980_Driving_style_influence_on_car_CO2_emissions)
+
+**3. Customization personalization of content**
+* fleet managers have different roles, which need different functionalities (purchasing agents, sales personnel, and supply chain managers)
+* Dropdown with different views (for each role / strategical vs realtime) 
+* modulare modular personalization (views are adaptable by giving the option to delete, search, or add visualizations) 
+
+**4. Security**
+* theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly)
+* Check points reached (if you dont reach it for a long time, an alarm will be given)
+
+5. Hedonic motivation (fun to do)
+6. Self-actualization (have a deeper sense of purpose)
+7. Learnability easy to learn, tooltips, 
+8. Autonomy
+9. Facilitating Conditions
