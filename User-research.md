@@ -142,7 +142,7 @@ Expectations, goals & emotions:
 -	Klaus is afraid that additional tools mean additional effort
 
 # 5. Features that User Need
-_The results gathered were categorized using various models from decision science and information technology acceptance. Only the needs the fleet managers were considered:_
+_The collected results from the research were gathered and categorized using models from [Decision Science](https://towardsdatascience.com/data-science-vs-decision-science-8f8d53ce25da) and information technology acceptance ([Technology Acceptance Model](https://pdfs.semanticscholar.org/93ea/4da5f08cd2c8f29c800e730f6daa227755f7.pdf) and [Unified Theory of Acceptance and Use of Technology](http://www.vvenkatesh.com/wp-content/uploads/dlm_uploads/2016/01/2016_JAIS_Venkatesh-et-al.-UTAUT.pdf)). Due to the limited extent of our university project, the first **3 categories** were focused:_
 
 **1. Usefulness & Ease of use**
 * decrease fuel consumption (efficient routes, reduce unnecessary braking, effective driving, avoid hard braking, avoid steep acceleration, avoid exceeding speed limit, avoid, carbon emissions)
