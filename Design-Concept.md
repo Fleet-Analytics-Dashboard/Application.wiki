@@ -1,18 +1,16 @@
-_This page shows the design concept of the dashboard, which was made with the mockup tool Balsamiq. It is based mostly on the project's [User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)._
+_This page shows the design concept of the dashboard, which was made with the mockup tool Balsamiq. It is based mostly on the [5. section "user needs" of the project's User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)._
 
 The Balsamiq mockup can be found here: [Balsamiq Fleet Board Mockup](https://balsamiq.cloud/snuv5e3/pt023u/r790E)
 
 # 1. List of Dashboard Views
 _These are the possible views of the dashboard:_
-
 ## 1.1. Important views
-
 1. Overview: collection of most important visualizations
 2. Controlling: revenue, profit, vehicles capacity, fuel costs, maintenance costs, insurance costs, vehicles on down, vehicles with late deliveries
 3. Downtimes: Average fleet downtime, maintained vehicles, idle (parked) vehicles, vehicles in traffic jams, vehicles in accidents, vehicles that (excessive acceleration, speeding, breaking, oldest vehicles (increased potential for problems), vehicles lifespan, vehicles' schedule, overview of maintenance status, average accidents
    3.1. Realtime Map (vehicle status, vehicle position, zooming feature)
    3.2. Maintenance Calendar (future, past, show duration of maintenance service)
-4. Fleet Table: vehicles-id, vehicle type, driver, build year, status, ...
+4. Vehicles Table: vehicles-id, vehicle type, driver, build year, status, ...
    4.1. Drivers Table: name, driven vehicles, evaluation (speeding, acceleration, consumption, ...)
    4.2. Deliveries Table: delivery product, customer, scheduled time
 
