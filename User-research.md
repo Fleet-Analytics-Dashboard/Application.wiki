@@ -162,6 +162,7 @@ _The collected results from the research were gathered and categorized using mod
 * show vehicle data (type / year / licence / plate)
 * show position (current, goal, checkpoints)
 * trips overview  ( vehicle / driver / delivery time / products shipped / scheduled)
+* PDF export function (daily view)
 
 **2. Sustainability**
 * economical driving (l/100 km, braking and accelerating forces as indicators for inefficient driving style)
