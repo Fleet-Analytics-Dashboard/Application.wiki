@@ -24,7 +24,8 @@ _These are the possible views of the dashboard:_
 * Customer Service: most important customers, product delivery goals reached, late deliveries, vehicles on side routes
 
 # 2. Sitemap
-![image](https://user-images.githubusercontent.com/33202527/82686634-70b12700-9c56-11ea-978b-2315a2e842de.png)
+_This show the information architecture for the dashboard:_
+![image](https://user-images.githubusercontent.com/33202527/82690632-dc968e00-9c5c-11ea-9858-a5031ed8265d.png)
 
 # 3. Additional features
 ## 3.1. Customizable Dashboard
