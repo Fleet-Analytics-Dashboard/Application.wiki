@@ -1,19 +1,30 @@
-_This page shows the concept of our page inclusively the mockup_
+_This page shows the design concept of the dashboard, which was made with the mockup tool Balsamiq. It is based mostly on the project's [User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)._
 
-# 1. Mockup
-_The mockup, which was created with Balsamiq, can be found here:_
-[Balsamiq Fleet Board Mockup](https://balsamiq.cloud/snuv5e3/pt023u/r790E)
+The Balsamiq mockup can be found here: [Balsamiq Fleet Board Mockup](https://balsamiq.cloud/snuv5e3/pt023u/r790E)
 
-# 2. Customization possibilities
-## 2.1. Possible Dashboard Views
+# 1. List of Dashboard Views
 _These are the possible views of the dashboard:_
-* Overview: collection of most important visualizations
-* Controlling / Finance: revenue, profit, vehicles capacity, fuel costs, maintenance costs, insurance costs, carbon footprint, vehicles on down, vehicles with late deliveries 
-* Challenges: average fleet downtime, maintained vehicles, idle (parked) vehicles, vehicles in traffic jams, vehicles in accidents, vehicles that (excessive acceleration, speeding, breaking, oldest vehicles (increased potential for problems), vehicles lifespan, vehicles' schedule, overview of maintenance status, average accidents
-* Customer Service: product delivery goals reached, late deliveries, vehicles on side routes
-* Sustainability: excessive acceleration, speeding, breaking, carbon footprint, engine load
-* Vehicles table: vehicles-id, vehicle type, driver, build year, status, ...
-* Drivers table: name, driven vehicles, evaluation (speeding, acceleration, consumption, ...)
 
-## 2.2. Customizable Dashboard
+## 1.1. Important views
+
+1. Overview: collection of most important visualizations
+2. Controlling: revenue, profit, vehicles capacity, fuel costs, maintenance costs, insurance costs, vehicles on down, vehicles with late deliveries
+3. Downtimes: Average fleet downtime, maintained vehicles, idle (parked) vehicles, vehicles in traffic jams, vehicles in accidents, vehicles that (excessive acceleration, speeding, breaking, oldest vehicles (increased potential for problems), vehicles lifespan, vehicles' schedule, overview of maintenance status, average accidents
+   3.1. Realtime Map (vehicle status, vehicle position, zooming feature)
+   3.2. Maintenance Calendar (future, past, show duration of maintenance service)
+4. Fleet Table: vehicles-id, vehicle type, driver, build year, status, ...
+   4.1. Drivers Table: name, driven vehicles, evaluation (speeding, acceleration, consumption, ...)
+   4.2. Deliveries Table: delivery product, customer, scheduled time
+
+## 1.2. Optional views
+* Sustainability: excessive acceleration, speeding, breaking, carbon footprint, engine load
+* Customer Service: most important customers, product delivery goals reached, late deliveries, vehicles on side routes
+
+# 2. Sitemap
+![image](https://user-images.githubusercontent.com/33202527/82686634-70b12700-9c56-11ea-978b-2315a2e842de.png)
+
+# 3. Additional features
+## 3.1. Customizable Dashboard
 _It would be create if users could customize their dashboard based on their preferences. For example select, add, or delete certain data visualizations or create completely new views._
+## 3.2. Email altert
+_If there are problems, users automatically get an email (e.g. vehicle stolen)_
