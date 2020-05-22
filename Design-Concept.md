@@ -10,10 +10,13 @@ _These are the possible views of the dashboard:_
 3. Downtimes: Average fleet downtime, maintained vehicles, idle (parked) vehicles, vehicles in traffic jams, vehicles in accidents, vehicles that (excessive acceleration, speeding, breaking, oldest vehicles (increased potential for problems), vehicles lifespan, vehicles' schedule, overview of maintenance status, average accidents
 
    3.1. Realtime Map (vehicle status, vehicle position, zooming feature)
+
    3.2. Maintenance Calendar (future, past, show duration of maintenance service)
 
 4. Vehicles Table: vehicles-id, vehicle type, driver, build year, status, ...
+
    4.1. Drivers Table: name, driven vehicles, evaluation (speeding, acceleration, consumption, ...)
+
    4.2. Deliveries Table: delivery product, customer, scheduled time
 
 ## 1.2. Optional views
