@@ -5,7 +5,7 @@
 3. [User research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)
 4. [Concept](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)
 5. [Technology-stack](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Technology-Stack)
-6. [Design](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Design)
+6. [Design concept](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Concept)
 
 # Project management
 ## Scrum
