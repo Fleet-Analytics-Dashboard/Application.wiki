@@ -1,10 +1,10 @@
 # Overview of Wiki
 
-1. [Goals](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Goals)
-2. [Data Foundation](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Foundation)
-3. [User research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)
-4. [Concept](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)
-5. [Technology-stack](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Technology-Stack)
+1. [Home](https://github.com/Fleet-Analytics-Dashboard/Application/wiki)
+2. [Goals](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Goals)
+3. [Data foundation](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Foundation)
+4. [Technology stack](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Technology-stack)
+5. [User research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)
 6. [Design concept](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Concept)
 
 # Project management
