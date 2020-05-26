@@ -28,9 +28,17 @@ _These are the five milestones by which this project will be carried out:_
 4. build: software architecture, server, database, dashboard 
 5. completion: rollout, tests, presentation
 
+## GitHub Workflow
+**Branch naming**
+* Small letters
+* Only dashes
+* No whitespaces
+* No special characters (e.g. #,%,&,...)
+* Examples: 14-setup-dash-mvp
+
 # Distribution of roles
-- Tim:
-- Jakob: 
-- Lucie:
-- Larisa: 
+- Tim
+- Jakob
+- Lucie
+- Larisa
 - Johannes: project management
