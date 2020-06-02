@@ -43,7 +43,7 @@ The Balsamiq mockup can be found here: [Balsamiq Fleet Board Mockup](https://bal
 
 **1. Overview**
 
-![1  Overview](https://user-images.githubusercontent.com/33202527/83534371-0cf9ea00-a4f1-11ea-9506-b0d119f6973c.png)
+![1  Overview](https://user-images.githubusercontent.com/33202527/83541727-51d64e80-a4fa-11ea-9780-f26948fc9eac.png)
 
 **2. Controlling**
 
