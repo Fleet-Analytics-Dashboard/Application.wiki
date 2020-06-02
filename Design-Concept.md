@@ -1,5 +1,16 @@
 _This page shows the design concept of the dashboard which is based mostly on the [5. section "user needs" of the project's User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)._
 
+**Table of Contents**
+
+- [1. List of Dashboard Views](#1-list-of-dashboard-views)
+  * [1.1. Important views](#11-important-views)
+  * [1.2. Optional views](#12-optional-views)
+- [2. Sitemap](#2-sitemap)
+- [3. Design Mockup](#3-design-mockup)
+- [4. Additional features](#4-additional-features)
+  * [3.1. Customizable Dashboard](#31-customizable-dashboard)
+  * [3.2. Email altert](#32-email-altert)
+
 # 1. List of Dashboard Views
 _These are the possible views of the dashboard:_
 ## 1.1. Important views
