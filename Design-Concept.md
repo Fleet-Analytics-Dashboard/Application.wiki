@@ -1,6 +1,4 @@
-_This page shows the design concept of the dashboard, which was made with the mockup tool Balsamiq. It is based mostly on the [5. section "user needs" of the project's User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)._
-
-The Balsamiq mockup can be found here: [Balsamiq Fleet Board Mockup](https://balsamiq.cloud/snuv5e3/pt023u/r790E)
+_This page shows the design concept of the dashboard which is based mostly on the [5. section "user needs" of the project's User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)._
 
 # 1. List of Dashboard Views
 _These are the possible views of the dashboard:_
@@ -27,7 +25,52 @@ _These are the possible views of the dashboard:_
 _This show the information architecture for the dashboard:_
 ![image](https://user-images.githubusercontent.com/33202527/82690632-dc968e00-9c5c-11ea-9858-a5031ed8265d.png)
 
-# 3. Additional features
+# 3. Design Mockup
+_The design mockup was created with the mockup tool Balsamiq. It is based mostly on the [5. section "user needs" of the project's User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)._
+
+The Balsamiq mockup can be found here: [Balsamiq Fleet Board Mockup](https://balsamiq.cloud/snuv5e3/pt023u/r790E)
+
+**1. Overview**
+
+![1  Overview](https://user-images.githubusercontent.com/33202527/83534371-0cf9ea00-a4f1-11ea-9506-b0d119f6973c.png)
+
+**2. Controlling**
+
+![2  Controlling ](https://user-images.githubusercontent.com/33202527/83534381-108d7100-a4f1-11ea-91fb-e598ec6f5538.png)
+
+**3. Downtimes** 
+
+![3  Downtimes](https://user-images.githubusercontent.com/33202527/83534387-12573480-a4f1-11ea-868e-a4d0948ca2ea.png)
+
+**3.1. Maintenance Calendar**
+
+![3 1  Realtime Map](https://user-images.githubusercontent.com/33202527/83534397-14b98e80-a4f1-11ea-92b6-72810f974ecb.png)
+
+**3.2. Realtime Map**
+
+![3 2  Maintenance Calendar](https://user-images.githubusercontent.com/33202527/83534402-15eabb80-a4f1-11ea-8114-87da62b1a734.png)
+
+**4. Vehicles Table**
+
+![4  Vehicles Table](https://user-images.githubusercontent.com/33202527/83534407-171be880-a4f1-11ea-94ec-9705c73facba.png)
+
+**4.1. Drivers Table**
+
+![4 1  Drivers Table](https://user-images.githubusercontent.com/33202527/83534416-1a16d900-a4f1-11ea-96ec-2152b5a9478a.png)
+
+**4.2. Deliveries Table**
+
+![4 2  Deliveries Table](https://user-images.githubusercontent.com/33202527/83534423-1be09c80-a4f1-11ea-9764-147912e0873f.png)
+
+**Brainstorming**
+_These diagrams were created at the start of the design mockup to have all possibilities laid out_
+
+![Brainstorming 1](https://user-images.githubusercontent.com/33202527/83534437-1daa6000-a4f1-11ea-88c9-fb1342ab8923.png)
+
+![Brainstorming 2](https://user-images.githubusercontent.com/33202527/83534444-1f742380-a4f1-11ea-87cf-ba9856972274.png)
+
+
+# 4. Additional features
 ## 3.1. Customizable Dashboard
 _It would be create if users could customize their dashboard based on their preferences. For example select, add, or delete certain data visualizations or create completely new views._
 ## 3.2. Email altert
