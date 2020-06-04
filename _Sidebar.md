@@ -4,3 +4,4 @@
 4. [Technology stack](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Technology-stack)
 5. [User research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)
 6. [Design concept](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Design-Concept)
+7. [Development instructions](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Development-instructions)
