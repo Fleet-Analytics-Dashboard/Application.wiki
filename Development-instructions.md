@@ -7,9 +7,8 @@ _Will be added later_
 ## Deploying
 
 # Frequent development problems
-**Rerunning a local Python application does not terminate the previous application**
-
-_OSError: [Errno 48] Address already in use_
+**Changing branches may lead to address already in use issue**
+After changing a branch, a local Python application does not terminate the previous application. Therefore, it must be terminated (OSError: [Errno 48] Address already in use).**
 
 1. Open a terminal
 2. ps -fA | grep python (lists all running Python applications with its respective number)
