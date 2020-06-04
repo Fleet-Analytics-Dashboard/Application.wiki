@@ -25,11 +25,10 @@ _A minimum viable product will be build with just enough features to satisfy ear
 _PLEASE CORRECT LATER HERE. The optimal dashboard should have the following technology (the more difficult technology will be implemented step by step):_
 
 * Dash (Python frontend framework) for building web dashboards (facilitates Flask, Plotly.js, and React.js)
-* Flask (Python backend framework) for 
-* (Google Cloud virtual environement)[https://console.cloud.google.com/getting-started?pli=1]: for the virtual machine
+* Flask (Python backend framework)
+* [Google Cloud virtual machine](https://console.cloud.google.com/getting-started?pli=1)
 * Apache Spark for the distribution of data analysis and streaming processing (PhySpark)
  Train data for forecasting certain outcomes with e.g. PredictionIO
-
 
 # 2. Web applications stacks
 _The **Python Dash web application stack** was chosen for this project. It is easier to scale and provides more complex and dynamic data visualizations than the stack with the **Angular dashboard with Python analytics tools**. Most team members want to work with Python, therefore the Shiny was discarded._
