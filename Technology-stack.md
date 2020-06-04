@@ -26,7 +26,7 @@ _PLEASE CORRECT LATER HERE. The optimal dashboard should have the following tech
 
 * Dash (Python frontend framework) for building web dashboards (facilitates Flask, Plotly.js, and React.js)
 * Flask (Python backend framework) for 
-* (Google Cloud virtual environement)[https://console.cloud.google.com/getting-started?pli=1]: for the virtual machine
+* [Google Cloud virtual environement]([https://console.cloud.google.com/getting-started?pli=1]: for the virtual machine
 * Apache Spark for the distribution of data analysis and streaming processing (PhySpark)
  Train data for forecasting certain outcomes with e.g. PredictionIO
 
