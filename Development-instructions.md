@@ -1,7 +1,7 @@
 _These are instructions to follow for building, running, and deploying our application as well solving frequently occuring problems. Will be later fixed._
 
-# 1. Deployment on Google Cloud
-The dash application can be deployed as follows:
+# 1. Deployment of Dash Apps on Google Cloud
+_The dash application can be deployed as follows:_
 1. Connect to the App Engine via the Google Cloud Shell or the terminal
 2. Clone the repository from git: $ git clone https://github.com/Fleet-Analytics-Dashboard/Application.git (maybe delete older version before)
 3. Navigate into the folder $ cd Application
