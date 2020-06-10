@@ -1,14 +1,15 @@
 _These are instructions to follow for building, running, and deploying our application as well solving frequently occuring problems. Will be later fixed._
 
-# Building, Running, and Deploying
-_Will be added later_
-## Building
-## Running
-## Deploying
+# 1. Deployment on Google Cloud
+The dash application can be deployed as follows:
+1. Connect to the App Engine via the Google Cloud Shell or the terminal
+2. Clone the repository from git: $ git clone https://github.com/Fleet-Analytics-Dashboard/Application.git (maybe delete older version before)
+3. Navigate into the folder $ cd Application
+4. Install dependencies: $ pip install -r requirements.txt --user
+5. Deploy application: $ gcloud app deploy (app is the name of the file that includes entrypoint of the app, in this case app.py)
 
-# Frequent development problems
-**Changing branches may lead to address already in use issue**
-After changing a branch, a local Python application does not terminate the previous application. Therefore, it must be terminated (OSError: [Errno 48] Address already in use).**
+# 2. Dash app run issue "address already in use"
+Changing branches may lead to address already in use issue. After changing a branch, a local Python application does not terminate the previous application. Therefore, it must be terminated (OSError: [Errno 48] Address already in use). The solution is as follows
 
 1. Open a terminal
 2. ps -fA | grep python (lists all running Python applications with its respective number)
