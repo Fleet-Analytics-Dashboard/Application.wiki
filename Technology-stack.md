@@ -32,7 +32,7 @@ _The optimal dashboard should have the following technology (the more difficult 
 * [Flask](https://datasciencecampus.github.io/deploy-dash-with-gcp/): Python backend framework
 * [WSGI HTTP Server](https://datasciencecampus.github.io/deploy-dash-with-gcp/)
 * [Google Cloud App Engine](https://cloud.google.com/appengine)
-* **[Data science with Pandas and Numpy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712)**: for providing deeper insights into data
+* **[Data science with Pandas and Numpy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): for providing deeper insights into data**
 
 ## 1.4. Solution whose data gets computed distributively
 * [Dash](https://datasciencecampus.github.io/deploy-dash-with-gcp/): Python frontend framework for building web dashboards (facilitates Flask, Plotly.js, and React.js)
@@ -41,7 +41,7 @@ _The optimal dashboard should have the following technology (the more difficult 
 * [Google Cloud App Engine](https://cloud.google.com/appengine)
 * [Data science with Pandas and Numpy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): for providing deeper insights into data
 * **[Apache Spark with PhySpark or Modin with Ray](https://medium.com/@tomaspeluritis/war-of-data-frames-i-r-a-p-read-aggregate-and-print-cd37b8f8849c): for the distribution of data analysis and streaming processing**
-* **[PredictionIO, TensorFlow or Leaf](https://stackshare.io/stackups/leaf-vs-predictionio-vs-tensorflow): for training data for forecasting certain outcomes
+* **[PredictionIO, TensorFlow or Leaf](https://stackshare.io/stackups/leaf-vs-predictionio-vs-tensorflow): for training data for forecasting certain outcomes**
 
 # 2. Web applications stacks
 _The **Python Dash web application stack** was chosen for this project. It is easier to scale and provides more complex and dynamic data visualizations than the stack with the **Angular dashboard with Python analytics tools**. Most team members want to work with Python, therefore the Shiny was discarded._
