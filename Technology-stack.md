@@ -2,33 +2,46 @@ _This section is about identifying the right technology for the project's goals_
 
 **Table of Contents**
 - [1. Solution approach](#1-solution-approach)
-  * [1.1. Minimum viable product](#11-minimum-viable-product)
-  * [1.2. Optimal product](#12-optimal-product)
 - [2. Web applications stacks](#2-web-applications-stacks)
-  * [2.1. Python Dash](#21-python-dash)
-  * [2.2. Angular dashboard with Python analytics tools](#22-angular-dashboard-with-python-analytics-tools)
-  * [2.3. Shiny](#23-shiny)
 - [3. Data pipelines](#3-data-pipelines)
-  * [3.1. Batch vs stream processing](#31-batch-vs-stream-processing)
-  * [3.2. Hadoop](#32-hadoop)
+- [4. Database Management Systems](#4-database-management-systems)
+- [5. Data Science Tools](#5-data-science-tools)
+- [6. Distributed Computing Systems](#6-distributed-computing-systems)
 
 # 1. Solution approach
 _First, a minimum viable product will be build. If there is enough time left, more and more features will be implemented:_
 
-## 1.1. Minimum viable product
+## 1.1. Local solution (Minimum viable product)
 _A minimum viable product will be build with just enough features to satisfy early customers and provide feedback for future product. It should preferably be technically scalable and will consists of:_
 
-* Dash (Python frontend framework) for building web dashboards (facilitates Flask, Plotly.js, and React.js)
-* batch processing of the telematic data (leaving the option open to implement streaming processing later)
+* [Dash](https://datasciencecampus.github.io/deploy-dash-with-gcp/): Python frontend framework for building web dashboards (facilitates Flask, Plotly.js, and React.js)
+* [Batch processing of the telematic data with Pandas](https://realpython.com/python-data-cleaning-numpy-pandas/): for data cleaning
 
-## 1.2. Optimal product
-_PLEASE CORRECT LATER HERE. The optimal dashboard should have the following technology (the more difficult technology will be implemented step by step):_
 
-* Dash (Python frontend framework) for building web dashboards (facilitates Flask, Plotly.js, and React.js)
-* Flask (Python backend framework)
-* [Google Cloud virtual machine](https://console.cloud.google.com/getting-started?pli=1)
-* Apache Spark for the distribution of data analysis and streaming processing (PhySpark)
- Train data for forecasting certain outcomes with e.g. PredictionIO
+## 1.2. Solution deployed on VM
+* [Dash](https://datasciencecampus.github.io/deploy-dash-with-gcp/): Python frontend framework for building web dashboards (facilitates Flask, Plotly.js, and React.js)
+* [Batch processing of the telematic data with Pandas](https://realpython.com/python-data-cleaning-numpy-pandas/): for data cleaning
+* **[Flask](https://datasciencecampus.github.io/deploy-dash-with-gcp/): Python backend framework**
+* **[WSGI HTTP Server](https://datasciencecampus.github.io/deploy-dash-with-gcp/)**
+* **[Google Cloud App Engine](https://cloud.google.com/appengine)**
+
+## 1.3. Solution with database connection and analytics
+_The optimal dashboard should have the following technology (the more difficult technology will be implemented step by step):_
+
+* [Dash](https://datasciencecampus.github.io/deploy-dash-with-gcp/): Python frontend framework for building web dashboards (facilitates Flask, Plotly.js, and React.js)
+* [Flask](https://datasciencecampus.github.io/deploy-dash-with-gcp/): Python backend framework
+* [WSGI HTTP Server](https://datasciencecampus.github.io/deploy-dash-with-gcp/)
+* [Google Cloud App Engine](https://cloud.google.com/appengine)
+* **[Data science with Pandas and Numpy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712)**: for providing deeper insights into data
+
+## 1.4. Solution whose data gets computed distributively
+* [Dash](https://datasciencecampus.github.io/deploy-dash-with-gcp/): Python frontend framework for building web dashboards (facilitates Flask, Plotly.js, and React.js)
+* [Flask](https://datasciencecampus.github.io/deploy-dash-with-gcp/): Python backend framework
+* [WSGI HTTP Server](https://datasciencecampus.github.io/deploy-dash-with-gcp/)
+* [Google Cloud App Engine](https://cloud.google.com/appengine)
+* [Data science with Pandas and Numpy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): for providing deeper insights into data
+* **[Apache Spark with PhySpark or Modin with Ray](https://medium.com/@tomaspeluritis/war-of-data-frames-i-r-a-p-read-aggregate-and-print-cd37b8f8849c): for the distribution of data analysis and streaming processing**
+* **[PredictionIO, TensorFlow or Leaf](https://stackshare.io/stackups/leaf-vs-predictionio-vs-tensorflow): for training data for forecasting certain outcomes
 
 # 2. Web applications stacks
 _The **Python Dash web application stack** was chosen for this project. It is easier to scale and provides more complex and dynamic data visualizations than the stack with the **Angular dashboard with Python analytics tools**. Most team members want to work with Python, therefore the Shiny was discarded._
