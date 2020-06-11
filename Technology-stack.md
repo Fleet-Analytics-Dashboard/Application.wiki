@@ -124,3 +124,27 @@ Stream processing allows to get analytics results in real time. It enables to pr
    * Apache Kafka
    * Apache Flink
    * Apache Storm
+
+# 4. Database Management Systems
+_PostgreSQL was chosen from these options: PostgreSQL, SQLite, MySQL. The reason for this is that it has a better support than MySQL for Python. Further, SQLite ist not supported by the Google Cloud Database Service._
+
+**Resources:**
+
+* [Why is PostgreSQL a good database choice](https://www.fullstackpython.com/postgresql.html)
+* [Which database engine to choose for Django app?](https://stackoverflow.com/questions/9540154/which-database-engine-to-choose-for-django-app)
+* [Why it is not possible to setup a SQLite database on a Google Cloud VM](https://stackoverflow.com/questions/28184630/open-sqlite-database-on-google-app-engine)
+
+# 5. Data Science Tools
+_Due to the previous team's knowledge, Pandas and NumPy was choosen as data science Python libraries. If we want more performance, Modin in combination with Ray could be a great option._
+* [Pandas](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): library for data analysis and manipulation in Python
+* [NumPyy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): provides all of the basic functions in scientific computing and is able to process lots of data quickl
+* [Modin](https://towardsdatascience.com/get-faster-pandas-with-modin-even-on-your-laptops-b527a2eeda74)): enables working with large data sets while writing with the Pandas syntax
+* [Wget](https://medium.com/analytics-vidhya/python-libraries-for-data-science-other-than-pandas-and-numpy-95da30568fad): utility for non-interactive download of files from the Web. 
+* [Pendulum](https://medium.com/analytics-vidhya/python-libraries-for-data-science-other-than-pandas-and-numpy-95da30568fad): Python package to ease datetimes manipulations
+
+Resource: [Beginner’s Guide to Data Science Libraries in Python](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712)
+
+# 6. Distributed Computing Systems
+_If there is enough time left, one of these solution will be implemented for faster computation of data_
+* [Ray](https://github.com/ray-project/ray): framework for building and running distributed applications
+* [Dataproc with PySpark](https://cloud.google.com/dataproc/docs/tutorials): provides tools for batch processing, querying, streaming, and machine learning
