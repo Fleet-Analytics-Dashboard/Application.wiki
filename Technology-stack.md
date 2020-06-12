@@ -148,7 +148,7 @@ _PostgreSQL was chosen from these options: PostgreSQL, SQLite, MySQL. The reason
 * [Why it is not possible to setup a SQLite database on a Google Cloud VM](https://stackoverflow.com/questions/28184630/open-sqlite-database-on-google-app-engine)
 
 # 5. Data Science Tools
-_Due to the previous team's knowledge, Pandas and NumPy was choosen as data science Python libraries. If we want more performance, Modin in combination with Ray could be a great option._
+_Due to the team's knowledge, Pandas and NumPy was choosen as data science Python libraries. If we want more performance, Modin in combination with Ray could be a great option._
 * [Pandas](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): library for data analysis and manipulation in Python
 * [NumPyy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): provides all of the basic functions in scientific computing and is able to process lots of data quickl
 * [Modin](https://towardsdatascience.com/get-faster-pandas-with-modin-even-on-your-laptops-b527a2eeda74)): enables working with large data sets while writing with the Pandas syntax
