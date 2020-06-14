@@ -5,7 +5,7 @@ _The dash application can be deployed as follows:_
 1. Connect to the App Engine via the Google Cloud Shell or the terminal
 2. Clone the repository from git: $ git clone https://github.com/Fleet-Analytics-Dashboard/Application.git (maybe delete older version before)
 3. Navigate into the folder $ cd Application
-4. Install dependencies: $ pip install -r requirements.txt --user
+4. Install dependencies: $ pip install -r requirements.txt --user (resource: [How to use requirements.txt to install all dependencies in a python project](https://stackoverflow.com/questions/41457612/how-to-use-requirements-txt-to-install-all-dependencies-in-a-python-project)
 5. Deploy application: $ gcloud app deploy (app is the name of the file that includes entrypoint of the app, in this case app.py)
 
 # 2. Dash app run issue "address already in use"
