@@ -34,6 +34,9 @@ sudo apt-get install libpq-dev
 Installing wheel for installing Dash "Failed building wheel" (https://stackoverflow.com/questions/53204916/what-is-the-meaning-of-failed-building-wheel-for-x-in-pip-install)
 pip3 install wheel
 
+Access
+http://34.107.70.0:8080/
+
 # 2. Dash app run issue "address already in use"
 Changing branches may lead to address already in use issue. After changing a branch, a local Python application does not terminate the previous application. Therefore, it must be terminated (OSError: [Errno 48] Address already in use). The solution is as follows
 
