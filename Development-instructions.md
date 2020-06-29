@@ -1,4 +1,4 @@
-_These are instructions to follow for building, running, and deploying our application as well solving frequently occuring problems. Will be later fixed._
+_These are instructions to follow for this application as well solving frequently occuring problems._
 
 # 1. Deploying Dash Application on Google Compute Engine
 1. Create a VM instance on Google Cloud
