@@ -28,11 +28,10 @@ source env/bin/activate
 Install dependencies
 pip3 install -r requirements.txt
 
-
 Installing libpq-dev for fixing "pg_config executable not found"
 sudo apt-get install libpq-dev
 
-Installing wheel for installing Dash (Failed building wheel)
+Installing wheel for installing Dash "Failed building wheel" (https://stackoverflow.com/questions/53204916/what-is-the-meaning-of-failed-building-wheel-for-x-in-pip-install)
 pip3 install wheel
 
 # 2. Dash app run issue "address already in use"
