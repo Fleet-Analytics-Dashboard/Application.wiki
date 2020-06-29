@@ -2,28 +2,40 @@ _These are instructions to follow for building, running, and deploying our appli
 
 # 1. Deploying Dash Application on Google Compute Engine
 1. Create a VM instance on Google Cloud
+
 _Smallest machine configuration (f1), leave boot disk on standard (Debian), Access scope (Allow full access to all Cloud APIs), Firewall (allow HTTP and HTTPS)_
 2. Connect to the instance via the Cloud Shell oder Terminal
+
 _gcloud beta compute ssh --zone "europe-west3-c" "fleetboard-database" --project "abiding-orb-278309"_
 3. Installing virtualenv and python (https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/)
+
 _sudo apt install python3.7 python3-dev python3-venv python3-pip libffi-dev libssl-dev git_
 4. Cloning git repository
+
 _git clone -b 56-connect-application-with-database https://github.com/Fleet-Analytics-Dashboard/Application.git_
 5. Going into Application folder
+
 _cd Application_
 6. Creating a virtual environment
+
 _python3 -m venv env_
 7. Activating a virtual environment
+
 _source env/bin/activate_
 8. Install dependencies
-pip3 install -r requirements.txt
+
+_pip3 install -r requirements.txt_
 9. Installing libpq-dev for fixing "pg_config executable not found"
+
 _sudo apt-get install libpq-dev_
 10. Installing wheel for installing Dash "Failed building wheel" (https://stackoverflow.com/questions/53204916/what-is-the-meaning-of-failed-building-wheel-for-x-in-pip-install)
+
 _pip3 install wheel_
 11. Run gunicorn web server
+
 _gunicorn -b 0.0.0.0:8080 main:server -> "main" points to the "main.py" file and "server" to the server of the "application" in the "main.py" file ([see explanation here](https://community.plotly.com/t/error-with-gunicorn/8247) and [the respective GtiHub file here ](https://github.com/Fleet-Analytics-Dashboard/Application/blob/master/app.py))_
 12. Go to the website
+
 _[http://34.107.70.0:8080/](http://34.107.70.0:8080/) -> the port and "/" at the end are important_
 
 # 2. Dash app run issue "address already in use"
