@@ -54,4 +54,9 @@ Changing branches may lead to address already in use issue. After changing a bra
 1. Open a terminal
 2. ps -fA | grep python (lists all running Python applications with its respective number)
 3. kill <numberOfRunningApplication> (kills the respective application)
-4. Now the app can again run on the local standard port (it was freed up) 
+4. Now the app can again run on the local standard port (it was freed up)
+
+# 3. Issues pscopg2 on Mac OS
+_Fix unable to install pscopg2 database connector on Mac OS as follows_
+1. Change pscopg2 to pscopg2-binary in the requirements.txt
+2. Install per _pip3 install -r requirements.txt_ again and done
