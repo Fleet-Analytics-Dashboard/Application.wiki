@@ -1,13 +1,14 @@
 _These are instructions to follow for this application as well solving frequently occuring problems._
 
 # 1. Deploying Dash Application on Google Compute Engine
-1. Create a VM instance on Google Cloud
+1. Create a Google Cloud account and setup VM instance on Google Cloud
 
 _Smallest machine configuration (f1), leave boot disk on standard (Debian), Access scope (Allow full access to all Cloud APIs), Firewall (allow HTTP and HTTPS)_
 
 2. Connect to the instance via the Cloud Shell oder Terminal
 
 _gcloud beta compute ssh --zone "europe-west3-c" "fleetboard-database" --project "abiding-orb-278309"_
+
 3. Installing virtualenv and python (https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/)
 
 _sudo apt install python3.7 python3-dev python3-venv python3-pip libffi-dev libssl-dev git_
@@ -18,13 +19,13 @@ _git clone -b 56-connect-application-with-database https://github.com/Fleet-Anal
 
 5. Going into Application folder
 
-_cd Application_
+_cd Application/_
 
-6. Creating a virtual environment
+6. Creating a virtual environment for installing dependencies just for this application
 
 _python3 -m venv env_
 
-7. Activating a virtual environment
+7. Activating the virtual environment
 
 _source env/bin/activate_
 
