@@ -57,7 +57,16 @@ Changing branches may lead to address already in use issue. After changing a bra
 3. kill <numberOfRunningApplication> (kills the respective application)
 4. Now the app can again run on the local standard port (it was freed up)
 
-# 3. Issues pscopg2 on Mac OS
+# 3. Fix issues with pscopg2 on Mac OS
 _Fix unable to install pscopg2 database connector on Mac OS as follows_
 1. Change pscopg2 to pscopg2-binary in the requirements.txt
 2. Install per _pip3 install -r requirements.txt_ again and done
+
+# 4. Fix problems with wheel packages
+_Solving the problems with wheel packages which has the following error output:_
+from psycopg2._psycopg import ( # noqa ImportError: dlopen(/Users/luciejuergens/PycharmProjects/untitled2/venv/lib/python3.7/site-packages/psycopg2/_psycopg.cpython-37m-darwin.so, 2): Library not loaded: @rpath/libssl.1.1.dylib   Referenced from: /Users/luciejuergens/PycharmProjects/untitled2/venv/lib/python3.7/site-packages/psycopg2/_psycopg.cpython-37m-darwin.so   Reason: image not found 
+
+1. pip3 uninstall psycopg2
+2. pip install --pre -i https://testpypi.python.org/simple psycopg2
+
+**Resource:** https://www.postgresql.org/message-id/CA%2Bmi_8bd6kJHLTGkuyHSnqcgDrJ1uHgQWvXCKQFD3tPQBUa2Bw%40mail.gmail.com
