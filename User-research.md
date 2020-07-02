@@ -89,8 +89,8 @@ Resource: [Transportation & Logistics – Fleet Management Dashboard](https://ww
 
 # 3. Target groups
 _There are the identified target groups that needs should be satisfied and chose fleet managers as our main one:_
-1. Fleet manager or decision makers
-2. Drivers (for real time analysis and optimization of driving habits)
+1. Fleet managers (purchasing, optimizing and maintaining automotive fleets)
+2. Decision makers (controlling, finance, logistics)
 
 **Motto**
 * Sustainable performance optimization of vehicle fleet
