@@ -77,3 +77,10 @@ from psycopg2._psycopg import ( # noqa ImportError: dlopen(/Users/luciejuergen
 2. pip install --pre -i https://testpypi.python.org/simple psycopg2
 
 **Resource:** https://www.postgresql.org/message-id/CA%2Bmi_8bd6kJHLTGkuyHSnqcgDrJ1uHgQWvXCKQFD3tPQBUa2Bw%40mail.gmail.com
+
+# 5. Fix enum error 
+_When executing the main.py, this error occures:_
+
+AttributeError: module 'enum' has no attribute 'IntFlag'?
+
+This can be fixed by deactivating "Activate Google App Engine Support" in the preferences of Pycharm
