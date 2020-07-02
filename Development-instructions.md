@@ -29,7 +29,7 @@ _python3 -m venv env_
 
 _source env/bin/activate_
 
-8. Install dependencies
+(8. Install dependencies -> step can be skiped, because dependency problems (9. and 10.) needs to be solved before)
 
 _pip3 install -r requirements.txt_
 
