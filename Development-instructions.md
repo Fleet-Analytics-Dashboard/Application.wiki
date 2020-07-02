@@ -86,3 +86,6 @@ AttributeError: module 'enum' has no attribute 'IntFlag'?
 This can be fixed by deactivating "Activate Google App Engine Support" in the preferences of Pycharm
 
 **Resource:** [stackoverflow - App Engine Problem](https://stackoverflow.com/a/53714625/11823182)
+
+# 6. Fix Mac OS problem with psycopg2
+_Just install psycopg2 binary in the requirements.txt (psycopg2 normal dependency) is not necessary_
