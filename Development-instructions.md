@@ -15,7 +15,7 @@ _sudo apt install python3.7 python3-dev python3-venv python3-pip libffi-dev libs
 
 4. Cloning git repository
 
-_git clone -b 56-connect-application-with-database https://github.com/Fleet-Analytics-Dashboard/Application.git_
+_git clone https://github.com/Fleet-Analytics-Dashboard/Application.git_
 
 5. Going into Application folder
 
