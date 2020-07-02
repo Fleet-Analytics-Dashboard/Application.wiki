@@ -42,11 +42,15 @@ _sudo apt-get install libpq-dev_
 _pip3 install wheel_
 
 10. Install fixed dependencies
+
 _pip3 install -r requirements.txt_
 
 12. Run gunicorn web server
 
-_gunicorn -b 0.0.0.0:8080 main:server -> "main" points to the "main.py" file and "server" to the server of the "application" in the "main.py" file ([see explanation here](https://community.plotly.com/t/error-with-gunicorn/8247) and [the respective GtiHub file here ](https://github.com/Fleet-Analytics-Dashboard/Application/blob/master/app.py))_
+_gunicorn -b 0.0.0.0:8080 main:server_
+
+* "main" points to the "main.py" file
+* "server" points to the server of the "application" in the "main.py" file ([see explanation here](https://community.plotly.com/t/error-with-gunicorn/8247) and [the respective GtiHub file here ](https://github.com/Fleet-Analytics-Dashboard/Application/blob/master/app.py))_
 
 13. Go to the website
 
