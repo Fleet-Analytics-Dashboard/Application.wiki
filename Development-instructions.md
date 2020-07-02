@@ -84,3 +84,5 @@ _When executing the main.py, this error occures:_
 AttributeError: module 'enum' has no attribute 'IntFlag'?
 
 This can be fixed by deactivating "Activate Google App Engine Support" in the preferences of Pycharm
+
+**Resource:** [stackoverflow - App Engine Problem](https://stackoverflow.com/a/53714625/11823182)
