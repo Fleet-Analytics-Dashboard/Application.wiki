@@ -87,6 +87,27 @@ Resource: [Akveo Demo](https://templates.akveo.com/fleet-management-demo/overvie
 
 Resource: [Transportation & Logistics – Fleet Management Dashboard](https://www.idashboards.com/dashboard-examples/transportation-logistics-dashboard-fleet-management/)
 
+## 2.5. Dashboard—A digital UI Kit - Eugen Design
+![image](https://user-images.githubusercontent.com/33202527/87416551-2782b100-c5cf-11ea-8e42-d2d37f29b78e.png)
+
+Resource: [https://eugen.store/smart-home-a-digital-ui-kit/](https://eugen.store/smart-home-a-digital-ui-kit/)
+
+## 2.6. Analytics Dashboard - Eugen Design
+![image](https://user-images.githubusercontent.com/33202527/87416485-0fab2d00-c5cf-11ea-964f-11b16eccb7cb.png)
+![image](https://user-images.githubusercontent.com/33202527/87416438-00c47a80-c5cf-11ea-92e9-ef3b56b99dfb.png)
+
+Resource: [https://no.pinterest.com/pin/150237337558024631/](https://no.pinterest.com/pin/150237337558024631/)
+
+## 2.7. Severny - Bootstrap 4 Admin Template
+![image](https://user-images.githubusercontent.com/33202527/82584571-f9678e80-9b94-11ea-96ba-7cbdfbe15c59.png)
+
+Resource: [https://www.wrappixel.com/demos/admin-templates/severny/src/html/menu-sidebar/index.html](https://www.wrappixel.com/demos/admin-templates/severny/src/html/menu-sidebar/index.html)
+
+## 2.8. Severny - Dashboard
+![image](https://user-images.githubusercontent.com/33202527/87416977-c7403f00-c5cf-11ea-8b67-78107a307025.png)
+
+Resource: [https://www.wrappixel.com/demos/admin-templates/severny/src/html/menu-sidebar/index.html](https://www.wrappixel.com/demos/admin-templates/severny/src/html/menu-sidebar/index.html)
+
 # 3. Target groups
 _There are the identified target groups that needs should be satisfied and chose fleet managers as our main one:_
 1. Fleet managers (purchasing, optimizing and maintaining automotive fleets)
