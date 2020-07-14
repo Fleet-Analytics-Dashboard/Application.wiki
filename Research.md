@@ -99,7 +99,7 @@ Resource: [https://eugen.store/smart-home-a-digital-ui-kit/](https://eugen.store
 Resource: [https://no.pinterest.com/pin/150237337558024631/](https://no.pinterest.com/pin/150237337558024631/)
 
 ## 2.7. Severny - Bootstrap 4 Admin Template
-![image](https://user-images.githubusercontent.com/33202527/82584571-f9678e80-9b94-11ea-96ba-7cbdfbe15c59.png)
+![image](https://user-images.githubusercontent.com/33202527/87417234-269e4f00-c5d0-11ea-95b3-923dafd532e1.png)
 
 Resource: [https://www.wrappixel.com/demos/admin-templates/severny/src/html/menu-sidebar/index.html](https://www.wrappixel.com/demos/admin-templates/severny/src/html/menu-sidebar/index.html)
 
