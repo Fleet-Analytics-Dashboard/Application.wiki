@@ -2,6 +2,6 @@
 2. [Goals](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Goals)
 3. [Data foundation](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Foundation)
 4. [Technology stack](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Technology-stack)
-5. [User research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)
+5. [Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Research)
 6. [Design concept](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Design-Concept)
 7. [Development instructions](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Development-instructions)
