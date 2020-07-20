@@ -1,0 +1,100 @@
+_Here, the learnings of this projects and suggested improvements can be found_
+
+# 1. General
+## 1.2. Dash app run issue "address already in use"
+Changing branches may lead to address already in use issue. After changing a branch, a local Python application does not terminate the previous application. Therefore, it must be terminated (OSError: [Errno 48] Address already in use). The solution is as follows
+
+1. Open a terminal
+2. ps -fA | grep python (lists all running Python applications with its respective number)
+3. kill <numberOfRunningApplication> (kills the respective application)
+4. Now the app can again run on the local standard port (it was freed up)
+
+## 1.3. Fix issues with pscopg2 on Mac OS
+_Fix unable to install pscopg2 database connector on Mac OS as follows_
+1. Change pscopg2 to pscopg2-binary in the requirements.txt
+2. Install per _pip3 install -r requirements.txt_ again and done
+
+## 1.4. Fix problems with wheel packages
+_Solving the problems with wheel packages which has the following error output:_
+from psycopg2._psycopg import ( # noqa ImportError: dlopen(/Users/luciejuergens/PycharmProjects/untitled2/venv/lib/python3.7/site-packages/psycopg2/_psycopg.cpython-37m-darwin.so, 2): Library not loaded: @rpath/libssl.1.1.dylib   Referenced from: /Users/luciejuergens/PycharmProjects/untitled2/venv/lib/python3.7/site-packages/psycopg2/_psycopg.cpython-37m-darwin.so   Reason: image not found 
+
+1. pip3 uninstall psycopg2
+2. pip install --pre -i https://testpypi.python.org/simple psycopg2
+
+**Resource:** https://www.postgresql.org/message-id/CA%2Bmi_8bd6kJHLTGkuyHSnqcgDrJ1uHgQWvXCKQFD3tPQBUa2Bw%40mail.gmail.com
+
+## 1.5. Fix enum error on Mac
+_When executing the main.py, this error occures:_
+
+AttributeError: module 'enum' has no attribute 'IntFlag'?
+
+This can be fixed by deactivating "Activate Google App Engine Support" in the preferences of Pycharm
+
+**Resource:** [stackoverflow - App Engine Problem](https://stackoverflow.com/a/53714625/11823182)
+
+
+# 2. Home View
+
+
+# 3. Downtimes View
+
+
+# 4. Vehicles Tables View
+
+
+# 5. Deploying Dash Application on Google Compute Engine
+
+1. Create a Google Cloud account and setup VM instance on Google Cloud
+
+_Smallest machine configuration (f1), leave boot disk on standard (Debian), Access scope (Allow full access to all Cloud APIs), Firewall (allow HTTP and HTTPS)_
+
+2. Connect to the instance via the Cloud Shell oder Terminal
+
+_gcloud beta compute ssh --zone "europe-west3-c" "fleetboard-database" --project "abiding-orb-278309"_
+
+3. Installing virtualenv and python (https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/)
+
+_sudo apt install python3.7 python3-dev python3-venv python3-pip libffi-dev libssl-dev git_
+
+4. Cloning git repository
+
+_git clone https://github.com/Fleet-Analytics-Dashboard/Application.git_
+
+5. Going into Application folder
+
+_cd Application/_
+
+6. Creating a virtual environment for installing dependencies just for this application
+
+_python3 -m venv env_
+
+7. Activating the virtual environment
+
+_source env/bin/activate_
+
+(8. Install dependencies -> step can be skiped, because dependency problems (9. and 10.) needs to be solved before)
+
+_pip3 install -r requirements.txt_
+
+9. Installing libpq-dev for fixing "pg_config executable not found"
+
+_sudo apt-get install libpq-dev_
+
+10. Installing wheel for installing Dash "Failed building wheel" (https://stackoverflow.com/questions/53204916/what-is-the-meaning-of-failed-building-wheel-for-x-in-pip-install)
+
+_pip3 install wheel_
+
+10. Install fixed dependencies
+
+_pip3 install -r requirements.txt_
+
+12. Run gunicorn web server
+
+_gunicorn -b 0.0.0.0:8080 main:server_
+
+* "main" points to the "main.py" file
+* "server" points to the server of the "application" in the "main.py" file ([see explanation here](https://community.plotly.com/t/error-with-gunicorn/8247) and [the respective GtiHub file here ](https://github.com/Fleet-Analytics-Dashboard/Application/blob/master/app.py))_
+
+13. Go to the website
+
+_[http://34.107.70.0:8080/](http://34.107.70.0:8080/) -> the port and "/" at the end are important_
