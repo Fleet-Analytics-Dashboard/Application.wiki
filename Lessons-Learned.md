@@ -1,5 +1,13 @@
 _Here, the learnings of this projects and suggested improvements can be found_
 
+**Table of Contents**
+- [1. General](#1-general)
+- [2. Home View](#2-home-view)
+- [3. Downtimes View](#3-downtimes-view)
+- [4. Vehicles Tables View](#4-vehicles-tables-view)
+- [5. Deploying Dash Application on Google Compute Engine](#5-deploying-dash-application-on-google-compute-engine)
+
+
 # 1. General
 ## 1.2. Dash app run issue "address already in use"
 Changing branches may lead to address already in use issue. After changing a branch, a local Python application does not terminate the previous application. Therefore, it must be terminated (OSError: [Errno 48] Address already in use). The solution is as follows
