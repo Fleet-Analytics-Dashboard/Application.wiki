@@ -34,7 +34,7 @@ _These are the possible views of the dashboard:_
 
 # 2. Sitemap
 _This show the information architecture for the dashboard:_
-![image](https://user-images.githubusercontent.com/33202527/82690632-dc968e00-9c5c-11ea-9858-a5031ed8265d.png)
+![Data Science Project](https://user-images.githubusercontent.com/33202527/88210369-614d5a80-cc54-11ea-82c3-8fd53ce54ece.png)
 
 # 3. Design Mockup
 _The design mockup was created with the mockup tool Balsamiq. It is based mostly on the [5. section "user needs" of the project's User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)._
