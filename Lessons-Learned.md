@@ -105,4 +105,5 @@ _gunicorn -b 0.0.0.0:8080 main:server_
 
 13. Go to the website
 
-_[http://34.107.70.0:8080/](http://34.107.70.0:8080/) -> the port and "/" at the end are important_
+* Example [http://34.107.70.0:8080/](http://34.107.70.0:8080/)
+* *the port and "/" at the end are important!!!*
