@@ -8,7 +8,7 @@ _Here, the calculation and creation of the data visualizations of the respective
 
 # 3. Downtimes View
 
-View explaination: Shows the fleet downtime and detailed information for every vehicle which ist currently not available for business, including vehicles which are unused, in maintenance or involved in an accident.
+View explaination: Indicator for decision makers and fleet managers on how healthy the fleet currently is. the downtimes view shows the fleet downtime and detailed information for every vehicle which is currently not available for business, including vehicles which are unused, in maintenance or involved in an accident. 
 
 
 #Vehicle Downtimes
@@ -29,4 +29,4 @@ Table - Allows filtering on further vehicle information.
 
 # 4. Vehicles Tables View
 
-#Map - Shows the position of every vehicle, vehicles are colored according to their vehicle status
+#Map - Shows the position of every vehicle, vehicles are colored according to their vehicle status, map view is realised by mapbox which is embeded into an
