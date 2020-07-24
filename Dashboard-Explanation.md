@@ -8,11 +8,11 @@ _Here, the calculation and creation of the data visualizations of the respective
 
 # 3. Downtimes View
 
-View explaination: Indicator for decision makers and fleet managers on how healthy the fleet currently is. the downtimes view shows the fleet downtime and detailed information for every vehicle which is currently not available for business, including vehicles which are unused, in maintenance or involved in an accident. 
+View explaination: Indicator for decision makers and fleet managers on how healthy the fleet currently is. The downtimes view shows the fleet downtime and detailed information for every vehicle which is currently not available for business, including vehicles which are unused, in maintenance or involved in an accident. 
 
 
 #Vehicle Downtimes
-Piechart - Shows the total number of vehicles which are currently not available for business trips and the percentage of how many vehicles have a certain status, give the fleet manager an indicator on how resilient the fleet currently is and if wheather there are enough vehicles in shape to reach the targets.  
+Piechart - Shows the total number of vehicles which are currently not available for business trips and the percentage of how many vehicles have a certain status, gives the fleet manager an indicator on how resilient the fleet currently is and if wheather there are enough vehicles in shape to reach the targets or not.  
 Table - Allows filtering on further vehicle information and enables searching for spefific vehicles.
 
 #Accidents
