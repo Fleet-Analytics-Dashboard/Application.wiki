@@ -46,6 +46,8 @@ This can be fixed by deactivating "Activate Google App Engine Support" in the pr
 
 # 3. Downtimes View
 
+Working with Python and different libraries/frameworks e.g. Pandas, Dash, Plotly.
+Connect backend with frontend.
 
 # 4. Vehicles Tables View
 
