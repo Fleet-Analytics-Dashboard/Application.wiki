@@ -12,21 +12,21 @@ View explaination: Indicator for decision makers and fleet managers on how healt
 
 
 #Vehicle Downtimes
-Piechart - Shows the total number of vehicles which are currently not available for business trips and the percentage of how many vehicles have a certain status.  
-Table - Allows filtering on further vehicle information.
+Piechart - Shows the total number of vehicles which are currently not available for business trips and the percentage of how many vehicles have a certain status, give the fleet manager an indicator on how resilient the fleet currently is and if wheather there are enough vehicles in shape to reach the targets.  
+Table - Allows filtering on further vehicle information and enables searching for spefific vehicles.
 
 #Accidents
-Mapbox - The map shows the location every vehicle which is currently involved in an accident.
+Mapbox - The map shows the location of every vehicle which is currently involved in an accident, allows quick and precise action and therefore achieve quick repairs.
 
 #Need for Maintenance
-Piechart -Shows how many vehicles are soon to be maintained, clustered into 3 categories, a week or less = Need, less than 2 months = soon and above = no need.
-Table - Allows filtering on further vehicle information.
+Piechart -Shows how many vehicles are soon to be maintained, clustered into 3 categories, a week or less = Need, less than 2 months = soon and above = no need. The prediction makes it way easier to set future business plans.
+Table - Allows filtering on further vehicle information and enables searching for spefific vehicles.
 
 #Accident Probability
-Piechart - Given value for every vehicle which should be calculated by using values e.g. driving hours, break wear and distance covered.
-Table - Allows filtering on further vehicle information.
+Piechart - Given value for every vehicle which should be calculated by using values e.g. driving hours, break wear and distance covered. Could be used to minimize truck downtimes because of accidents, if there´s a high risk of getting involved in an accident because of bad vehicle or driver condition, the fleet manager can intervene beforehand.
+Table - Allows filtering on further vehicle information and enables searching for spefific vehicles.
 
 
 # 4. Vehicles Tables View
 
-#Map - Shows the position of every vehicle, vehicles are colored according to their vehicle status, map view is realised by mapbox which is embeded into an
+#Map - Shows the position of every vehicle, vehicles are colored based on their vehicle status, map view is realised by mapbox which is embeded into an Dash figure. Provides live positioning of every vehicle to the fleet manager and helps to plan more efficient tours.
