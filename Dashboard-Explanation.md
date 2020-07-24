@@ -8,6 +8,26 @@ _Here, the calculation and creation of the data visualizations of the respective
 
 # 3. Downtimes View
 
+Explaination: Shows the fleet downtime and detailed information to every vehicle which ist currently not available for business, including vehicles which are unused, in maintenance or involved in an accident.
+
+
+Vehicle Downtimes
+Piechart - Shows the total number of vehicles which are currently not available for business trips and the percentage of how many vehicles have a certain status.  
+Table - Allows filtering on further vehicle information.
+
+Accidents
+Mapbox - The map shows the location every vehicle which is currently involved in an accident.
+
+Need for Maintenance
+Shows how many vehicles are soon to be maintained, clustered into 3 categories, a week or less = Need, less than 2 months = soon and above = no need.
+
+Accident Probability
+Given value for every vehicle which should be calculated by using values e.g. driving hours, break wear and distance covered.
+
+
 
 # 4. Vehicles Tables View
 
+Map.
+
+Shows the position of every vehicle, vehicles are colored according to their vehicle status
