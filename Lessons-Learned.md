@@ -49,6 +49,12 @@ This can be fixed by deactivating "Activate Google App Engine Support" in the pr
 * Working with Python and different libraries/frameworks e.g. Pandas, Dash, Plotly.
 * How to connect backend and frontend.
 * How to create interactivity using callbacks.
+
+Potential improvements
+
+* Filters that can be applied on every graph at the same time. 
+* add accident probability prediction
+* optimized calendar visibility / make it editable
  
 
 # 4. Vehicles Tables View
