@@ -5,50 +5,11 @@ _Here, the learnings of this projects and suggested improvements can be found_
 - [2. Home View](#2-home-view)
 - [3. Downtimes View](#3-downtimes-view)
 - [4. Vehicles Tables View](#4-vehicles-tables-view)
-- [5. Deploying Dash Application](#5-deploying-dash-application)
+- [5. Technical](#5-technical)
 
 # 1. General
 ## 1.1. Dash overall learnings
 Dynamic changes on the pages were achieved using [Dash callbacks](https://dash.plotly.com/basic-callbacks).These are functions that automatically update a certain content, if the input component's property changes.
-
-## 1.2. Dash app run issue "address already in use"
-Changing branches may lead to address already in use issue. After changing a branch, a local Python application does not terminate the previous application. Therefore, it must be terminated (OSError: [Errno 48] Address already in use). The solution is as follows
-
-1. Open a terminal
-2. ps -fA | grep python (lists all running Python applications with its respective number)
-3. kill <numberOfRunningApplication> (kills the respective application)
-4. Now the app can again run on the local standard port (it was freed up)
-
-## 1.3. Fix issues with pscopg2 on Mac OS
-_Fix unable to install pscopg2 database connector on Mac OS as follows_
-1. Change pscopg2 to pscopg2-binary in the requirements.txt
-2. Install per _pip3 install -r requirements.txt_ again and done
-
-## 1.4. Fix problems with wheel packages
-_Solving the problems with wheel packages which has the following error output:_
-from psycopg2._psycopg import ( # noqa ImportError: dlopen(/Users/luciejuergens/PycharmProjects/untitled2/venv/lib/python3.7/site-packages/psycopg2/_psycopg.cpython-37m-darwin.so, 2): Library not loaded: @rpath/libssl.1.1.dylib   Referenced from: /Users/luciejuergens/PycharmProjects/untitled2/venv/lib/python3.7/site-packages/psycopg2/_psycopg.cpython-37m-darwin.so   Reason: image not found 
-
-1. pip3 uninstall psycopg2
-2. pip install --pre -i https://testpypi.python.org/simple psycopg2
-
-**Resource:** https://www.postgresql.org/message-id/CA%2Bmi_8bd6kJHLTGkuyHSnqcgDrJ1uHgQWvXCKQFD3tPQBUa2Bw%40mail.gmail.com
-
-## 1.5. Fix enum error on Mac
-_When executing the main.py, this error occures:_
-
-AttributeError: module 'enum' has no attribute 'IntFlag'?
-
-This can be fixed by deactivating "Activate Google App Engine Support" in the preferences of Pycharm
-
-**Resource:** [stackoverflow - App Engine Problem](https://stackoverflow.com/a/53714625/11823182)
-
-## 1.6. GitHub Branch Naming
-**Branch naming**
-* Small letters
-* Only dashes
-* No whitespaces
-* No special characters (e.g. #,%,&,...)
-* Examples: 14-setup-dash-mvp
 
 # 2. Home View
 
@@ -69,7 +30,10 @@ Potential improvements
 # 4. Vehicles Tables View
 
 
-# 5. Deploying Dash Application
+# 5. Technical
+_These are other technical learnings we had_
+
+## 5.1. Deploying Dash Application
 _This project's Dash application can be deployed on the Google Cloud Compute Engine as follows:_
 
 1. Create a Google Cloud account and setup VM instance on Google Cloud
@@ -127,3 +91,42 @@ _gunicorn -b 0.0.0.0:8080 main:server_
 
 * Example [http://34.107.70.0:8080/](http://34.107.70.0:8080/)
 * *the port and "/" at the end are important!!!*
+
+## 5.2. Dash app run issue "address already in use"
+Changing branches may lead to address already in use issue. After changing a branch, a local Python application does not terminate the previous application. Therefore, it must be terminated (OSError: [Errno 48] Address already in use). The solution is as follows
+
+1. Open a terminal
+2. ps -fA | grep python (lists all running Python applications with its respective number)
+3. kill <numberOfRunningApplication> (kills the respective application)
+4. Now the app can again run on the local standard port (it was freed up)
+
+## 5.3. Fix issues with pscopg2 on Mac OS
+_Fix unable to install pscopg2 database connector on Mac OS as follows_
+1. Change pscopg2 to pscopg2-binary in the requirements.txt
+2. Install per _pip3 install -r requirements.txt_ again and done
+
+## 5.4. Fix problems with wheel packages
+_Solving the problems with wheel packages which has the following error output:_
+from psycopg2._psycopg import ( # noqa ImportError: dlopen(/Users/luciejuergens/PycharmProjects/untitled2/venv/lib/python3.7/site-packages/psycopg2/_psycopg.cpython-37m-darwin.so, 2): Library not loaded: @rpath/libssl.1.1.dylib   Referenced from: /Users/luciejuergens/PycharmProjects/untitled2/venv/lib/python3.7/site-packages/psycopg2/_psycopg.cpython-37m-darwin.so   Reason: image not found 
+
+1. pip3 uninstall psycopg2
+2. pip install --pre -i https://testpypi.python.org/simple psycopg2
+
+**Resource:** https://www.postgresql.org/message-id/CA%2Bmi_8bd6kJHLTGkuyHSnqcgDrJ1uHgQWvXCKQFD3tPQBUa2Bw%40mail.gmail.com
+
+## 5.5. Fix enum error on Mac
+_When executing the main.py, this error occures:_
+
+AttributeError: module 'enum' has no attribute 'IntFlag'?
+
+This can be fixed by deactivating "Activate Google App Engine Support" in the preferences of Pycharm
+
+**Resource:** [stackoverflow - App Engine Problem](https://stackoverflow.com/a/53714625/11823182)
+
+## 5.6. GitHub Branch Naming
+**Branch naming**
+* Small letters
+* Only dashes
+* No whitespaces
+* No special characters (e.g. #,%,&,...)
+* Examples: 14-setup-dash-mvp
