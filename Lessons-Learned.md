@@ -5,7 +5,7 @@ _Here, the learnings of this projects and suggested improvements can be found_
 - [2. Home View](#2-home-view)
 - [3. Downtimes View](#3-downtimes-view)
 - [4. Vehicles Tables View](#4-vehicles-tables-view)
-- [5. Deploying Dash Application on Google Compute Engine](#5-deploying-dash-application-on-google-compute-engine)
+- [5. Deploying Dash Application](#5-deploying-dash-application)
 
 
 # 1. General
@@ -67,7 +67,8 @@ Potential improvements
 # 4. Vehicles Tables View
 
 
-# 5. Deploying Dash Application on Google Compute Engine
+# 5. Deploying Dash Application
+_This project's Dash application can be deployed on the Google Cloud Compute Engine as follows:_
 
 1. Create a Google Cloud account and setup VM instance on Google Cloud
 
