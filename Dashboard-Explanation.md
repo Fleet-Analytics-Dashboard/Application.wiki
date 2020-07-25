@@ -33,9 +33,10 @@ how high or low the age of the automotive fleet is. On the y-axis you can see th
 
 The Bar chart was created using the plotly.graph_objects library. The licenceplate data was imported in descending order. The mean value was calculated using the statistics library and then added to the chart as the second y-axis.  
 
+## Longest Distance 
+The longest distance graph can also be decisive for the probability of failures, accidents or damage to the vehicle. It is intended to give fleet managers an overview of the distance distribution to each vehicle, so that they can adjust the number of kilometers in case of an imbalance. For the evaluation of the even distribution, the integrated Mean value can be used here. 
 
-
-
+Like the Oldest Vehicle Table, the graph was created as a bar chart. Since we only listed the rides per vehicle per month in our database, these were then summed up per line for each vehicle and saved in a new data frame. The mean value was again created with the statistics library and added as a second y-axis. 
 
 #  4. Vehicles Tables View
 
