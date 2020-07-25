@@ -12,7 +12,9 @@ _Here, the learnings of this projects and suggested improvements can be found_
 Dynamic changes on the pages were achieved using [Dash callbacks](https://dash.plotly.com/basic-callbacks).These are functions that automatically update a certain content, if the input component's property changes.
 
 ## 1.2. Time Distribution
+_Overall, making the dash views and the application deployable took quite some time._
 ![image](https://user-images.githubusercontent.com/33202527/88462425-7243d900-ceab-11ea-8eea-57136d4a1d9c.png)
+The other points were also challenging but the time needed was more predictable and therefore easier to manage. One solution could have been to use a ready-to-go Dashboard solution such as Grafana or Kibana. However, due to the larger scope of the projects and the five team members, using this more complex, but flexible solution was the better choice.
 
 # 2. Home View
 
