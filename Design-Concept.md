@@ -42,7 +42,7 @@ _This show the information architecture for the dashboard:_
 # 3. Design Mockup
 The design mockup was created with the mockup tool Balsamiq. It is based mostly on the [5. section "user needs" of the project's User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research).
 
-_Note: During the programming process, individual views were adjusted a little bit, because we noticed during this process that we could reduce a view. We decided to turn the Controlling View into the Home View and to add important key figures to the top of the maps. This creates more efficiency and is easier to understand and use from a usability perspective. _
+_Note: During the programming process, individual views were adjusted a little bit, because we noticed during this process that we could reduce a view. We decided to turn the Controlling View into the Home View and to add important key figures to the top of the maps. This creates more efficiency and is easier to understand and use from a usability perspective._
 
 The Balsamiq mockup can be found here: [Balsamiq Fleet Board Mockup](https://balsamiq.cloud/snuv5e3/pt023u/r790E)
 
