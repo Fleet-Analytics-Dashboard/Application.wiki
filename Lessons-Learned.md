@@ -11,6 +11,9 @@ _Here, the learnings of this projects and suggested improvements can be found_
 ## 1.1. Dash overall learnings
 Dynamic changes on the pages were achieved using [Dash callbacks](https://dash.plotly.com/basic-callbacks).These are functions that automatically update a certain content, if the input component's property changes.
 
+## 1.2. Time Distribution
+![image](https://user-images.githubusercontent.com/33202527/88462425-7243d900-ceab-11ea-8eea-57136d4a1d9c.png)
+
 # 2. Home View
 
 
