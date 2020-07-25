@@ -1,7 +1,7 @@
 **Table of Contents**
-- [1. Project Requirements](#1-project-requirements)
-- [2. Team Project Goals](#2-team-project-goals)
-- [3. Group member goals](#3-group-member-goals)
+- [1. Course Requirements](#1-project-requirements)
+- [2. Overall Project Goals](#2-team-project-goals)
+- [3. Group Member Goals](#3-group-member-goals)
 
 # 1. Project Requirements
 _The requirements of the project by our professor and the company adesso SE_
@@ -15,7 +15,7 @@ _The requirements of the project by our professor and the company adesso SE_
    2. streaming analysis for monitoring fleet management and drivers (indirectly) (e.g. Dash)
 * optional: give recommendations (machine learning, ...) 
 
-# 2. Team Project Goals
+# 2. Overall Project Goals
 
 * Develop a dashboard that helps companies to optimize their automotive fleets
 * Create business value
@@ -25,17 +25,17 @@ _The requirements of the project by our professor and the company adesso SE_
    * Collected by NREL (National Renewable Energy Laboratory USA)
    * Research for the use of Truck platooning use cases
 
-# 3. Group member goals
+# 3. Group Member Goals
 _What each group member wants to learn during this project, starting with an MVP_
 
-## 2.1. Sorted by technologies
+## 3.1. Sorted by technologies
 * Reserach, Concept, Mockup Design (user needs, competitors, target groups): Johannes, Lucie, Larisa, Tim, Jakob
 * Backend (VM, database, batch data processing, server): Johannes, Tim
 * Dashboard (data visualizations, SQL requests,): Lucie, Larisa, Jakob, Johannes 
 * Data analytics (data preparation, descriptive analysis, data viszualizations with Dash, machine learning): Tim, Lucie, Larisa, Jakob
 * Project management (GitHub tickets, sprints, tasks, documentation):  Johannes
 
-## 2.2. Sorted by members
+## 3.2. Sorted by members
 **Lucie**
 
 * Statistical analysis
