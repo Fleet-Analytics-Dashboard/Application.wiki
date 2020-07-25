@@ -19,7 +19,7 @@ _A minimum viable product is build with just enough features to satisfy early cu
 # 4. Setup Deployable Solution
 1. [Prepare application for application](https://datasciencecampus.github.io/deploy-dash-with-gcp/): Setup up a Gunicorn HTTP Server in the app.yaml, creating requirements.txt with necessary dependencies, as well as optimizing the main.py for deployment
 2. Setup Dash application on Virtual Machine of the Google Cloud Compute Engine [see app.yaml and app.main in repository](https://github.com/Fleet-Analytics-Dashboard/Application)
-3. [Deploy application](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Lessons-Learned#5-deploying-dash-application-on-google-compute-engine)): based on instructions
+3. [Deploy application](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Lessons-Learned#5-deploying-dash-application-on-google-compute-engine): based on instructions
 
 # 5. Create Dash views with a PostgreSQL database connection
 1. [Setup PostgreSQL database on Google CLoud SQL](https://cloud.google.com/sql/docs)
@@ -27,4 +27,5 @@ _A minimum viable product is build with just enough features to satisfy early cu
 3. [Create tables with adequate attributes based on the data models](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Science)
 4. [Creating maintenance prediction using XGBoost](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Science): based on simulated sensor data, the team predicted the time left until next maintenance 
 5. [Create Dash views based on Design Mockup](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Dashboard-Explanation): Home, Downtimes, and Vehcile Overview pages were created, which consist of data visualizations for the respective target groups (fleet managers, controllers, and financial officers). The necessary data were shifted from the CSV files to a connection with the tables of the PostgreSQL database.
+6. [Deploy new version of the dashboard](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Lessons-Learned#5-deploying-dash-application-on-google-compute-engine): based on instructions
 
