@@ -18,13 +18,14 @@ _This page is about the next steps and therefore the potential improvements that
 
 
 ![](https://user-images.githubusercontent.com/40471100/88462580-b683a900-ceac-11ea-8328-2b001a672d00.png)
-![](https://user-images.githubusercontent.com/40471100/88462579-b5eb1280-ceac-11ea-8052-92776d9c20a4.png)
+
+![](https://user-images.githubusercontent.com/40471100/88462576-b4214f00-ceac-11ea-9e20-5787632ff9ac.png)
+
 
 
 # 4. Vehicles Overview
 
 
-![](https://user-images.githubusercontent.com/40471100/88462576-b4214f00-ceac-11ea-9e20-5787632ff9ac.png)
 
 ![](https://user-images.githubusercontent.com/40471100/88462574-b2f02200-ceac-11ea-838b-ea86111deaae.png)
 
