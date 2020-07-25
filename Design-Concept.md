@@ -13,7 +13,7 @@ _This page shows the design concept of the dashboard which is based mostly on th
 
 # 1. List of Dashboard Views
 _These are the possible views of the dashboard:_
-## 1.1. Important views
+## 1.1. Important views 
 1. Overview: collection of most important visualizations
 2. Controlling: revenue, profit, vehicles capacity, fuel costs, maintenance costs, insurance costs, vehicles on down, vehicles with late deliveries
 3. Downtimes: Average fleet downtime, maintained vehicles, idle (parked) vehicles, vehicles in traffic jams, vehicles in accidents, vehicles that (excessive acceleration, speeding, breaking, oldest vehicles (increased potential for problems), vehicles lifespan, vehicles' schedule, overview of maintenance status, average accidents
