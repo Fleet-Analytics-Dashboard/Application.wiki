@@ -1,6 +1,7 @@
 _Here, the calculation and creation of the data visualizations of the respective views are shown_
 
 # 1. General
+This dashboard consist of three pages. They can be accessed using the respective links in the navigation. The explanation for these views can be found below:
 
 # 2. Home View
 Top:
