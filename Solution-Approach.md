@@ -1,4 +1,4 @@
-_The solution was build based on [CRISP-DM](CRISP-DM https://en.wikipedia.org/wiki/Cross-industry_standard_process_for_data_mining). Not only the data, but also the business and user goals were evaluated during the "Evaluation" stage.  
+_The solution was build based on [CRISP-DM](https://en.wikipedia.org/wiki/Cross-industry_standard_process_for_data_mining). Not only the data, but also the business and user goals were evaluated during the "Evaluation" stage.  
 
 # 1. Busines and Data Understanding
 1. Research: Conduct [research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Research) for identifying the business needs, user needs, competitors the respective target groups
