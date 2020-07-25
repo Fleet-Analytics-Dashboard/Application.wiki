@@ -1,16 +1,12 @@
 _This section is about identifying the right technology for the project's goals_
 
 **Table of Contents**
-- [2. Web applications stacks](#2-web-applications-stacks)
-- [3. Data pipelines](#3-data-pipelines)
-- [4. Database Management Systems](#4-database-management-systems)
-- [5. Data Science Tools](#5-data-science-tools)
-- [6. Distributed Computing Systems](#6-distributed-computing-systems)
+correct!
 
-# 1. Web applications stacks
-_The **Python Dash web application stack** was chosen for this project. It is easier to scale and provides more complex and dynamic data visualizations than the stack with the **Angular dashboard with Python analytics tools**. Most team members want to work with Python, therefore the Shiny was discarded._
+# 1. Dashboard solution
+_The **Python Dash web dashboard solution** was chosen for this project. It is easier to scale and provides more complex and dynamic data visualizations possibilities than an Angular/Express dashboard with visualization libraries such as ngx-charts. The Shiny dashboard solution was discarded due to the preference of most team members for Python (Shiny uses the coding language R)._
 
-## 1.1. Python Dash
+## 1.1. Dash
 _Dash is a productive Python framework for building web applications. Written on top of Flask, Plotly.js, and React.js, Dash is ideal for building data visualization apps with highly custom user interfaces in pure Python. It's particularly suited for anyone who works with data in Python_
 
 * python framework Dash for building web dashboards (facilitates Flask, Plotly.js, and React.js)
@@ -24,19 +20,11 @@ _Dash is a productive Python framework for building web applications. Written on
 * While Dash apps are viewed in the web browser, you don’t have to write any Javascript or HTML. Dash provides a Python interface to a rich set of interactive web-based components.
 * Dash ships with a Graph component that renders charts with plotly.js. Plotly.js is a great fit for Dash: it’s declarative, open source, fast, and supports a complete range of scientific, financial, and business charts.
 
-## 1.2. Angular dashboard with Python analytics tools
+## 1.2. Angular dashboard with ngx-charts 
 * Python web framework with Flask or Django
 * Python data analytics tool (e.g. Pandas)
 * dashboard with Angular, Angular Material UI components, and a respective data visualization tool (e.g. ngxchart)
 
-**Python Libraries for Data Science**
-1. Pandas
-2. NumPy
-3. SciPy
-4. Matplotlib 
-5. TensorFlow
-
-Reference: [Top 10 Python Libraries for Data Science](https://towardsdatascience.com/top-10-python-libraries-for-data-science-cd82294ec266)
 
 **Angular data visualization tools**
 1. [ngx-charts](https://swimlane.github.io/ngx-charts/#/ngx-charts/bar-vertical)
@@ -112,16 +100,17 @@ _PostgreSQL was chosen from these options: PostgreSQL, SQLite, MySQL. The reason
 * [Why it is not possible to setup a SQLite database on a Google Cloud VM](https://stackoverflow.com/questions/28184630/open-sqlite-database-on-google-app-engine)
 
 # 4. Data Science Tools
-_Due to the team's knowledge, Pandas and NumPy was choosen as data science Python libraries. If we want more performance, Modin in combination with Ray could be a great option._
+_Due to the team's knowledge, Pandas, NumPy, and XGBoost was choosen as data science Python libraries for data analytics._
 * [Pandas](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): library for data analysis and manipulation in Python
 * [NumPyy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): provides all of the basic functions in scientific computing and is able to process lots of data quickl
 * [Modin](https://towardsdatascience.com/get-faster-pandas-with-modin-even-on-your-laptops-b527a2eeda74)): enables working with large data sets while writing with the Pandas syntax
 * [Wget](https://medium.com/analytics-vidhya/python-libraries-for-data-science-other-than-pandas-and-numpy-95da30568fad): utility for non-interactive download of files from the Web. 
 * [Pendulum](https://medium.com/analytics-vidhya/python-libraries-for-data-science-other-than-pandas-and-numpy-95da30568fad): Python package to ease datetimes manipulations
+* [XGBoost](https://github.com/dmlc/xgboost): implements machine learning algorithms under the Gradient Boosting framework. It provides a parallel tree boosting (also known as GBDT, GBM) that solve many data science problems.
 
 Resource: [Beginner’s Guide to Data Science Libraries in Python](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712)
 
 # 5. Distributed Computing Systems
-_If there is enough time left, one of these solution will be implemented for faster computation of data_
+_Processing the data could be distributed using one of these solutions (if there is enough time left)_
 * [Ray](https://github.com/ray-project/ray): framework for building and running distributed applications
 * [Dataproc with PySpark](https://cloud.google.com/dataproc/docs/tutorials): provides tools for batch processing, querying, streaming, and machine learning
