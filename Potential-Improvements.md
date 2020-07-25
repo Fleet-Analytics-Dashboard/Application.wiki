@@ -28,6 +28,15 @@ _This page is about the next steps and therefore the potential improvements that
 
 ![](https://user-images.githubusercontent.com/40471100/88462574-b2f02200-ceac-11ea-838b-ea86111deaae.png)
 
+* Enable the user to filter the map 
+* Include status and traffic warning 
+* Display routes of filtered vehicles 
+
+
+
+
 ## 4.2. Vehicle Overview 
 
 ![](https://user-images.githubusercontent.com/40471100/88462573-b2578b80-ceac-11ea-875c-9483bf1c8382.png)
+
+* Connect bar chart with filter underneath
