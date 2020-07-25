@@ -19,22 +19,30 @@ _The requirements of the project by our professor and the company adesso SE_
 # 2. Group member goals
 _What each group member wants to learn during this project, starting with an MVP_
 
-## 2.1. Sorted by members
+## 2.1. Sorted by technologies
+* Reserach, Concept, Mockup Design (user needs, competitors, target groups): Johannes, Lucie, Larisa, Tim, Jakob
+* Backend (VM, database, batch data processing, server): Johannes, Tim
+* Dashboard (data visualizations, SQL requests,): Lucie, Larisa, Jakob, Johannes 
+* Data analytics (data preparation, descriptive analysis, data viszualizations with Dash, machine learning): Tim, Lucie, Larisa, Jakob
+* Project management (GitHub tickets, sprints, tasks, documentation):  Johannes
+
+## 2.2. Sorted by members
 **Lucie**
 
 * Statistical analysis
 * Data visualizations with Dash
 * User research
-* Not interested: data pipelines, databases, aesthetical concept and realisation of the frontend
+* Not interested: data pipelines, databases
 
 **Tim**
 
 * Data preparation 
-* Data pipelines, databases
+* Data pipeline
+* Databases
 * Data analysis
 * Architecture
 * Google Cloud VM
-* Not interested: research (only data basis maybe)
+* Not interested: research (only data basis maybe), frontend
 
 **Larisa**
 
@@ -42,7 +50,7 @@ _What each group member wants to learn during this project, starting with an MVP
 * Data visualizations with Dash
 * User research
 * Data simulation
-* Not interested: data pipelines, databases, aesthetical concept and realisation of the frontend
+* Not interested: data pipelines, databases
 
 **Johannes**
 
@@ -58,10 +66,4 @@ _What each group member wants to learn during this project, starting with an MVP
 * Decision Science
 * Visualisierung
 * Google Cloud VM
-* Not interested: data pipelines, databases
-
-## 2.2. Sorted by technologies
-* User research & dashboard concept (user needs, competitors, target groups...): Johannes, Lucie, Larisa, Tim, Jakob
-* Architecture (virtual machine, batch or streaming data processing, server, ...): Tim, Johannes, Jakob
-* Data analytics (data preparation, descriptive analysis, data viszualizations with Dash, ...): Lucie, Larisa, Jakob, Tim
-* Project management (GitHub tickets, sprints, tasks, documentation):  Johannes
+* Not interested: data pipelines, database
