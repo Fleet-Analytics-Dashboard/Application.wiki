@@ -8,6 +8,7 @@ _Here, the calculation and creation of the data visualizations of the respective
 
 # 3. Downtimes View
 
+
 View explaination: Indicator for decision makers and fleet managers on how healthy the fleet currently is. The downtimes view shows the fleet downtime and detailed information for every vehicle which is currently not available for business, including vehicles which are unused, in maintenance or involved in an accident. 
 
 
