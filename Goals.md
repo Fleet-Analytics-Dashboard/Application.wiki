@@ -1,10 +1,9 @@
 **Table of Contents**
-- [1. Course requirements](#1-course-requirements)
-- [2. Group member goals](#3-group-member-goals)
-  * [2.1. Sorted by members](#31-sorted-by-members)
-  * [2.2. Sorted by technologies](#32-sorted-by-technologies)
+- [1. Project Requirements](#1-project-requirements)
+- [2. Team Project Goals](#2-team-project-goals)
+- [3. Group member goals](#3-group-member-goals)
 
-# 1. Project goals
+# 1. Project Requirements
 _The requirements of the project by our professor and the company adesso SE_
 
 * develop a dashboard that helps companies to optimize their automotive fleets
@@ -16,7 +15,17 @@ _The requirements of the project by our professor and the company adesso SE_
    2. streaming analysis for monitoring fleet management and drivers (indirectly) (e.g. Dash)
 * optional: give recommendations (machine learning, ...) 
 
-# 2. Group member goals
+# 2. Team Project Goals
+
+* Develop a dashboard that helps companies to optimize their automotive fleets
+* Create business value
+* User-centric approach
+* Data visualizations 
+* Provide deeper insights into telematic data of automotive fleets (NREL Fleet DNA Data)
+   * Collected by NREL (National Renewable Energy Laboratory USA)
+   * Research for the use of Truck platooning use cases
+
+# 3. Group member goals
 _What each group member wants to learn during this project, starting with an MVP_
 
 ## 2.1. Sorted by technologies
