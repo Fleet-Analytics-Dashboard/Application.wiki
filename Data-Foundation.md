@@ -1,15 +1,11 @@
 **Table of Contents**
 
-- [1. Batch data](#1-batch-data)
-  * [1.1. NREL Fleet DNA project Truck Platooning Data](#11-nrel-fleet-dna-project-truck-platooning-data)
-  * [1.2. Batch Telematic Truck Data](#12-batch-telematic-truck-data-from-tening-njie-s-master-thesis)
-- [2. Real-time data](#2-real-time-data)
-  * [2.1. SUMO (Simulation of Urban MObility)](#21-sumo--simulation-of-urban-mobility-)
-  * [2.2. CARLA Simulator](#22-carla-simulator)
-  * [2.3. Low key solution](#23-low-key-solution)
-  * [2.4. Live Telematic Truck Data](#24-live-telematic-truck-data-from-tening-njie-s-master-thesis)
+- [1. Summary](#1-summary)
+- [2. Batch data](#2-batch-data)
+- [3. Real-time data](#3-real-time-data)
 
 # 1. Summary
+
 # 2. Batch data
 _Processing and analysing blocks of data that have already been stored over a period of time. For example, all the transaction that have been performed by a major financial firm in a week. This data contains millions of records for a day that can be stored as a file. Tools for processing data in batches are for example Hadoop or MapReduce._
 
