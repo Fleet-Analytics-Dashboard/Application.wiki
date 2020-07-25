@@ -12,24 +12,52 @@ _Here, the calculation and creation of the data visualizations of the respective
 View explaination: Indicator for decision makers and fleet managers on how healthy the fleet currently is. The downtimes view shows the fleet downtime and detailed information for every vehicle which is currently not available for business, including vehicles which are unused, in maintenance or involved in an accident. 
 
 
-#Vehicle Downtimes
+## Vehicle Downtimes
 Piechart - Shows the total number of vehicles which are currently not available for business trips and the percentage of how many vehicles have a certain status, gives the fleet manager an indicator on how resilient the fleet currently is and if wheather there are enough vehicles in shape to reach the targets or not.  
 Table - Allows filtering on further vehicle information and enables searching for specific vehicles.
 
-#Accidents
+## Accidents
 Mapbox - The map shows the location of every vehicle which is currently involved in an accident, allows quick and precise action and therefore achieve quick repairs.
 
-#Need for Maintenance
+## Need for Maintenance
 Piechart -Shows how many vehicles are soon to be maintained, clustered into 3 categories, a week or less = Need, less than 2 months = soon and above = no need. The prediction makes it way easier to set future business plans.
 Table - Allows filtering on further vehicle information and enables searching for specific vehicles.
 
-#Accident Probability
+## Accident Probability
 Piechart - Given value for every vehicle which should be calculated by using values e.g. driving hours, break wear and distance covered. Could be used to minimize truck downtimes because of accidents, if there´s a high risk of getting involved in an accident because of bad vehicle or driver condition, the fleet manager can intervene beforehand.
 Table - Allows filtering on further vehicle information and enables searching for specific vehicles.
 
+## Oldest Vehicle 
+The graph is intended to show the production years of the vehicles in order to identify 
+how high or low the age of the automotive fleet is. On the y-axis you can see the age, on the x-axis you can see all vehicles sorted by licence_plate. As the age can also be decisive for the probability of failures, accidents or damage to the vehicle, the graph on the Downtimes view is relevant. In addition, the user can also see the Mean value to better judge the age of the fleet. 
 
-# 4. Vehicles Tables View
+The Bar chart was created using the plotly.graph_objects library. The licenceplate data was imported in descending order. The mean value was calculated using the statistics library and then added to the chart as the second y-axis.  
 
-#Map - Shows the position of every vehicle, vehicles are colored based on their vehicle status, map view is realised by mapbox which is embeded into an Dash figure. Provides live positioning of every vehicle to the fleet manager and helps to plan more efficient tours.
 
-![](https://user-images.githubusercontent.com/40471100/88448587-a84b7380-ce3f-11ea-9799-dbf9a3413bbe.jpeg)
+
+
+
+#  4. Vehicles Tables View
+
+View explanation: Enable users to access and filter detailed vehicle, transport goals and driver information.
+
+
+## Realtime Map 
+
+Shows the position of every vehicle, vehicles are colored based on their vehicle status, map view is realised by mapbox which is embeded into an Dash figure. Provides live positioning of every vehicle to the fleet manager and helps to plan more efficient tours.
+
+## Vehicle Overview: 
+### A)	chart shows number of vehicles sorted by vehicle class for 1) Transport goal 2) vehicle type and 3) drivers
+
+Especially relevant for the Fleet Manager to see which vehicles are included in the fleet, by whom they are driven and for what purpose they are used. You can then make strategic decisions. For example, assigning vehicles evenly to drivers when a strong imbalance is noticeable. This is the case in our fleet, see example:
+Apart from that the user can use the legend to set additional filters, for example if you only want to see certain vehicles or device types or transport destinations.
+
+Three different radi buttons are working as input for the Dash callback. The callback output is the graph below the filters.  For the creation a new dataframe was created, containing only the needed columns. Since we needed additional driver data, we created a second dataframe for this. Both dataframes were finally merged.  To get the number of devices per driver, vehicle type and transport goal, we used the groupby() and count() function in the created dataframe. The Bar Chart was created with the library plottly.express. In the callback it was then defined with the help of an if loop, at which radio button, which chart should be shown. 
+
+
+### B)	includes table with detailed vehicle information (multi filter option by transport goal)
+
+The table contains all important vehicle and driver details. It should give the user a comprehensive overview. It also serves as a reference book when searching specifically for a device, driver, vehicle type or transport goal. The table also contains an e-mail address for each driver, which can be used to contact the respective driver in urgent cases. You can also filter the table in the header for each column. For additional clarity, you can also pre-filter the table by one or more transport destinations using the multi-drop down. Since it is important for individualization, it is possible to display only the relevant cells (not interesting cells can be hidden). All of them can easily be added again with the toggle column button. Additionally, there is the function to export the filtered table as an Excel file. So that the user can continue working with it or forward it. 
+
+The table is created with the library dashtable. For the corresponding 
+content, a new dataframe with all columns needed was created. The table was filled with interactivity by different parameters like sort_mode or filter_action. With the help of the parameter export_format the export functionality could be generated. 
