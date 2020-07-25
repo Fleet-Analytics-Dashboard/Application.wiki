@@ -2,16 +2,20 @@ _This section is about identifying the right technology for the project's goals_
 
 **Table of Contents**
 
-- [1. Dashboard solution](#1-dashboard-solution)
-- [2. Data pipelines](#2-data-pipelines)
-- [3. Database Management Systems](#3-database-management-systems)
-- [4. Data Science Tools](#4-data-science-tools)
-- [5. Distributed Computing Systems](#5-distributed-computing-systems)
+- [1. General](#1-general)
+- [2. Dashboard solution](#2-dashboard-solution)
+- [3. Data pipelines](#3-data-pipelines)
+- [4. Database Management Systems](#4-database-management-systems)
+- [5. Data Science Tools](#5-data-science-tools)
+- [6. Distributed Computing Systems](#6-distributed-computing-systems)
 
-# 1. Dashboard solution
+# 1. General
+![image](https://user-images.githubusercontent.com/33202527/88462719-b932ce00-cead-11ea-88c8-033e96109526.png)
+
+# 2. Dashboard solution
 _The **Python Dash web dashboard solution** was chosen for this project. It is easier to scale and provides more complex and dynamic data visualizations possibilities than an Angular/Express dashboard with visualization libraries such as ngx-charts. The Shiny dashboard solution was discarded due to the preference of most team members for Python (Shiny uses the coding language R)._
 
-## 1.1. Dash
+## 2.1. Dash
 _Dash is a productive Python framework for building web applications. Written on top of Flask, Plotly.js, and React.js, Dash is ideal for building data visualization apps with highly custom user interfaces in pure Python. It's particularly suited for anyone who works with data in Python_
 
 * python framework Dash for building web dashboards (facilitates Flask, Plotly.js, and React.js)
@@ -25,7 +29,7 @@ _Dash is a productive Python framework for building web applications. Written on
 * While Dash apps are viewed in the web browser, you don’t have to write any Javascript or HTML. Dash provides a Python interface to a rich set of interactive web-based components.
 * Dash ships with a Graph component that renders charts with plotly.js. Plotly.js is a great fit for Dash: it’s declarative, open source, fast, and supports a complete range of scientific, financial, and business charts.
 
-## 1.2. Angular dashboard with ngx-charts 
+## 2.2. Angular dashboard with ngx-charts 
 * Python web framework with Flask or Django
 * Python data analytics tool (e.g. Pandas)
 * dashboard with Angular, Angular Material UI components, and a respective data visualization tool (e.g. ngxchart)
@@ -44,7 +48,7 @@ References
 * [8 Best Angular Chart Libraries](https://www.ngdevelop.tech/best-angular-chart-libraries/)
 * [10 best Angular chart libraries](https://www.dunebook.com/angular-chart-library)
 
-## 1.3. Shiny
+## 2.3. Shiny
 _Shiny is an open source R package that provides an elegant web framework for building web applications and dashboards straight from R. It helps you turn your analyses into interactive web applications without requiring HTML, CSS or JavaScript knowledge. You have two package options for building Shiny dashboards: **flexdashboard** and **shinydashboard**:_
 
 ### 2.3.1. Flexdashboard
@@ -58,7 +62,7 @@ The flexdashboard is an easy interactive dashboard for R that uses R Markdown to
 * Static or dynamic 
 * CSS flexbox layout
 
-### 1.3.2. Shinydashboard
+### 2.3.2. Shinydashboard
 The Shinydasboard is a more complex dashboard that uses Shiny UI code and offers a lot more functionality to your dashboard. It can implement any layout and contains more specific widgets designed to work in a dashboard layout.
 
 **Characteristics**
@@ -68,12 +72,12 @@ The Shinydasboard is a more complex dashboard that uses Shiny UI code and offers
 * Bootstrap grid layout 
 * Not quite as easy 
 
-# 2. Data pipelines
+# 3. Data pipelines
 _For this project, data needs to be gathered from various sources and made available for analysis and visualization. Data can either processed (retrieved, transformed, and classified) only once in a batch or as continuously in a stream. This project will use first batch processing. If there is enough time left, stream processing will be implemented. The reference of this article and further information can be found here: (Big Data Battle: Batch Processing vs Stream Processing)[https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103]
 
 A all-in-one solution to build data pipelines is (Apache Hadoop)[https://subscription.packtpub.com/book/application_development/9781788995092/1/ch01lvl1sec14/overview-of-the-hadoop-ecosystem]. It is a collection of open-source software utilities that facilitate using a network of many computers to solve problems involving massive amounts of data and computation. This diagram shows a brief overview of the Hadoop ecosystem in the Apache technology stack: ![image](https://user-images.githubusercontent.com/33202527/82122957-07816d80-9797-11ea-90cd-ba170ce9d384.png)
 
-### 2.1. Batch
+### 3.1. Batch
 Batch processing is where the processing happens of blocks of data that have already been stored over a period of time. For example, processing all the transaction that have been performed by a major financial firm in a week. This data contains millions of records for a day that can be stored as a file or record etc.
 
 **Possible solutions**
@@ -83,7 +87,7 @@ Batch processing is where the processing happens of blocks of data that have alr
 * direct solution: uploading a csv file with the data into the source code of the application
 * Hadoop MapReduce ![image](https://user-images.githubusercontent.com/33202527/82120315-6342fb00-9785-11ea-9a7f-a3c6666e334c.png)
 
-### 2.2. Streaming
+### 3.2. Streaming
 Stream processing allows to get analytics results in real time. It enables to process data in real time as they arrive. Thereby, data cam be fed into an analytics tools as soon as they get generated. Apache Spark enables the distribution of data analysis (also in the cloud) The following figure gives you a detailed explanation how Spark process data in real time: ![image](https://user-images.githubusercontent.com/33202527/82120372-ca60af80-9785-11ea-8972-cabd3d0d49d4.png)
 
 **Possible solution**
@@ -95,7 +99,7 @@ Stream processing allows to get analytics results in real time. It enables to pr
    * Apache Flink
    * Apache Storm
 
-# 3. Database Management Systems
+# 4. Database Management Systems
 _PostgreSQL was chosen from these options: PostgreSQL, SQLite, MySQL. The reason for this is that it has a better support than MySQL for Python. Further, SQLite ist not supported by the Google Cloud Database Service._
 
 **Resources:**
@@ -104,7 +108,7 @@ _PostgreSQL was chosen from these options: PostgreSQL, SQLite, MySQL. The reason
 * [Which database engine to choose for Django app?](https://stackoverflow.com/questions/9540154/which-database-engine-to-choose-for-django-app)
 * [Why it is not possible to setup a SQLite database on a Google Cloud VM](https://stackoverflow.com/questions/28184630/open-sqlite-database-on-google-app-engine)
 
-# 4. Data Science Tools
+# 5. Data Science Tools
 _Due to the team's knowledge, Pandas, NumPy, and XGBoost was choosen as data science Python libraries for data analytics._
 * [Pandas](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): library for data analysis and manipulation in Python
 * [NumPyy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): provides all of the basic functions in scientific computing and is able to process lots of data quickl
@@ -115,7 +119,7 @@ _Due to the team's knowledge, Pandas, NumPy, and XGBoost was choosen as data sci
 
 Resource: [Beginner’s Guide to Data Science Libraries in Python](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712)
 
-# 5. Distributed Computing Systems
+# 6. Distributed Computing Systems
 _Processing the data could be distributed using one of these solutions (if there is enough time left)_
 * [Ray](https://github.com/ray-project/ray): framework for building and running distributed applications
 * [Dataproc with PySpark](https://cloud.google.com/dataproc/docs/tutorials): provides tools for batch processing, querying, streaming, and machine learning
