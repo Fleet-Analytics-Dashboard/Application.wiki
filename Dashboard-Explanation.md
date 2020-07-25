@@ -2,11 +2,27 @@ _Here, the calculation and creation of the data visualizations of the respective
 
 # 1. General
 
-
 # 2. Home View
+Top:
+![image](https://user-images.githubusercontent.com/33202527/88461700-1591ef80-cea6-11ea-9f6c-cc5efa546c01.png)
 
+Mid:
+![image](https://user-images.githubusercontent.com/33202527/88461717-335f5480-cea6-11ea-8d70-131c238b49b9.png)
+
+Bot:
+![image](https://user-images.githubusercontent.com/33202527/88461667-bf24b100-cea5-11ea-93e2-ca413db385c1.png)
 
 # 3. Downtimes View
+Downtimes - Top: ![image](https://user-images.githubusercontent.com/33202527/88461748-9650eb80-cea6-11ea-988e-e0a249d15a38.png)
+
+Downtimes - Mid:
+![image](https://user-images.githubusercontent.com/33202527/88461744-76212c80-cea6-11ea-8908-9935c9613fd8.png)
+
+Downtimes - Bot: 
+![image](https://user-images.githubusercontent.com/33202527/88461669-c64bbf00-cea5-11ea-9149-452174c5149b.png)
+
+Maintenance Calender:
+![image](https://user-images.githubusercontent.com/33202527/88461675-d06dbd80-cea5-11ea-8775-8afeb0ce1d36.png)
 
 
 View explaination: Indicator for decision makers and fleet managers on how healthy the fleet currently is. The downtimes view shows the fleet downtime and detailed information for every vehicle which is currently not available for business, including vehicles which are unused, in maintenance or involved in an accident. 
@@ -39,6 +55,14 @@ The longest distance graph can also be decisive for the probability of failures,
 Like the Oldest Vehicle Table, the graph was created as a bar chart. Since we only listed the rides per vehicle per month in our database, these were then summed up per line for each vehicle and saved in a new data frame. The mean value was again created with the statistics library and added as a second y-axis. 
 
 #  4. Vehicles Tables View
+Realtime Map:
+![image](https://user-images.githubusercontent.com/33202527/88461681-e0859d00-cea5-11ea-900f-06928f04f212.png)
+
+Vehicles - Top:
+7. ![image](https://user-images.githubusercontent.com/33202527/88461684-e8454180-cea5-11ea-9e9f-89f1cdfd400a.png)
+
+Vehicles - Bottom:
+8. ![image](https://user-images.githubusercontent.com/33202527/88461688-f1361300-cea5-11ea-81df-d24b4f1b7221.png)
 
 View explanation: Enable users to access and filter detailed vehicle, transport goals and driver information.
 
