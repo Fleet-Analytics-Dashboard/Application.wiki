@@ -13,74 +13,64 @@ Bot:
 ![image](https://user-images.githubusercontent.com/33202527/88461667-bf24b100-cea5-11ea-93e2-ca413db385c1.png)
 
 # 3. Downtimes View
-Downtimes - Top: ![image](https://user-images.githubusercontent.com/33202527/88461748-9650eb80-cea6-11ea-988e-e0a249d15a38.png)
+_Indicator for decision makers and fleet managers on how healthy the fleet currently is. The downtimes view shows the fleet downtime and detailed information for every vehicle which is currently not available for business, including vehicles which are unused, in maintenance or involved in an accident._
 
-Downtimes - Mid:
-![image](https://user-images.githubusercontent.com/33202527/88461744-76212c80-cea6-11ea-8908-9935c9613fd8.png)
-
-Downtimes - Bot: 
-![image](https://user-images.githubusercontent.com/33202527/88461669-c64bbf00-cea5-11ea-9149-452174c5149b.png)
-
-Maintenance Calender:
-![image](https://user-images.githubusercontent.com/33202527/88461675-d06dbd80-cea5-11ea-8775-8afeb0ce1d36.png)
-
-
-View explaination: Indicator for decision makers and fleet managers on how healthy the fleet currently is. The downtimes view shows the fleet downtime and detailed information for every vehicle which is currently not available for business, including vehicles which are unused, in maintenance or involved in an accident. 
-
-
-## Vehicle Downtimes
+## 3.1. Vehicle Downtimes and Accidents
+![image](https://user-images.githubusercontent.com/33202527/88461748-9650eb80-cea6-11ea-988e-e0a249d15a38.png)
+### Vehicle Downtimes
 Piechart - Shows the total number of vehicles which are currently not available for business trips and the percentage of how many vehicles have a certain status, gives the fleet manager an indicator on how resilient the fleet currently is and if wheather there are enough vehicles in shape to reach the targets or not.  
 Table - Allows filtering on further vehicle information and enables searching for specific vehicles.
-
-## Accidents
+### Accidents
 Mapbox - The map shows the location of every vehicle which is currently involved in an accident, allows quick and precise action and therefore achieve quick repairs.
 
-## Need for Maintenance
+## 3.2. Need for Maintenance and Accident Probability
+![image](https://user-images.githubusercontent.com/33202527/88461744-76212c80-cea6-11ea-8908-9935c9613fd8.png)
+### Need for Maintenance
 Piechart -Shows how many vehicles are soon to be maintained, clustered into 3 categories, a week or less = Need, less than 2 months = soon and above = no need. The prediction makes it way easier to set future business plans.
 Table - Allows filtering on further vehicle information and enables searching for specific vehicles.
 
-## Accident Probability
+### Accident Probability
 Piechart - Given value for every vehicle which should be calculated by using values e.g. driving hours, break wear and distance covered. Could be used to minimize truck downtimes because of accidents, if there´s a high risk of getting involved in an accident because of bad vehicle or driver condition, the fleet manager can intervene beforehand.
 Table - Allows filtering on further vehicle information and enables searching for specific vehicles.
 
-## Oldest Vehicle 
+## 3.3. Oldest Vehicle and Longest Distance
+![image](https://user-images.githubusercontent.com/33202527/88461669-c64bbf00-cea5-11ea-9149-452174c5149b.png)
+### Oldest Vehicle 
 The graph is intended to show the production years of the vehicles in order to identify 
 how high or low the age of the automotive fleet is. On the y-axis you can see the age, on the x-axis you can see all vehicles sorted by licence_plate. As the age can also be decisive for the probability of failures, accidents or damage to the vehicle, the graph on the Downtimes view is relevant. In addition, the user can also see the Mean value to better judge the age of the fleet. 
 
 The Bar chart was created using the plotly.graph_objects library. The licenceplate data was imported in descending order. The mean value was calculated using the statistics library and then added to the chart as the second y-axis.  
 
-## Longest Distance 
+### Longest Distance 
 The longest distance graph can also be decisive for the probability of failures, accidents or damage to the vehicle. It is intended to give fleet managers an overview of the distance distribution to each vehicle, so that they can adjust the number of kilometers in case of an imbalance. For the evaluation of the even distribution, the integrated Mean value can be used here. 
 
 Like the Oldest Vehicle Table, the graph was created as a bar chart. Since we only listed the rides per vehicle per month in our database, these were then summed up per line for each vehicle and saved in a new data frame. The mean value was again created with the statistics library and added as a second y-axis. 
 
+## 3.4. Maintenance Calender
+![image](https://user-images.githubusercontent.com/33202527/88461675-d06dbd80-cea5-11ea-8775-8afeb0ce1d36.png)
+_EXPLANATION ADD HERE_
+
 #  4. Vehicles Tables View
-Realtime Map:
+## 4.1. Realtime Map:
 ![image](https://user-images.githubusercontent.com/33202527/88461681-e0859d00-cea5-11ea-900f-06928f04f212.png)
-
-Vehicles - Top:
-7. ![image](https://user-images.githubusercontent.com/33202527/88461684-e8454180-cea5-11ea-9e9f-89f1cdfd400a.png)
-
-Vehicles - Bottom:
-8. ![image](https://user-images.githubusercontent.com/33202527/88461688-f1361300-cea5-11ea-81df-d24b4f1b7221.png)
-
-View explanation: Enable users to access and filter detailed vehicle, transport goals and driver information.
-
-
-## Realtime Map 
 
 Shows the position of every vehicle, vehicles are colored based on their vehicle status, map view is realised by mapbox which is embeded into an Dash figure. Provides live positioning of every vehicle to the fleet manager and helps to plan more efficient tours.
 
-## Vehicle Overview: 
-### A)	chart shows number of vehicles sorted by vehicle class for 1) Transport goal 2) vehicle type and 3) drivers
+## 4.2. Vehicle Overview
+_Enable users to access and filter detailed vehicle, transport goals and driver information._
+![image](https://user-images.githubusercontent.com/33202527/88461684-e8454180-cea5-11ea-9e9f-89f1cdfd400a.png)
+
+### Chart
+![image](https://user-images.githubusercontent.com/33202527/88461688-f1361300-cea5-11ea-81df-d24b4f1b7221.png)
+_Shows number of vehicles sorted by vehicle class for 1) Transport goal 2) vehicle type and 3) drivers_
 
 Especially relevant for the Fleet Manager to see which vehicles are included in the fleet, by whom they are driven and for what purpose they are used. You can then make strategic decisions. For example, assigning vehicles evenly to drivers when a strong imbalance is noticeable. This is the case in our fleet, see example:
 Apart from that the user can use the legend to set additional filters, for example if you only want to see certain vehicles or device types or transport destinations.
 
 Three different radi buttons are working as input for the Dash callback. The callback output is the graph below the filters.  For the creation a new dataframe was created, containing only the needed columns. Since we needed additional driver data, we created a second dataframe for this. Both dataframes were finally merged.  To get the number of devices per driver, vehicle type and transport goal, we used the groupby() and count() function in the created dataframe. The Bar Chart was created with the library plottly.express. In the callback it was then defined with the help of an if loop, at which radio button, which chart should be shown. 
 
-
-### B)	includes table with detailed vehicle information (multi filter option by transport goal)
+### Table
+_Includes detailed vehicle information (multi filter option by transport goal)_
 
 The table contains all important vehicle and driver details. It should give the user a comprehensive overview. It also serves as a reference book when searching specifically for a device, driver, vehicle type or transport goal. The table also contains an e-mail address for each driver, which can be used to contact the respective driver in urgent cases. You can also filter the table in the header for each column. For additional clarity, you can also pre-filter the table by one or more transport destinations using the multi-drop down. Since it is important for individualization, it is possible to display only the relevant cells (not interesting cells can be hidden). All of them can easily be added again with the toggle column button. Additionally, there is the function to export the filtered table as an Excel file. So that the user can continue working with it or forward it. 
 
