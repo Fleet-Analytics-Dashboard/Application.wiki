@@ -7,8 +7,10 @@ _Here, the learnings of this projects and suggested improvements can be found_
 - [4. Vehicles Tables View](#4-vehicles-tables-view)
 - [5. Deploying Dash Application](#5-deploying-dash-application)
 
-
 # 1. General
+## 1.1. Dash overall learnings
+Dynamic changes on the pages were achieved using [Dash callbacks](https://dash.plotly.com/basic-callbacks).These are functions that automatically update a certain content, if the input component's property changes.
+
 ## 1.2. Dash app run issue "address already in use"
 Changing branches may lead to address already in use issue. After changing a branch, a local Python application does not terminate the previous application. Therefore, it must be terminated (OSError: [Errno 48] Address already in use). The solution is as follows
 
