@@ -1,7 +1,12 @@
 _This section is about identifying the right technology for the project's goals_
 
 **Table of Contents**
-correct!
+
+- [1. Dashboard solution](#1-dashboard-solution)
+- [2. Data pipelines](#2-data-pipelines)
+- [3. Database Management Systems](#3-database-management-systems)
+- [4. Data Science Tools](#4-data-science-tools)
+- [5. Distributed Computing Systems](#5-distributed-computing-systems)
 
 # 1. Dashboard solution
 _The **Python Dash web dashboard solution** was chosen for this project. It is easier to scale and provides more complex and dynamic data visualizations possibilities than an Angular/Express dashboard with visualization libraries such as ngx-charts. The Shiny dashboard solution was discarded due to the preference of most team members for Python (Shiny uses the coding language R)._
