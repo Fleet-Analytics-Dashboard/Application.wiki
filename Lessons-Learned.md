@@ -8,6 +8,9 @@ _Here, the learnings of this projects and suggested improvements can be found_
 - [5. Technical](#5-technical)
 
 # 1. General
+## 1.1. Overall
+![image](https://user-images.githubusercontent.com/33202527/88462634-31e55a80-cead-11ea-8112-eae35b9fab00.png)
+
 ## 1.1. Dash overall learnings
 Dynamic changes on the pages were achieved using [Dash callbacks](https://dash.plotly.com/basic-callbacks).These are functions that automatically update a certain content, if the input component's property changes.
 
