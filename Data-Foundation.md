@@ -9,13 +9,14 @@
   * [2.3. Low key solution](#23-low-key-solution)
   * [2.4. Live Telematic Truck Data](#24-live-telematic-truck-data-from-tening-njie-s-master-thesis)
 
-# 1. Batch data
+# 1. Summary
+# 2. Batch data
 _Processing and analysing blocks of data that have already been stored over a period of time. For example, all the transaction that have been performed by a major financial firm in a week. This data contains millions of records for a day that can be stored as a file. Tools for processing data in batches are for example Hadoop or MapReduce._
 
 Reference: [Batch Processing vs Stream Processing
  ](https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103)
 
-## 1.1. NREL Fleet DNA project Truck Platooning Data
+## 2.1. NREL Fleet DNA project Truck Platooning Data
 _This data represents fleet DNA data collected between 07/2008 to 07/2014 by NREL. Commercial fleet vehicle operating data including vehicle speed distribution, starts, stops, braking, idling time, kinetic intensity, etc., are collected from 486 vehicles over a span of 4705 days._
 
 The raw data can be found here: [NREL Fleet DNA project Truck Platooning Data](https://data.world/smartcolumbusos/636302d3-1197-4d38-9abf-9ffef44d4570)
@@ -68,12 +69,12 @@ Overview of all attributes and rough summary can be viewed in this excel file: [
     - C5 (40 - 50 mph speed limit)
   - Acceleration, Speed and Distance covered on different categories
 
-## 1.2. Batch Telematic Truck Data from Tening Njie's Master thesis
+## 2.2. Batch Telematic Truck Data from Tening Njie's Master thesis
 ![2020-05-15_11h10_59](https://user-images.githubusercontent.com/49101645/82033836-97db8780-969d-11ea-9fc7-69a2acf0fff0.png)
 * The orange marked columns in the truckdata data frame are only used to calculate the respective conditions. These are then removed
 * The description of the table and its values is under 1.2.2.
 
-# 2. Real-time data
+# 3. Real-time data
 _Stream processing is a golden key if you want analytics results in real time.  Stream processing allows you to feed data into analytics tools as soon as they get generated and get instant analytics results. There are multiple open source stream processing platforms such as Apache Kafka, Apache Flink, Apache Storm, WSO2 Stream Processor. These are possible solutions for doing real-time data analytics are:_
 
 Reference: https://medium.com/@gowthamy/big-data-battle-batch-processing-vs-stream-processing-5d94600d8103
@@ -89,14 +90,14 @@ Since 2001, the SUMO package has been used in the context of several national an
 - simulation of vehicular communications
 - traffic forecast
 
-### 2.1.1. "TAPAS Cologne" Scenario
+### 3.1.1. "TAPAS Cologne" Scenario
 [SourceForge repository](https://sourceforge.net/projects/sumo/)
 or
 [TAPAS Cologne Information in SUMO documentation](https://sumo.dlr.de/docs/Data/Scenarios/TAPASCologne.html)
 
 The TAPAS Cologne scenario is assumed to be one of the largest - if not THE largest - freely available traffic simulation data set. Regarding the scenario size, both the road network and the traffic demand are given in a good quality. Nonetheless, much important information is missing or wrong and much further effort is needed to make the scenario realistic and complete.
 
-### 2.1.2. Simulation/Output
+### 3.1.2. Simulation/Output
 [reference](https://sumo.dlr.de/docs/Simulation/Output.html)
 All output files written by SUMO are in XML-format by default. However, with the python tool xml2csv.py you can convert any of them to a flat-file (CSV) format which can be opened with most spread-sheet software. If you need a more compressed but still "standardized" binary version, you can use xml2protobuf.py. Furthermore all files can use a custom binary format which is triggered by the file extension .sbx.
 **Available Outputs:**
@@ -113,7 +114,7 @@ All output files written by SUMO are in XML-format by default. However, with the
 **Summary**
 Sumo might be a bit of an overkill for our project since can do way more than we need. We would need some time just for the setup of the simulation even if we decide to use the Cologne scenario. As described above the Data-Output of the Simulation is quite informative and could be very useful for our project. Setting up the Simulation with the Colone Scenario could produce realistic and rich Data-Outputs, if we can master the setup in time.
 
-## 2.2. CARLA Simulator
+## 3.2. CARLA Simulator
 CARLA has been developed from the ground up to support development, training, and validation of autonomous driving systems. In addition to open-source code and protocols, CARLA provides open digital assets (urban layouts, buildings, vehicles) that were created for this purpose and can be used freely. The simulation platform supports flexible specification of sensor suites, environmental conditions, full control of all static and dynamic actors, maps generation and much more.
 
 CARLA is designed as a client-server system. The server runs and renders the CARLA world. The client provides an interface for users to interact with the simulator by controlling the agent vehicle and certain properties of the simulation.
@@ -141,7 +142,7 @@ _Import data via cron job every x amount of seconds_
 * The orange marked columns in the truckdata data frame are only used to calculate the respective conditions. These are then removed
 * The description of the table and its values is under 1.2.2.
 
-### 2.4.1. Data frame "livedata" 
+### 3.4.1. Data frame "livedata" 
 * contains all the time slices of the individual trucks in adjusted and prepared form (here we are talking about the datasets "livedata_cleaned" and "livedata_categorized")
 * represents the basis for the data frame "truckdata", which aggregates various information at the level of the individual trucks 
 
@@ -166,7 +167,7 @@ _Import data via cron job every x amount of seconds_
 | temperature | values from 5.9 to 11.9 (Celsius degrees)  | 
 | speed | speed in two form, was converted to km/h; we will use **speed_kmH** |
 
-### 2.4.2. Data frame "truckdata"
+### 3.4.2. Data frame "truckdata"
 * derived from the data frame "livedata"
 * the aggregation of the data set creates, based on the boxId, a data view that looks at the individual trucks 
 * the following data are decisive for the grouping of the control strategies: speed_km, consumption, acceleration, brakePedal 
