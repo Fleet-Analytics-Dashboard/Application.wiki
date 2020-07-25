@@ -26,9 +26,8 @@ _This page is about the next steps and therefore the potential improvements that
 # 4. Vehicles Overview
 ## 4.1. Realtime Map:
 
-
-
-
 ![](https://user-images.githubusercontent.com/40471100/88462574-b2f02200-ceac-11ea-838b-ea86111deaae.png)
+
+## 4.2. Vehicle Overview 
 
 ![](https://user-images.githubusercontent.com/40471100/88462573-b2578b80-ceac-11ea-875c-9483bf1c8382.png)
