@@ -6,7 +6,9 @@
 - [5. Features that User Need](#5-features-that-user-need)
 
 # 1. General
-_This section is about the result of researching internet articles, scientific papers, and surveys about optimizing automotive fleets_
+_This section is about the result of researching internet articles, scientific papers, and surveys about optimizing automotive fleets. Here a short overview:_
+![image](https://user-images.githubusercontent.com/33202527/88462689-8d174d00-cead-11ea-891c-cd8513471383.png)
+
 ## 1.1. Online research
 **Key findings**
 
