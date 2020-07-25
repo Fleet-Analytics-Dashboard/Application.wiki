@@ -18,22 +18,14 @@ _These are the five milestones by which this project will be carried out:_
 4. build: software architecture, server, database, dashboard 
 5. completion: rollout, tests, presentation
 
-## 3. GitHub Workflow
-**Branch naming**
-* Small letters
-* Only dashes
-* No whitespaces
-* No special characters (e.g. #,%,&,...)
-* Examples: 14-setup-dash-mvp
-
-# 4. Distribution of roles
+# 3. Distribution of roles
 - Tim: Data Science
 - Jakob: Downtimes Dash view
 - Lucie: Vehicles Table Dash view
 - Larisa: Home Dash view
 - Johannes: Deployment, Project Management
 
-# 5.Project management - SCRUM
+# 4.Project management - SCRUM
 _For this project, the scrum framework will be used. Therefore, the team's goal is to work self-organized, reflect together on wins and losses, and to continuously improve._
 
 * backlog: list of tasks that drives the product towards its vision (revisited, re-prioritized and maintained by the project manager)
