@@ -1,2 +1,1 @@
-_Needs to be inserted_
-<img width="809" alt="Bildschirmfoto 2020-07-25 um 19 15 26" src="https://user-images.githubusercontent.com/40471100/88462387-4b85a280-ceab-11ea-96b2-db3a71edf7b8.png">
+![](https://user-images.githubusercontent.com/40471100/88462573-b2578b80-ceac-11ea-875c-9483bf1c8382.png)
