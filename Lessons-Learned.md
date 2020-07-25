@@ -40,6 +40,13 @@ This can be fixed by deactivating "Activate Google App Engine Support" in the pr
 
 **Resource:** [stackoverflow - App Engine Problem](https://stackoverflow.com/a/53714625/11823182)
 
+## 1.6. GitHub Branch Naming
+**Branch naming**
+* Small letters
+* Only dashes
+* No whitespaces
+* No special characters (e.g. #,%,&,...)
+* Examples: 14-setup-dash-mvp
 
 # 2. Home View
 
