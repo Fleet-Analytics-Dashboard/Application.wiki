@@ -31,3 +31,5 @@ Table - Allows filtering on further vehicle information and enables searching fo
 # 4. Vehicles Tables View
 
 #Map - Shows the position of every vehicle, vehicles are colored based on their vehicle status, map view is realised by mapbox which is embeded into an Dash figure. Provides live positioning of every vehicle to the fleet manager and helps to plan more efficient tours.
+
+https://user-images.githubusercontent.com/40471100/88448587-a84b7380-ce3f-11ea-9799-dbf9a3413bbe.jpeg
