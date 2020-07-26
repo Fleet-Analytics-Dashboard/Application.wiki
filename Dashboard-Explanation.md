@@ -4,14 +4,49 @@ _Here, the calculation and creation of the data visualizations of the respective
 This dashboard consist of three pages. They can be accessed using the respective links in the navigation. The explanation for these views can be found below:
 
 # 2. Home View
+The home view is a collection of the most important visualizations and gives the user an insight of the overall situation. It enables quick business decisions based on key figures and shows most urgent challenges. 
+
 Top:
 ![image](https://user-images.githubusercontent.com/33202527/88461700-1591ef80-cea6-11ea-9f6c-cc5efa546c01.png)
+The cards at the top of the dashboard give an insight of the key figures and their growth/decrease compared to the previous month.
+
+**Business Goals**
+* The bar graph displays the three business goals revenue, profit and liquidity over a given period of time. In our case, the goals are displayed in USD Millions a year. 
+* The trendlines represent the growth over the years. 
+* The bar graph has basic functionality: it enables the user to see the goals in detail by selecting them from the legend or by selecting a certain period of time using the zoom feature. 
+* The data was simulated using normal distribution and sorted ascending. 
+
+**Costs**
+* The costs line chart displays the cost development of certain vehicles from different categories over a given period of time. In our case, the costs are displayed in USD a month. 
+* The construction of the graph enables more functionality: taking into consideration the different vehicles classes and type, we have decided to filter the costs based on vehicle category. 
+* Once a category was chosen, the user can select one or more vehicle ids.
+* At first sight, the graph will display the total costs per vehicle. The total costs consist of the fuel, maintenance and insurance costs.
+* The graph enables the user to view the costs in detail by choosing one cost type from the dropdown. 
+* With the given filter possibilities, the user is able to compare and make important decisions regarding its vehicles. 
+
+Costs calculation 
+* Fuel Costs: we simulated data for the consumption/route depending on the vehicle class. Afterwards we multiplied the fuel price (2,39$) with the consumption and the driven distance. We split the routes on a month basis and calculated then the monthly fuel costs per vehicle. 
+* Insurance Costs: simulated using normal distribution with the value of 200$ a month.
+* Maintenance Costs: simulated using normal distribution with the value of 1200$ a month.
 
 Mid:
 ![image](https://user-images.githubusercontent.com/33202527/88461717-335f5480-cea6-11ea-8d70-131c238b49b9.png)
+**Carbon footprint**
+* The line graph pictures the emissions development in tons of CO2 over the years.
+* It was created using simulated data due to lack of real data.  
+
+**Kept delivery dates**
+* The line graph pictures the kept delivery dates on a month basis and was created using the same technology as in the previous line chart. 
+* A representation with real data from our dataset was planned, but was postponed due to lack of time and other priorities. 
 
 Bot:
 ![image](https://user-images.githubusercontent.com/33202527/88461667-bf24b100-cea5-11ea-93e2-ca413db385c1.png)
+**Vehicle status** 
+* The donut chart describes the current status of all the vehicles from the fleet. It gives the use an overview of the used and unused vehicles and helps make decisions and planning.
+* It enables the user to see which vehicles are e.g. delayed and/or search a certain vehicle by license plate and see its status. 
+* The donut chart and the capacity overview table were created using existing data from our dataset. 
+* The checkboxes enable the user to filter the table on different statuses and see vehicle data in detail.
+* An improvement for these figures is planned (see "Potential improvements"). 
 
 # 3. Downtimes View
 _Indicator for decision makers and fleet managers on how healthy the fleet currently is. The downtimes view shows the fleet downtime and detailed information for every vehicle which is currently not available for business, including vehicles which are unused, in maintenance or involved in an accident._
