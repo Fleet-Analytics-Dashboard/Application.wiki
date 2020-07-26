@@ -38,6 +38,17 @@ Potential improvements
 
 # 4. Vehicles Tables View
 
+just as written above, it also applies to here
+
+* Working with Python and different libraries/frameworks e.g. Pandas, Dash, Plotly.
+* How to connect backend and frontend.
+* How to create interactivity using callbacks.
+
+Apart from that: 
+* creating differnt charts and graphs including calculations 
+* working with GitHub as agile team using Scrum, Kanban board and Wiki 
+* understanding the business value of defined target group (fleet manager and decision owner)  
+* working efficiently remote as a team 
 
 # 5. Technical
 _These are other technical learnings we had_
