@@ -10,9 +10,14 @@ _This page is about the next steps and therefore the potential improvements that
 # 1. General
 
 # 2. Home
-
+The following features could not be fulfilled due to time and resource constraints, but this potential improvements would definitely benefit the end user of this view.
 
 ![](https://user-images.githubusercontent.com/40471100/88462581-b71c3f80-ceac-11ea-9702-b77dbc57548b.png)
+
+* Enable the user to filter the dashboard and its different graphs using the date-picker. 
+* Costs prediction: in order to enable quick business decisions based on key figures, the end-user should be able to see predictions about the development of costs. For example, the development of the maintenance costs of a vehicle could be predicted based on the construction year and the driven miles. The end-user would be able to use this information for future planning purposes.
+* Delayed vehicles: in present, the dashboard informs the end-user about the delayed vehicles and their positions. We are planning to improve this feature and also deliver the reason of the delay and eventually suggest better routes. In order to do this, we would analyze the duration of the stops, we would gather traffic information regarding traffic jams and construction sites and another relevant information, which would help the algorithm determine the cause of the delay. On the other hand, using this analysis, the algorithm could inform the driver/fleet manager about traffic jams and/or construction sites and suggest better routes.  
+* Another interesting suggestion would be the prediction of the carbon footprint development. This way, the end-user would be able to make improvements on e.g. vehicles in order to reduce the emissions. 
 
 # 3. Downtimes
 
