@@ -22,6 +22,11 @@ Dynamic changes on the pages were achieved using [Dash callbacks](https://dash.p
 
 # 2. Home View
 
+* Dashboard creation using a new programming language (Python), different packages (Pandas, Plotly, usw.) and the Dash framework. 
+* Adding business value using data science and predictions.
+* Adding interactivity to the dashboard using callbacks (e.g. for filtering graphs or adding visual effects).
+* Make use of open communities (e.g. Dash and Plotly). 
+* Adjust expectations and adapt to the limitations of the used technologies and resources. 
 
 # 3. Downtimes View
 
