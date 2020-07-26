@@ -29,9 +29,13 @@ _This page is about the next steps and therefore the potential improvements that
 ![](https://user-images.githubusercontent.com/40471100/88462574-b2f02200-ceac-11ea-838b-ea86111deaae.png)
 
 * Enable the user to filter the map:
+Due to the library Dash we were not able to do this. It is not possible to use the position points as input for a callback. Therefore it is not possible to filter from a map. Also in the other direction this is only partly possible, so the position points on the map are the callback output. 
 
-* Include status and traffic warning 
-* Display routes of filtered vehicles 
+Here are two more features we thought about to increase the value of the map:
+* Include status and traffic warning
+An additional data basis in form of a csv file or an API would be required for the integration of traffic warnings. 
+* Display routes of filtered vehicles
+The implementation was not possible for us due to our data basis. However, since we only had one position per day, it would have been an important function for the business case to simplify the management of the automotive fleet 
 
 
 
