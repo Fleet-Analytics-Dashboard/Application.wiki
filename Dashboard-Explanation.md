@@ -40,6 +40,7 @@ Mid:
 * A representation with real data from our dataset was planned, but was postponed due to lack of time and other priorities. 
 
 Bot:
+
 ![image](https://user-images.githubusercontent.com/33202527/88461667-bf24b100-cea5-11ea-93e2-ca413db385c1.png)
 **Vehicle status** 
 * The donut chart describes the current status of all the vehicles from the fleet. It gives the use an overview of the used and unused vehicles and helps make decisions and planning.
