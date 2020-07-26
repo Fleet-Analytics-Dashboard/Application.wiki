@@ -45,3 +45,4 @@ The implementation was not possible for us due to our data basis. However, since
 ![](https://user-images.githubusercontent.com/40471100/88462573-b2578b80-ceac-11ea-875c-9483bf1c8382.png)
 
 * Connect bar chart with filter underneath
+To make the dashboard even more interactive, interactive filtering from graph to table would be very helpful. Similar to the realtime map, however, you have the problem that you cannot address the corresponding columns of the dataframe via the legend. The legend dots cannot be used as a callback input, so filtering from graph to table is not possible. 
