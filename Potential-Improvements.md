@@ -10,7 +10,7 @@ _This page is about the next steps and therefore the potential improvements that
 # 1. General
 
 # 2. Home
-The following features could not be fulfilled due to time and resource constraints, but this potential improvements would definitely benefit the end user of this view.
+The following features could not be fulfilled due to time and resource constraints, but they would definitely benefit the end user of this view.
 
 ![](https://user-images.githubusercontent.com/40471100/88462581-b71c3f80-ceac-11ea-9702-b77dbc57548b.png)
 
