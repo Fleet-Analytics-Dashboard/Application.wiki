@@ -38,7 +38,7 @@ Potential improvements
 
 # 4. Vehicles Tables View
 
-just as written above, it also applies to here
+Just as written above, it also applies here: 
 
 * Working with Python and different libraries/frameworks e.g. Pandas, Dash, Plotly.
 * How to connect backend and frontend.
