@@ -30,6 +30,7 @@ Costs calculation
 * Maintenance Costs: simulated using normal distribution with the value of 1200$ a month.
 
 Mid:
+
 ![image](https://user-images.githubusercontent.com/33202527/88461717-335f5480-cea6-11ea-8d70-131c238b49b9.png)
 **Carbon footprint**
 * The line graph pictures the emissions development in tons of CO2 over the years.
@@ -40,7 +41,7 @@ Mid:
 * A representation with real data from our dataset was planned, but was postponed due to lack of time and other priorities. 
 
 Bot:
-
+![](file:///D:/Vorlesungen%20Sem%20VI/Data%20Science/2020-07-26_16h43_41.png)
 ![image](https://user-images.githubusercontent.com/33202527/88461667-bf24b100-cea5-11ea-93e2-ca413db385c1.png)
 **Vehicle status** 
 * The donut chart describes the current status of all the vehicles from the fleet. It gives the use an overview of the used and unused vehicles and helps make decisions and planning.
