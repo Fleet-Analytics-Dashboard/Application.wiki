@@ -6,7 +6,7 @@ This dashboard consist of three pages. They can be accessed using the respective
 # 2. Home View
 The home view is a collection of the most important visualizations and gives the user an insight of the overall situation. It enables quick business decisions based on key figures and shows most urgent challenges. 
 
-Top:
+## 2.1. Key metrics, Business Goals, and Costs
 ![image](https://user-images.githubusercontent.com/33202527/88461700-1591ef80-cea6-11ea-9f6c-cc5efa546c01.png)
 The cards at the top of the dashboard give an insight of the key figures and their growth/decrease compared to the previous month.
 
@@ -29,8 +29,7 @@ Costs calculation
 * Insurance Costs: simulated using normal distribution with the value of 200$ a month.
 * Maintenance Costs: simulated using normal distribution with the value of 1200$ a month.
 
-Mid:
-
+## 2.2. Carbon Footprint & Kept Delivery Dates
 ![image](https://user-images.githubusercontent.com/33202527/88461717-335f5480-cea6-11ea-8d70-131c238b49b9.png)
 **Carbon footprint**
 * The line graph pictures the emissions development in tons of CO2 over the years.
@@ -40,8 +39,8 @@ Mid:
 * The line graph pictures the kept delivery dates on a month basis and was created using the same technology as in the previous line chart. 
 * A representation with real data from our dataset was planned, but was postponed due to lack of time and other priorities. 
 
-Bot:
-![image](https://user-images.githubusercontent.com/33202527/88461667-bf24b100-cea5-11ea-93e2-ca413db385c1.png)
+## 2.3. Vehicle Status & Capacity Overview
+![image](https://user-images.githubusercontent.com/33202527/88529445-4c7c1880-d000-11ea-9662-1168e32be50a.png)
 **Vehicle status** 
 * The donut chart describes the current status of all the vehicles from the fleet. It gives the use an overview of the used and unused vehicles and helps make decisions and planning.
 * It enables the user to see which vehicles are e.g. delayed and/or search a certain vehicle by license plate and see its status. 
