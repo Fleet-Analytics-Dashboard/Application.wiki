@@ -1,4 +1,4 @@
-_This page shows the design concept of the dashboard f
+_This page shows the design concept of the dashboard which is mostly based on the [wiki page User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)._
 
 **Table of Contents**
 
