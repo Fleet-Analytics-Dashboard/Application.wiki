@@ -57,6 +57,18 @@ Apart from that:
 * working efficiently remote as a team 
 
 ## 2.4. Tim
+* Deeper inside into python libraries such as pandas, numpy and scikit-learn
+* First time training a machine learning algorithm
+  * How do you prepare your data before training?
+  * How can you test the fit of your model?
+  * How to handle categorical variables when trying machine learning?
+  * Understanding of gradient boosting
+* First time deploying an application on google cloud
+  * Learned a lot about the use of the console and about the system architecture
+* Got better at handling multiple dependencies within one project
+* Found a lot of new useful features within pycharm and optimized my workflows
+* Things to look out for when selecting a dataset
+  * Would have been easier with a dataset where one row does not represent a completed journey.
 
 ## 2.5. Johannes
 _These are other technical learnings we had_
