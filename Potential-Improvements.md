@@ -27,6 +27,10 @@ The following features could not be fulfilled due to time and resource constrain
 ![](https://user-images.githubusercontent.com/40471100/88462576-b4214f00-ceac-11ea-9e20-5787632ff9ac.png)
 
 
+* Filters that can be applied on every graph at the same time. 
+* add accident probability prediction
+* optimized calendar visibility / make it editable
+
 
 # 4. Vehicles Overview
 ## 4.1. Realtime Map:
