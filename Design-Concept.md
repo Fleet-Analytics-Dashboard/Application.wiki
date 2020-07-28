@@ -44,8 +44,6 @@ The design mockup was created with the mockup tool Balsamiq. It is based mostly 
 
 _Note: During the programming process, individual views were adjusted a little bit, because we noticed during this process that we could reduce a view. We decided to turn the Controlling View into the Home View and to add important key figures to the top of the maps. This creates more efficiency and is easier to understand and use from a usability perspective._
 
-The Balsamiq mockup can be found here: [Balsamiq Fleet Board Mockup](https://balsamiq.cloud/snuv5e3/pt023u/r790E)
-
 **1. Overview**
 
 ![1  Overview](https://user-images.githubusercontent.com/33202527/83541727-51d64e80-a4fa-11ea-9780-f26948fc9eac.png)
