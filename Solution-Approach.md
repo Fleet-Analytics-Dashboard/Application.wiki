@@ -1,7 +1,7 @@
 _The solution was build based on [CRISP-DM](https://en.wikipedia.org/wiki/Cross-industry_standard_process_for_data_mining). Not only the data, but also the business and user goals were evaluated during the "Evaluation" stage._
 
 # 1. Busines and Data Understanding
-1. Research: Conduct [research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Research) for identifying the business needs, user needs, competitors the respective target groups
+1. [Research users](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/user-research): for identifying the business needs, user needs, competitors the respective target groups
 2. [Research data foundation](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Foundation): evaluate different data sets and choosen the best fit for our business and user goals
 3. Create [design concept](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Design-Concept): create information architecture and design mockup using Balsamiq
 
@@ -28,4 +28,3 @@ _A minimum viable product is build with just enough features to satisfy early cu
 4. [Creating maintenance prediction using XGBoost](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Science): based on simulated sensor data, the team predicted the time left until next maintenance 
 5. [Create Dash views based on Design Mockup](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Dashboard-Explanation): Home, Downtimes, and Vehcile Overview pages were created, which consist of data visualizations for the respective target groups (fleet managers, controllers, and financial officers). The necessary data were shifted from the CSV files to a connection with the tables of the PostgreSQL database.
 6. [Deploy new version of the dashboard](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Lessons-Learned#5-deploying-dash-application-on-google-compute-engine): based on instructions
-
