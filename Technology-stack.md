@@ -114,7 +114,7 @@ _PostgreSQL was chosen from these options: PostgreSQL, SQLite, MySQL. The reason
 # 5. Data Science Tools
 _Due to the team's knowledge, Pandas, NumPy, and XGBoost was choosen as data science Python libraries for data analytics._
 * [Pandas](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): library for data analysis and manipulation in Python
-* [NumPyy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): provides all of the basic functions in scientific computing and is able to process lots of data quickl
+* [NumPy](https://towardsdatascience.com/beginners-guide-to-data-science-libraries-in-python-4b1a9326b712): provides all of the basic functions in scientific computing and is able to process lots of data quickl
 * [Modin](https://towardsdatascience.com/get-faster-pandas-with-modin-even-on-your-laptops-b527a2eeda74)): enables working with large data sets while writing with the Pandas syntax
 * [Wget](https://medium.com/analytics-vidhya/python-libraries-for-data-science-other-than-pandas-and-numpy-95da30568fad): utility for non-interactive download of files from the Web. 
 * [Pendulum](https://medium.com/analytics-vidhya/python-libraries-for-data-science-other-than-pandas-and-numpy-95da30568fad): Python package to ease datetimes manipulations
