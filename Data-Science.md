@@ -27,7 +27,7 @@ For the simulation of our data, we mainly used the numpy random function. The fo
 * Fuel cost
   * Depending on the vehicle class a random float value representing the fuel consumption in miles per gallon was created
   * The average price for a gallon of diesel was divided through the simulated consumption and multiplied by the total distance of the trip to calculate the fuel cost in dollar per trip
-  * For further calculation of the fuel cost per vehicle see [cost calculation](test)
+  * For further calculation of the fuel cost per vehicle see [cost calculation](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Science#costs-calculation)
 * Accident probability
   * A random integer between 0 and 100 (excluding 100) was created to represent the likelihood of an accident of the vehicle
   * We planned on implementing a proper prediction model here but was postponed due to lack of time and other priorities
