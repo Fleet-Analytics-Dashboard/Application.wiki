@@ -3,7 +3,7 @@
 3. [Solution Approach](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Solution-Approach)
 4. [Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Research)
 5. [Design Concept](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Design-Concept)
-6. [Data Science](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Science)
+6. [Data Foundation](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Data-Foundation)
 7. [Technology stack](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Technology-stack)
 8. [Dashboard Explanation](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Dashboard-Explanation)
 9. [Lessons Learned](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/Lessons-Learned)
