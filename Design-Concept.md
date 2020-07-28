@@ -1,4 +1,4 @@
-_This page shows the design concept of the dashboard which is based mostly on the [5. section "user needs" of the project's User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research)._
+_This page shows the design concept of the dashboard f
 
 **Table of Contents**
 
@@ -40,7 +40,7 @@ _This show the information architecture for the dashboard:_
 ![Data Science Project](https://user-images.githubusercontent.com/33202527/88210369-614d5a80-cc54-11ea-82c3-8fd53ce54ece.png)
 
 # 3. Design Mockup
-The design mockup was created with the mockup tool Balsamiq. It is based mostly on the [5. section "user needs" of the project's User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research).
+The design mockup was created with the mockup tool Balsamiq. It is based on the [wiki page User Research](https://github.com/Fleet-Analytics-Dashboard/Application/wiki/User-research).
 
 _Note: During the programming process, individual views were adjusted a little bit, because we noticed during this process that we could reduce a view. We decided to turn the Controlling View into the Home View and to add important key figures to the top of the maps. This creates more efficiency and is easier to understand and use from a usability perspective._
 
