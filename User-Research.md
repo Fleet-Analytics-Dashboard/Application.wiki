@@ -3,7 +3,7 @@
 - [2. Competitors](#2-competitors)
 - [3. Target groups](#3-target-groups)
 - [4. Persona](#4-persona)
-- [5. Features that Users Need](#5-features-that-user-need)
+- [5. Features that Users Need](#5-features-that-users-need)
 
 # 1. General
 _This section is about the result of researching internet articles, scientific papers, and surveys about optimizing automotive fleets. Here a short overview:_
