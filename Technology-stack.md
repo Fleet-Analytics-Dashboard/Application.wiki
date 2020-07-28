@@ -11,6 +11,9 @@ _This section is about identifying the right technology for the project's goals_
 
 # 1. General
 ![image](https://user-images.githubusercontent.com/33202527/88462719-b932ce00-cead-11ea-88c8-033e96109526.png)
+For our frontend, we decided to use dash together with Flask and build a one-page application. This provides a smoother user experience. Dash was mainly used for the data visualisation and the interaction possibilities with those graphs while Flask was responsible for the routing and the data stream. Our application was running inside a Gunicorn Web Server on a Google Cloud Virtual Machine. 
+Although we could have used CSV files as data storage as well, a database ist the more versatile data storage solution. To ease the implementation of our dashboard with a different dataset, we decided on implementing a PostgreSQL database. To connect the database with our python based application, we used the Psycopg2 Connector.
+The data cleaning, manipulation and preparation were done on a separate virtual machine. The python library Pandas was used for the handling of our dataset, while the XGBoost algorithm was used to predict the maintenance need of each vehicle.
 
 # 2. Dashboard solution
 _The **Python Dash web dashboard solution** was chosen for this project. It is easier to scale and provides more complex and dynamic data visualizations possibilities than an Angular/Express dashboard with visualization libraries such as ngx-charts. The Shiny dashboard solution was discarded due to the preference of most team members for Python (Shiny uses the coding language R)._
