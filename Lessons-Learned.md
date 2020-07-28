@@ -2,9 +2,15 @@ _Here, the learnings of this projects and suggested improvements can be found_
 
 **Table of Contents**
 - [1. General](#1-general)
+  * [1.1. Overall](#11-overall)
+  * [1.2. Time Distribution](#12-time-distribution)
+  * [1.3. Dash](#13-dash)
 - [2. Personal Learnings](#2-personal-learnings)
-
-
+  * [2.1. Larissa](#21-larissa)
+  * [2.2. Jakob](#22-jakob)
+  * [2.3. Lucie](#23-lucie)
+  * [2.4. Tim](#24-tim)
+  * [2.5. Johannes](#25-johannes)
 
 # 1. General
 ## 1.1. Overall
