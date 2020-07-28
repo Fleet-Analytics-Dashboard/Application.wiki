@@ -6,7 +6,7 @@ _Here, the learnings of this projects and suggested improvements can be found_
   * [1.2. Time Distribution](#12-time-distribution)
   * [1.3. Dash](#13-dash)
 - [2. Personal Learnings](#2-personal-learnings)
-  * [2.1. Larissa](#21-larissa)
+  * [2.1. Larisa](#21-larisa)
   * [2.2. Jakob](#22-jakob)
   * [2.3. Lucie](#23-lucie)
   * [2.4. Tim](#24-tim)
@@ -28,7 +28,7 @@ On the other hand, there were also some negative points. First, the documentatio
 
 # 2. Personal Learnings
 
-## 2.1. Larissa
+## 2.1. Larisa
 * Dashboard creation using a new programming language (Python), different packages (Pandas, Plotly, usw.) and the Dash framework. 
 * Adding business value using data science and predictions.
 * Adding interactivity to the dashboard using callbacks (e.g. for filtering graphs or adding visual effects).
