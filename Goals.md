@@ -9,7 +9,7 @@ _The requirements of the project by our professor and the company adesso SE_
 * develop a dashboard that helps companies to optimize their automotive fleets
 * preferably the focus should be creating business value, not just using "fancy technology"
 * therefore, the solution should be developed _with the user or user-centric_ 
-* one important aspect should be data visualizations that are based 
+* one important aspect should be data visualizations
 * deeper insights should be given with telematic data from the automotive fleets via:
    1. batch analysis for fleet management (e.g. DM clustering algorithm, k-means)
    2. streaming analysis for monitoring fleet management and drivers (indirectly) (e.g. Dash)
