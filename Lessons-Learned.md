@@ -3,6 +3,11 @@ _Here, the learnings of this projects and suggested improvements can be found_
 **Table of Contents**
 - [1. General](#1-general)
 - [2. Personal Learnings](#2-personal-learnings)
+- [2.1. Larissa](##2.1.-larissa)
+- [2.2. Jakob](##2.2.-jakob)
+- [2.3. Lucie](##2.3.-lucie)
+- [2.4. Tim](##2.4.-tim)
+- [2.5. Johannes](##2.5.-johannes)
 
 
 # 1. General
@@ -20,21 +25,21 @@ Dynamic changes on the pages were achieved using [Dash callbacks](https://dash.p
 
 # 2. Personal Learnings
 
-## **Larissa:**
+## 2.1. Larissa
 * Dashboard creation using a new programming language (Python), different packages (Pandas, Plotly, usw.) and the Dash framework. 
 * Adding business value using data science and predictions.
 * Adding interactivity to the dashboard using callbacks (e.g. for filtering graphs or adding visual effects).
 * Make use of open communities (e.g. Dash and Plotly). 
 * Adjust expectations and adapt to the limitations of the used technologies and resources. 
 
-## **Jakob:**
+## 2.2. Jakob
 
 * Working with Python and different libraries/frameworks e.g. Pandas, Dash, Plotly.
 * How to connect backend and frontend.
 * How to create interactivity using callbacks.
  
 
-## **Lucie:**
+## 2.3. Lucie
 
 Just as written above, it also applies here: 
 
@@ -48,9 +53,9 @@ Apart from that:
 * understanding the business value of defined target group (fleet manager and decision owner)  
 * working efficiently remote as a team 
 
-## **Tim:**
+## 2.4. Tim
 
-## **Johannes:**
+## 2.5. Johannes
 _These are other technical learnings we had_
 
 ### 1. Deploying Dash Application
