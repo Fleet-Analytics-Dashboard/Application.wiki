@@ -9,7 +9,7 @@ _This page is about the next steps and therefore the potential improvements that
 
 # 1. General
 * transforming the batch data pipeline into a real time streaming data pipeline using for example Apache Kafka
-
+* changing from batch automotive fleet data to API requests from real automotive fleets
 * optimize the fit of our prediction model by tuning the values for
   * Learning_rate
   * Max_depth
@@ -17,7 +17,7 @@ _This page is about the next steps and therefore the potential improvements that
   * Gamma
   * Alpha
   * Lambda
-* Improve the data foundation
+* improve the data foundation
   * each row should represent an update from a vehicle during its drive instead of a finished journey
 * **improving the dashboard views as follows:**
 
