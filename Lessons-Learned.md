@@ -22,6 +22,7 @@ Dynamic changes on the pages were achieved using [Dash callbacks](https://dash.p
 
 # 2. Personal Learnings
 
+## **Larissa:**
 * Dashboard creation using a new programming language (Python), different packages (Pandas, Plotly, usw.) and the Dash framework. 
 * Adding business value using data science and predictions.
 * Adding interactivity to the dashboard using callbacks (e.g. for filtering graphs or adding visual effects).
@@ -33,12 +34,6 @@ Dynamic changes on the pages were achieved using [Dash callbacks](https://dash.p
 * Working with Python and different libraries/frameworks e.g. Pandas, Dash, Plotly.
 * How to connect backend and frontend.
 * How to create interactivity using callbacks.
-
-Potential improvements
-
-* Filters that can be applied on every graph at the same time. 
-* add accident probability prediction
-* optimized calendar visibility / make it editable
  
 
 ## **Lucie:**
@@ -55,6 +50,7 @@ Apart from that:
 * understanding the business value of defined target group (fleet manager and decision owner)  
 * working efficiently remote as a team 
 
+## **Tim:**
 
 ## **Johannes:**
 _These are other technical learnings we had_
