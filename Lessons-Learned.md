@@ -3,11 +3,7 @@ _Here, the learnings of this projects and suggested improvements can be found_
 **Table of Contents**
 - [1. General](#1-general)
 - [2. Personal Learnings](#2-personal-learnings)
-- [2.1. Larissa](##2.1.-larissa)
-- [2.2. Jakob](##2.2.-jakob)
-- [2.3. Lucie](##2.3.-lucie)
-- [2.4. Tim](##2.4.-tim)
-- [2.5. Johannes](##2.5.-johannes)
+
 
 
 # 1. General
