@@ -69,6 +69,7 @@ Apart from that:
 * Found a lot of new useful features within pycharm and optimized my workflows
 * Things to look out for when selecting a dataset
   * Would have been easier with a dataset where one row does not represent a completed journey.
+* Improved my GitHub workflows
 
 ## 2.5. Johannes
 * Conducing the user research
