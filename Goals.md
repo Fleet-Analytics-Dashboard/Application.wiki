@@ -55,6 +55,7 @@ _What each group member wants to learn during this project, starting with an MVP
 
 **Larisa**
 
+* Data preparation
 * Statistical analysis
 * Data visualizations with Dash
 * User research
@@ -73,6 +74,7 @@ _What each group member wants to learn during this project, starting with an MVP
 **Jakob**
 
 * Decision Science
-* Visualisierung
+* Data visualizations with Dash
+* User research
 * Google Cloud VM
 * Not interested: data pipelines, database
