@@ -19,7 +19,7 @@ _This page is about the next steps and therefore the potential improvements that
   * Lambda
 * improve the data foundation
   * each row should represent an update from a vehicle during its drive instead of a finished journey
-* **improving the dashboard views as follows:**
+**improving the dashboard views as follows:**
 
 # 2. Home
 The following features could not be fulfilled due to time and resource constraints, but they would definitely benefit the end user of this view.
