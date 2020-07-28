@@ -71,9 +71,16 @@ Apart from that:
   * Would have been easier with a dataset where one row does not represent a completed journey.
 
 ## 2.5. Johannes
-_These are other technical learnings we had_
+* Conducing the user research
+* Creating design concept (design mockup)
+* Researching dashboard solutions and data pipelines (batch vs streaming processing)
+* Setting up the basic pages with the routing using Python (was new for me)
+* Deploying the Dash application (Flask backend) on the Google Cloud Compute Engine using the Gunicorn Webserver
+* Styling the dashboard with Bootstrap and Flexbox
+* Project and documentation management
+* **Further learnings are written below:**
 
-### 1. Deploying Dash Application
+### 2.5.1 Deploying Dash Application
 _This project's Dash application can be deployed on the Google Cloud Compute Engine as follows:_
 
 1. Create a Google Cloud account and setup VM instance on Google Cloud
@@ -132,7 +139,7 @@ _gunicorn -b 0.0.0.0:8080 main:server_
 * Example [http://34.107.70.0:8080/](http://34.107.70.0:8080/)
 * *the port and "/" at the end are important!!!*
 
-### 2. Dash app run issue "address already in use"
+### 2.5.2. Dash app run issue "address already in use"
 Changing branches may lead to address already in use issue. After changing a branch, a local Python application does not terminate the previous application. Therefore, it must be terminated (OSError: [Errno 48] Address already in use). The solution is as follows
 
 1. Open a terminal
@@ -140,12 +147,12 @@ Changing branches may lead to address already in use issue. After changing a bra
 3. kill <numberOfRunningApplication> (kills the respective application)
 4. Now the app can again run on the local standard port (it was freed up)
 
-### 3. Fix issues with pscopg2 on Mac OS
+### 2.5.3. Fix issues with pscopg2 on Mac OS
 _Fix unable to install pscopg2 database connector on Mac OS as follows_
 1. Change pscopg2 to pscopg2-binary in the requirements.txt
 2. Install per _pip3 install -r requirements.txt_ again and done
 
-### 4. Fix problems with wheel packages
+### 2.5.4. Fix problems with wheel packages
 _Solving the problems with wheel packages which has the following error output:_
 from psycopg2._psycopg import ( # noqa ImportError: dlopen(/Users/luciejuergens/PycharmProjects/untitled2/venv/lib/python3.7/site-packages/psycopg2/_psycopg.cpython-37m-darwin.so, 2): Library not loaded: @rpath/libssl.1.1.dylib   Referenced from: /Users/luciejuergens/PycharmProjects/untitled2/venv/lib/python3.7/site-packages/psycopg2/_psycopg.cpython-37m-darwin.so   Reason: image not found 
 
@@ -154,7 +161,7 @@ from psycopg2._psycopg import ( # noqa ImportError: dlopen(/Users/luciejuergen
 
 **Resource:** https://www.postgresql.org/message-id/CA%2Bmi_8bd6kJHLTGkuyHSnqcgDrJ1uHgQWvXCKQFD3tPQBUa2Bw%40mail.gmail.com
 
-### 5. Fix enum error on Mac
+### 2.5.5. Fix enum error on Mac
 _When executing the main.py, this error occures:_
 
 AttributeError: module 'enum' has no attribute 'IntFlag'?
@@ -163,7 +170,7 @@ This can be fixed by deactivating "Activate Google App Engine Support" in the pr
 
 **Resource:** [stackoverflow - App Engine Problem](https://stackoverflow.com/a/53714625/11823182)
 
-### 6. GitHub Branch Naming
+### 2.5.6. GitHub Branch Naming
 **Branch naming**
 * Small letters
 * Only dashes
