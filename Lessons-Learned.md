@@ -2,10 +2,8 @@ _Here, the learnings of this projects and suggested improvements can be found_
 
 **Table of Contents**
 - [1. General](#1-general)
-- [2. Home View](#2-home-view)
-- [3. Downtimes View](#3-downtimes-view)
-- [4. Vehicles Tables View](#4-vehicles-tables-view)
-- [5. Technical](#5-technical)
+- [2. Personal Learnings](#2-personal-learnings)
+
 
 # 1. General
 ## 1.1. Overall
