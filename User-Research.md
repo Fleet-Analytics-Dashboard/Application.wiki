@@ -111,7 +111,7 @@ Resource: [https://www.wrappixel.com/demos/admin-templates/severny/src/html/menu
 Resource: [https://www.wrappixel.com/demos/admin-templates/severny/src/html/menu-sidebar/index.html](https://www.wrappixel.com/demos/admin-templates/severny/src/html/menu-sidebar/index.html)
 
 # 3. Target groups
-_There are the identified target groups that needs should be satisfied and chose fleet managers as our main one:_
+_These are the identified target groups whose needs would be satisfied with our dashboard. We chose fleet managers as our main target group:_
 1. Fleet managers (purchasing, optimizing and maintaining automotive fleets)
 2. Decision makers (controlling, finance, logistics)
 
@@ -164,7 +164,7 @@ Expectations, goals & emotions:
 -	Klaus doubts that  visualizations of his key figures can add value, or even replace his own system
 -	Klaus is afraid that additional tools mean additional effort
 
-# 5. Features that User Need
+# 5. Features that Users Need
 _The collected results from the research were gathered and categorized using models from [Decision Science](https://towardsdatascience.com/data-science-vs-decision-science-8f8d53ce25da) and information technology acceptance ([Technology Acceptance Model](https://pdfs.semanticscholar.org/93ea/4da5f08cd2c8f29c800e730f6daa227755f7.pdf) and [Unified Theory of Acceptance and Use of Technology](http://www.vvenkatesh.com/wp-content/uploads/dlm_uploads/2016/01/2016_JAIS_Venkatesh-et-al.-UTAUT.pdf)). Due to the limited extent of our university project, the first **3 categories** were focused:_
 
 **1. Usefulness & Ease of use**
@@ -202,6 +202,6 @@ _The collected results from the research were gathered and categorized using mod
 4. Security: theft alert (If a vehicle involuntarily leaves a marked geo-zone, e.g. in the case of a night-time theft, you will be informed directly); Check points reached (if you dont reach it for a long time, an alarm will be given)
 5. Hedonic motivation (fun to do)
 6. Self-actualization (have a deeper sense of purpose)
-7. Learnability easy to learn, tooltips, 
+7. Learnability (easy to learn, tooltips) 
 8. Autonomy
 9. Facilitating Conditions
