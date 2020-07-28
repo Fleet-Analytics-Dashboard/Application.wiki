@@ -84,7 +84,8 @@ Like the Oldest Vehicle Table, the graph was created as a bar chart. Since we on
 
 ## 3.4. Maintenance Calender
 ![image](https://user-images.githubusercontent.com/33202527/88461675-d06dbd80-cea5-11ea-8775-8afeb0ce1d36.png)
-_EXPLANATION ADD HERE_
+The maintenance calendar shows the already performed services as well as the next planned service. Each column represents one calendar week and each row represents one vehicle. the green cells are the planed services for each vehicle, while the red cells mark the predicted next service. The current calendar week is marked in grey.
+This visualisation enables the fleet manager to quickly identify weeks where a lot of vehicles will be in maintenance at once. Additionally, it becomes visible if one vehicle has shorter maintenance intervals than the others.
 
 #  4. Vehicles Tables View
 ## 4.1. Realtime Map:
