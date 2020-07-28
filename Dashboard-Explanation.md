@@ -54,26 +54,41 @@ _Indicator for decision makers and fleet managers on how healthy the fleet curre
 ## 3.1. Vehicle Downtimes and Accidents
 ![image](https://user-images.githubusercontent.com/33202527/88461748-9650eb80-cea6-11ea-988e-e0a249d15a38.png)
 ### Vehicle Downtimes
-Piechart - Shows the total number of vehicles which are currently not available for business trips and the percentage of how many vehicles have a certain status, gives the fleet manager an indicator on how resilient the fleet currently is and if wheather there are enough vehicles in shape to reach the targets or not.  
-Table - Allows filtering on further vehicle information and enables searching for specific vehicles.
+Piechart:
+Shows the total number and percentage of vehicles which are currently not available for business trips. This is achieved by grouping the status in 'maintenance', 'accident' and 'unused' (all other vehicle status settings).
+This gives the fleet manager an indicator of how resilient the fleet currently is and if there are enough vehicles in shape to reach the targets.
+Table:
+Allows filtering on further vehicle information and enables searching for specific vehicles.
+
 ### Accidents
-Mapbox - The map shows the location of every vehicle which is currently involved in an accident, allows quick and precise action and therefore achieve quick repairs.
+Mapbox:
+The map shows the location of every vehicle which is currently involved in an accident, allows quick and precise action and therefore achieve quick repairs.
 
 ## 3.2. Need for Maintenance and Accident Probability
 ![image](https://user-images.githubusercontent.com/33202527/88461744-76212c80-cea6-11ea-8908-9935c9613fd8.png)
 ### Need for Maintenance
-Piechart -Shows how many vehicles are soon to be maintained, clustered into 3 categories, a week or less = Need, less than 2 months = soon and above = no need. The prediction makes it way easier to set future business plans.
-Table - Allows filtering on further vehicle information and enables searching for specific vehicles.
+Piechart:
+Shows how many vehicles are soon to be maintained.
+Clustered into 3 categories:
+1. a week or less = Need
+2. less than 2 months = soon 
+3. above = no need. 
+This prediction makes it way easier to set future business plans.
+
+Table:
+Allows filtering on further vehicle information and enables searching for specific vehicles.
 
 ### Accident Probability
-Piechart - Given value for every vehicle which should be calculated by using values e.g. driving hours, break wear and distance covered. Could be used to minimize truck downtimes because of accidents, if there´s a high risk of getting involved in an accident because of bad vehicle or driver condition, the fleet manager can intervene beforehand.
-Table - Allows filtering on further vehicle information and enables searching for specific vehicles.
+Piechart:
+Given value for every vehicle which should be calculated by using values e.g. driving hours, break wear and distance covered. Could be used to minimize truck downtimes because of accidents, if there´s a high risk of getting involved in an accident because of bad vehicle or driver condition, the fleet manager can intervene beforehand.
+
+Table:
+Allows filtering on further vehicle information and enables searching for specific vehicles.
 
 ## 3.3. Oldest Vehicle and Longest Distance
 ![image](https://user-images.githubusercontent.com/33202527/88461669-c64bbf00-cea5-11ea-9149-452174c5149b.png)
 ### Oldest Vehicle 
-The graph is intended to show the production years of the vehicles in order to identify 
-how high or low the age of the automotive fleet is. On the y-axis you can see the age, on the x-axis you can see all vehicles sorted by licence_plate. As the age can also be decisive for the probability of failures, accidents or damage to the vehicle, the graph on the Downtimes view is relevant. In addition, the user can also see the Mean value to better judge the age of the fleet. 
+The graph is intended to show the production years of the vehicles in order to identify how high or low the age of the automotive fleet is. On the y-axis you can see the age, on the x-axis you can see all vehicles sorted by licence_plate. As the age can also be decisive for the probability of failures, accidents or damage to the vehicle, the graph on the Downtimes view is relevant. In addition, the user can also see the Mean value to better judge the age of the fleet. 
 
 The Bar chart was created using the plotly.graph_objects library. The licenceplate data was imported in descending order. The mean value was calculated using the statistics library and then added to the chart as the second y-axis.  
 
