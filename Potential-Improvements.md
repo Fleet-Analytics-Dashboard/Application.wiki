@@ -8,6 +8,15 @@ _This page is about the next steps and therefore the potential improvements that
 - [4. Vehicles Overview](#4-vehicles-overview)
 
 # 1. General
+* optimize the fit of our prediction model by tuning the values for
+  * Learning_rate
+  * Max_depth
+  * N_estimators
+  * Gamma
+  * Alpha
+  * Lambda
+* Improve the data foundation
+  * each row should represent an update from a vehicle during its drive instead of a finished journey
 
 # 2. Home
 The following features could not be fulfilled due to time and resource constraints, but they would definitely benefit the end user of this view.
