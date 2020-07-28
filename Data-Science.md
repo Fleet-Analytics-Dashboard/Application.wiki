@@ -1,4 +1,9 @@
-# General
+**Table of Contents**
+- [1. General](#1-general)
+- [2. Costs calculation](#2-costs-calculation)
+- [3. Prediction](#3-prediction)
+
+# 1. General
 As a step towards normalization of the tables in our database, we decided to split the original dataset into:
 * Vehicle_data
   * Containing all vehicle-related information
@@ -38,13 +43,13 @@ Furthermore, we created the following variables for each vehicle
 * Licence plate
   * We generated a licence plate with a continuous number, sorted by the vehicle id
 
-# Costs calculation
+# 2. Costs calculation
 * Fuel Costs: From the calculated fuel cost per trip, we split the data frame monthly by using the day_id. Then we calculated the monthly fuel costs per vehicle by adding up all the fuel costs for each vehicle id.
 * Insurance Costs: Simulated using a normal distribution around the value of 200$ a month with a standard deviation of 20$.
 * Maintenance Costs: Simulated using a normal distribution around the value of 1200$ a month with a standard deviation of 100$.
 * Total Costs: All three values were added
 
-# Prediction
+# 3. Prediction
 We decided that we wanted to implement a prediction model for maintenance to help the fleet manager to plan delivery contracts with ease. Through the maintenance prediction, a shortage of vehicles, due to maintenance can be recognised earlier and therefore be handled in advance.
 
 Our idea was to determine the maintenance need for each vehicle after a trip from sensor data for different parts. Each sensor should return a categorical value for each part with 1 representing a problem and 0 representing no problem. If a certain amount of sensors report a problem after a trip than the vehicle would have to undergo maintenance.
