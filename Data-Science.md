@@ -34,7 +34,7 @@ For the simulation of our data, we mainly used the numpy random function. The fo
 
 Furthermore, we created the following variables for each vehicle
 * Position
-  * We used LINK to generate a random position within a given rectangle across the USA and Canada for each vehicle and added it to the data frame
+  * We used [geomidpoint](http://www.geomidpoint.com/random/)to generate a random position within a given rectangle across the USA and Canada for each vehicle and added it to the data frame
 * Licence plate
   * We generated a licence plate with a continuous number, sorted by the vehicle id
 
