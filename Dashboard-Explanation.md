@@ -106,7 +106,9 @@ This visualisation enables the fleet manager to quickly identify weeks where a l
 ## 4.1. Realtime Map:
 ![image](https://user-images.githubusercontent.com/33202527/88461681-e0859d00-cea5-11ea-900f-06928f04f212.png)
 
-Shows the position of every vehicle, vehicles are colored based on their vehicle status, map view is realised by mapbox which is embeded into an Dash figure. Provides live positioning of every vehicle to the fleet manager and helps to plan more efficient tours.
+* Shows the position of every vehicle
+* Vehicles are colored based on their vehicle status
+* Map view is realised by mapbox which is embeded into an Dash figure. Provides live positioning of every vehicle to the fleet manager and helps to plan more efficient tours.
 
 ## 4.2. Vehicle Overview
 _Enable users to access and filter detailed vehicle, transport goals and driver information._
